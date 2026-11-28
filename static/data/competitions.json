@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-28T07:07:10+08:00",
+  "last_updated": "2026-11-29T07:05:01+08:00",
   "source": "CampBrief Auto",
-  "total": 297,
+  "total": 298,
   "tiers": [
     {
       "key": "all",
@@ -4366,7 +4366,7 @@
       "fields": [
         "business"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6400,6 +6400,31 @@
       "official_url": "https://www.saikr.com/vse/algorithm202602",
       "official_site": "",
       "organizer": "中国机电一体化技术应用协会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-27102faed1ea",
+      "name": "2026第二届“冰雪杯”全国大学生外语写作大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-09-10",
+        "registration_end": "2027-01-31",
+        "event_start": "2026-10-25",
+        "verified_at": "2026-11-29T07:05:01+08:00"
+      },
+      "signup": "2026年9月10日至2027年1月31日报名，分场次提交作品。",
+      "schedule": "分场次提交：第二场截至2026年11月29日，第三场截至2026年12月27日，第四场截至2027年1月31日。",
+      "summary": "来源：赛氪。由哈尔滨市人民对外友好服务中心主办的全国大学生外语写作大赛，面向全国高校学生公开征集外语写作作品。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/BXBXZ2026",
+      "official_site": "",
+      "organizer": "哈尔滨市人民对外友好服务中心",
       "prestige": 3
     }
   ]
