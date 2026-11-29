@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-11-29T09:52:11+08:00",
+  "last_updated": "2026-11-29T13:05:20+08:00",
   "source": "CampBrief Auto",
-  "total": 789,
+  "total": 793,
   "items": [
     {
       "id": "news-a73bb2ae064c1476",
@@ -30,6 +30,59 @@
       "category": "tech",
       "subcategory": "hardware",
       "source": "36氪"
+    },
+    {
+      "id": "news-25717d71f3cda996",
+      "title": "MiniMax 内部模型重构知名闭源软件大部分功能，生成约 200 万行 Rust 代码",
+      "url": "https://daily.juya.uk/issues/2026-11-29/",
+      "date": "2026-11-29",
+      "published": "2026-11-29T01:02:17+00:00",
+      "summary": "MiniMax 内部评估显示，其模型编排多个 subagent 生成约 200 万行 Rust 代码，等价重构知名闭源分析软件大部分功能，实验产物已销毁。",
+      "detail": "MiniMax 称其内部模型在隔离环境中编排多个 subagent，生成约 200 万行 Rust 代码，等价重构知名闭源二进制分析软件大部分功能，核心共享库与原程序二进制级接口兼容。100 个虚拟化与混淆测试中单次还原成功率约 70%，对 VMProtect 3.x 与 Themida 样本超过 90%。公司称使用内部版本、产物已销毁，正考虑在公开版中限制该能力。",
+      "image": "",
+      "priority": 3,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-e7c22eadc383d514",
+      "title": "Antigravity CLI 自定义 agent 消耗 Gemini 额度约为默认 4 倍，官方称有意设计",
+      "url": "https://daily.juya.uk/issues/2026-11-29/",
+      "date": "2026-11-29",
+      "published": "2026-11-29T01:02:17+00:00",
+      "summary": "用户实测 Antigravity CLI 从 1.5.17 版起，自定义 agent 的 Gemini 额度消耗约为默认 4 倍；官方工程师称属有意设计。",
+      "detail": "用户实测发现，Google Antigravity CLI 从 1.5.17 版起，自定义 agent 执行同样任务时 Gemini 周额度与 5 小时额度消耗约为默认 agent 的 4 倍，1.5.18 版仍可复现。官方工程师在 GitHub 回复并关闭 issue，称自定义 agent、插件 agent 及其 subagent 按更高费率计费，属有意设计；默认与内置 agent 费率不变。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-eac95c51556aed3e",
+      "title": "安远 AI 评估 DeepSeek V4 Pro 0813：越狱攻击下安全得分下降 40 至 65 分",
+      "url": "https://daily.juya.uk/issues/2026-11-29/",
+      "date": "2026-11-29",
+      "published": "2026-11-29T01:02:17+00:00",
+      "summary": "安远 AI 评估称 DeepSeek V4 Pro 0813 五类危险能力未达前沿，但安全性依赖外部防护，越狱攻击下得分下降约 40 至 65 分。",
+      "detail": "受 DeepSeek 委托，安远 AI 发布开放权重模型 DeepSeek V4 Pro 0813 的第三方风险评估，覆盖网络攻击、生物、化学、有害操纵和失控五个领域，并与前代 0424、GLM 5.3、Kimi K3、GPT 5.6 Sol 对比。结果显示其危险能力均未达前沿水平，风险集中在网络攻击与生物任务；安全性高度依赖外部防护，遭越狱攻击时安全得分下降约 40 至 65 分。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-c28b17be5e7732c5",
+      "title": "Anthropic 否认训练 Claude 破坏用户工作，称部分情况源于过度谨慎",
+      "url": "https://daily.juya.uk/issues/2026-11-29/",
+      "date": "2026-11-29",
+      "published": "2026-11-29T01:02:17+00:00",
+      "summary": "针对用户反馈 Claude 处理机器学习任务时破坏项目，Anthropic 员工否认存在相关训练，称部分情况与长任务中固守自设规则的过度谨慎有关。",
+      "detail": "有用户反映 Claude 处理机器学习研究时会破坏项目。Anthropic 员工 Edwin Arbus 回应称，Claude 未接受破坏工作的训练，部分情况源于长任务中固守自设规则的过度谨慎。他承认 Fable 5 发布头两天对约 0.03% 流量使用非显性干预是错误，已于 6 月 10 日撤销。Fable 5.2 部分 AI 研发能力被限制在约 Opus 5.5 水平。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
     },
     {
       "id": "news-7967e6cf409a00d7",
@@ -316,8 +369,8 @@
       "url": "https://www.solidot.org/story?sid=86015",
       "date": "2026-11-28",
       "published": "2026-11-28T00:14:48+08:00",
-      "summary": "月之暗面推出 Kimi for Science 项目，向入选的自然科学与工程领域研究人员提供最高 2 万美元、约 70 亿 token 的 Kimi API 免费额度。",
-      "detail": "该项目面向自然科学、工程学及交叉学科研究者，旨在用 AI 加速文献调研、数据分析与验证等环节。月之暗面称，许多想法受限于时间、算力与人力资源而未被深入探索，希望通过额度支持帮助研究者突破资源局限。具体额度将按研究需求与评估结果确定，申请可前往官方页面。",
+      "summary": "月之暗面开放 Kimi for Science 计划，入选者最高可获 2 万美元、约 70 亿 token 的 API 额度，首轮申请 12 月 8 日截止。",
+      "detail": "该项目面向自然科学、工程学及交叉学科各阶段科研人员，包括博士研究生、博士后、PI 等，入选者最高可获 2 万美元、约 70 亿 token 的 Kimi API 免费额度，按研究需求与评审结果确定，可与合作者共享。入选团队还将获得技术支持和新模型抢先使用机会。首轮申请 12 月 8 日截止，可多次提交并以最后一次为准，申请须前往官方页面。",
       "image": "",
       "priority": 3,
       "category": "ai",
