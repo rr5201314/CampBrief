@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T07:05:01+08:00",
+  "last_updated": "2026-11-30T07:06:38+08:00",
   "source": "CampBrief Auto",
   "total": 298,
   "tiers": [
@@ -190,8 +190,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1413,7 +1413,7 @@
         "computer",
         "ai"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -1684,8 +1684,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1708,8 +1708,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1769,8 +1769,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1848,8 +1848,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1910,8 +1910,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -1933,8 +1933,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -4243,7 +4243,7 @@
       "fields": [
         "math"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4741,7 +4741,7 @@
       "fields": [
         "computer"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5967,8 +5967,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -5990,8 +5990,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -6015,8 +6015,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -6038,8 +6038,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -6077,8 +6077,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6100,8 +6100,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6177,8 +6177,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
@@ -6223,8 +6223,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-27T07:10:53+08:00",
-        "review_after": "2026-11-29T19:10:53+08:00"
+        "verified_at": "2026-11-30T07:06:38+08:00",
+        "review_after": "2026-12-02T19:06:38+08:00"
       }
     },
     {
