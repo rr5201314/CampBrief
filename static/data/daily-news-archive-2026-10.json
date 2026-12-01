@@ -9078,6 +9078,76 @@
       "priority": 1,
       "category": "fun",
       "source": "Atlas Obscura"
+    },
+    {
+      "id": "news-54c7685189582f70",
+      "title": "中国首次载人登月乘组将由三人组成，两人着陆月面",
+      "url": "https://www.solidot.org/story?sid=85762",
+      "date": "2026-10-31",
+      "published": "2026-10-31T20:24:31+08:00",
+      "summary": "中国载人航天工程披露首次载人登月乘组计划：3 人飞行，其中 2 人登陆月球表面，目标 2030 年前实现。",
+      "detail": "任务采用环月轨道对接模式，以“两次发射、一次登月”实施：两枚长征十号先后把着陆器和载人飞船送入月球轨道，航天员在轨交会对接后进入着陆器登月。完成月面科学探测后，航天员乘着陆器上升，在月球轨道与飞船再次对接并返回地球。相关方案在 10 月 31 日举行的第七届载人航天学术大会上公布。",
+      "image": "",
+      "priority": 3,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-71cdaa24f9a51abf",
+      "title": "黑客 20 分钟从币安盗走 63 亿美元加密货币",
+      "url": "https://www.solidot.org/story?sid=85761",
+      "date": "2026-10-31",
+      "published": "2026-10-31T20:12:01+08:00",
+      "summary": "黑客在约 20 分钟内从币安热钱包转走价值 63 亿美元加密资产，稳定币部分被冻结，损失仍可能超过 30 亿美元。",
+      "detail": "TRM Labs 追踪显示，币安在以太坊、比特币、波场和 Solana 等 10 条链上的钱包被清空，攻击代码在入侵前至少 36 小时已开始测试。约一半被盗资金为可冻结的稳定币，其余比特币、以太币和 XRP 难以追回。攻击者被认为是 TraderTraitor，该组织此前从 Bybit 窃取约 15 亿美元；币安称入侵可能始于一名工程师的笔记本电脑。",
+      "image": "",
+      "priority": 3,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-b064082b8d2d74ee",
+      "title": "思科给 27 岁工程师无限 tokens，目标 24 个月重写 98% 遗留代码",
+      "url": "https://www.solidot.org/story?sid=85764",
+      "date": "2026-10-31",
+      "published": "2026-10-31T20:59:41+08:00",
+      "summary": "思科总裁 Jeetu Patel 称，公司让一名 27 岁工程师用不限量 AI tokens 重写遗留代码，目标 24 个月覆盖 98%。",
+      "detail": "Krishnamurthy 2023 年联合创办实时翻译公司 EzDubs，2025 年被思科收购后加入。他向公司承诺两人团队即可重写遗留系统，并争取到四周时间做验证；最终目标是在 24 个月内重构思科 98% 的遗留代码。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-efc71cbbd247b32d",
+      "title": "奥特曼：把 DRAM 分散在个人 PC 里是糟糕的资源配置",
+      "url": "https://www.solidot.org/story?sid=85763",
+      "date": "2026-10-31",
+      "published": "2026-10-31T20:46:18+08:00",
+      "summary": "Sam Altman 在播客访谈中称，全球 DRAM 供应紧张时，让大量内存闲置在个人电脑里、利用率仅约 5%，是糟糕的资源配置。",
+      "detail": "他认为在供应极度受限的环境下，应把内存集中到云端数据中心以提高利用率。AI 芯片使用的 HBM 与 PC 的 DDR4/DDR5 不同，本轮内存短缺主要源于厂商把产能转向利润更高的 HBM。该访谈由 YouTube 主播 Cheeky Pint 主持。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-6123910847f8e66f",
+      "title": "Jepsen 测试 ParticleDB：宣称 Full ACID，实测丢失已提交写入",
+      "url": "https://jepsen.io/analyses/particledb-1.1.4",
+      "date": "2026-10-31",
+      "published": "2026-10-31T13:39:52+00:00",
+      "summary": "Jepsen 对面向 AI 负载的数据库 ParticleDB 1.1.4 至 1.1.18.11 的测试发现 96 个问题，默认模式下仍会丢失已提交写入。",
+      "detail": "问题包括崩溃、死锁、数据丢失，以及无法删除的半可见行、WHERE 4 = 5 异常、表被删除后以变形状态重新出现等。多数问题在单机、单客户端、无故障注入的条件下即可复现。到 1.1.18.11.rc-22 仍有 10 个问题未解决，厂商称后续 1.1.19-rc.13 已全部修复。该测试由 Orkes 资助，遵循 Jepsen 的伦理政策。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
     }
   ]
 }
