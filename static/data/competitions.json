@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T07:08:15+08:00",
+  "last_updated": "2026-12-02T07:04:42+08:00",
   "source": "CampBrief Auto",
   "total": 298,
   "tiers": [
@@ -4970,7 +4970,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
