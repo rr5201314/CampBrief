@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-02T07:04:42+08:00",
+  "last_updated": "2026-12-03T07:23:12+08:00",
   "source": "CampBrief Auto",
-  "total": 298,
+  "total": 303,
   "tiers": [
     {
       "key": "all",
@@ -190,8 +190,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1684,8 +1684,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1708,8 +1708,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1769,8 +1769,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1848,8 +1848,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1910,8 +1910,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -1933,8 +1933,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -5956,7 +5956,7 @@
         "innovation"
       ],
       "status": "open",
-      "signup": "",
+      "signup": "报名时间：即日起至2026年12月20日（最后一场作品提交）",
       "schedule": "",
       "summary": "大学生新媒体创作大赛，面向高校学生的新媒体内容创作赛事。",
       "search": "",
@@ -5965,10 +5965,10 @@
       "organizer": "新媒体大赛组委会",
       "prestige": 3,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "registration_end": "2026-12-20"
       }
     },
     {
@@ -5990,8 +5990,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -6015,8 +6015,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -6038,8 +6038,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -6077,8 +6077,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6100,8 +6100,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6165,8 +6165,8 @@
       "fields": [
         "design"
       ],
-      "status": "open",
-      "signup": "",
+      "status": "closed",
+      "signup": "征集时间：2026年10月22日—2026年11月22日",
       "schedule": "",
       "summary": "来源：我爱竞赛网。全国妇联权益部面向社会征集妇女儿童维权优秀普法作品。",
       "search": "普法 妇女儿童 维权",
@@ -6175,10 +6175,11 @@
       "organizer": "全国妇联权益部",
       "prestige": 6,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "registration_start": "2026-10-22",
+        "registration_end": "2026-11-22"
       }
     },
     {
@@ -6223,8 +6224,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-11-30T07:06:38+08:00",
-        "review_after": "2026-12-02T19:06:38+08:00"
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
       }
     },
     {
@@ -6425,6 +6426,121 @@
       "official_url": "https://www.saikr.com/vse/BXBXZ2026",
       "official_site": "",
       "organizer": "哈尔滨市人民对外友好服务中心",
+      "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-0d28e531d46f",
+      "name": "第三届青年绿色科技创新大赛",
+      "tier": "official",
+      "fields": [
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-01-31",
+        "verified_at": "2026-12-03T07:23:12+08:00"
+      },
+      "signup": "组织申报：即日起至2027年1月31日",
+      "schedule": "资格审查2027年2月；作品初审复审2027年3月；终审答辩与表彰2027年4月",
+      "summary": "来源：我爱竞赛网。信息来自共青团中央，中国水土保持学会、中国长城绿化促进会、北京林业大学主办，面向个人与团队的绿色科技创新作品征集。",
+      "search": "青年绿色科技创新大赛 水土保持 北京林业大学 作品征集",
+      "official_url": "https://www.52jingsai.com/article-24228-1.html",
+      "official_site": "",
+      "organizer": "中国水土保持学会、中国长城绿化促进会、北京林业大学",
+      "prestige": 5
+    },
+    {
+      "id": "comp-52jingsai-1a3209e5ed97",
+      "name": "跨越——中国桥梁主题影像艺术大展征稿",
+      "tier": "hobby",
+      "fields": [
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-03-26",
+        "verified_at": "2026-12-03T07:23:12+08:00"
+      },
+      "signup": "即日起至2027年3月26日（以邮件发送时间为准）",
+      "schedule": "",
+      "summary": "来源：我爱竞赛网。国家图书馆出版社、山东省摄影家协会主办，面向全国摄影家、短视频爱好者及高校师生的桥梁主题影像艺术大展征稿。",
+      "search": "中国桥梁 影像艺术大展 征稿 摄影 短视频",
+      "official_url": "https://www.52jingsai.com/article-24230-1.html",
+      "official_site": "",
+      "organizer": "国家图书馆出版社、山东省摄影家协会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-52jingsai-4a676c28f845",
+      "name": "第一届水利普法大赛",
+      "tier": "official",
+      "fields": [
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
+      },
+      "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
+      "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
+      "summary": "来源：我爱竞赛网。水利部、司法部、人力资源社会保障部、全国总工会、中国法学会、全国普法办联合主办的首届水利普法大赛，含普法作品征集与线上答题，面向全国高校学生。",
+      "search": "水利普法大赛 水利部 普法作品征集 线上答题",
+      "official_url": "https://www.52jingsai.com/article-24233-1.html",
+      "official_site": "https://www.chinawater.com.cn/ztgz/xwzt/2026pfds/",
+      "organizer": "水利部、司法部、人力资源社会保障部、全国总工会、中国法学会、全国普法办",
+      "prestige": 7
+    },
+    {
+      "id": "comp-52jingsai-912bf3d9a87e",
+      "name": "2026年“四季如歌・冬日有暖阳”短视频征集",
+      "tier": "enterprise",
+      "fields": [
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-02-28",
+        "verified_at": "2026-12-03T07:23:12+08:00"
+      },
+      "signup": "即日起至2027年2月28日",
+      "schedule": "",
+      "summary": "来源：我爱竞赛网。视听中国主办的“四季如歌”系列短视频征集冬日季，面向全国各级广电机构及个人创作者。",
+      "search": "四季如歌 冬日有暖阳 短视频征集 视听中国",
+      "official_url": "https://www.52jingsai.com/article-24229-1.html",
+      "official_site": "",
+      "organizer": "视听中国",
+      "prestige": 5
+    },
+    {
+      "id": "comp-saikr-93348c166e45",
+      "name": "“远见者杯”全国大学生创新促进就业大赛职业技能素养",
+      "tier": "hobby",
+      "fields": [
+        "vocational"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-03T07:23:12+08:00",
+        "review_after": "2026-12-05T07:23:12+08:00"
+      },
+      "signup": "即日起-2026年12月（多场次，任选一场）",
+      "schedule": "最近一场考试：2026年12月18日-19日（18日18:00至19日18:00），线上单机位考试",
+      "summary": "来源：赛氪。“远见者杯”全国大学生创新促进就业大赛职业技能素养赛项，由远见者杯组委会与四川汇鑫创融大数据研究院主办，全程线上考试。",
+      "search": "远见者杯 创新促进就业 职业技能素养 线上考试",
+      "official_url": "https://www.saikr.com/vse/CXJYZqj2026",
+      "official_site": "",
+      "organizer": "远见者杯全国大学生创新促进就业大赛组委会、四川汇鑫创融大数据研究院",
       "prestige": 3
     }
   ]

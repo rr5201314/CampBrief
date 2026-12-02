@@ -702,6 +702,26 @@
       "tier": "hobby",
       "prestige": 4,
       "note": "世界华人学生作文大赛主办方；面向海内外华人学生的公益性作文赛事，非教育部认可赛事。"
+    },
+    "中国水土保持学会": {
+      "tier": "official",
+      "prestige": 5,
+      "note": "国家一级学会，青年绿色科技创新大赛主办方之一"
+    },
+    "国家图书馆出版社": {
+      "tier": "hobby",
+      "prestige": 4,
+      "note": "桥梁主题影像艺术大展征稿主办方之一"
+    },
+    "水利部": {
+      "tier": "official",
+      "prestige": 7,
+      "note": "水利普法大赛主办方，国务院组成部门"
+    },
+    "视听中国": {
+      "tier": "enterprise",
+      "prestige": 5,
+      "note": "四季如歌短视频征集主办方"
     }
   },
   "competitions": {
