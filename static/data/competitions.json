@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T07:23:12+08:00",
+  "last_updated": "2026-12-04T07:04:33+08:00",
   "source": "CampBrief Auto",
   "total": 303,
   "tiers": [
@@ -6189,7 +6189,7 @@
       "fields": [
         "computer"
       ],
-      "status": "open",
+      "status": "closed",
       "signup": "",
       "schedule": "",
       "summary": "来源：我爱竞赛网。全国大学生信息素养挑战赛，初赛知识竞赛。",
@@ -6337,7 +6337,7 @@
         "design",
         "computer"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
