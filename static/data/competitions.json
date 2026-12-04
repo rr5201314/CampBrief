@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T07:04:33+08:00",
+  "last_updated": "2026-12-05T07:07:43.283798+08:00",
   "source": "CampBrief Auto",
-  "total": 303,
+  "total": 305,
   "tiers": [
     {
       "key": "all",
@@ -3598,7 +3598,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -3992,7 +3992,7 @@
       "fields": [
         "science"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5579,7 +5579,7 @@
     },
     {
       "id": "comp-saikr-fb09590c5c5f",
-      "name": "2026年全国大学生人工智能应用实践大赛",
+      "name": "2026年全国大学生人工智能应用实践大赛 -- 腾讯WorkBuddy创作挑战赛",
       "tier": "hobby",
       "fields": [
         "ai"
@@ -5590,11 +5590,11 @@
         "time_zone": "Asia/Shanghai",
         "registration_end": "2026-12-27",
         "event_start": "2026-09-28",
-        "event_end": "2026-12-27",
-        "verified_at": "2026-10-26T21:44:48+08:00"
+        "event_end": "2026-12-29",
+        "verified_at": "2026-12-05T07:07:39+08:00"
       },
       "signup": "报名期全程开放，可任选一场；报名截止2026年12月27日。参赛费29元/人。",
-      "schedule": "国赛第一场作品提交：2026年9月28日—10月25日；第二场：10月26日—11月29日；第三场：11月30日—12月27日。每场独立评审、独立评奖。",
+      "schedule": "国赛第一场作品提交2026年9月28日—10月25日、第二场10月26日—11月29日（均已结束）；第三场11月30日—12月29日，每场23:59截止，独立评审、独立评奖。",
       "summary": "由四川汇鑫创融大数据研究院主办，面向全国在校大学生及年满18周岁的社会人士，使用腾讯WorkBuddy完成网页作品；参赛费29元/人，有效作品可获优秀奖证书。",
       "search": "2026 全国大学生人工智能应用实践大赛 四川汇鑫创融 腾讯WorkBuddy",
       "official_url": "https://www.saikr.com/vse/AIPC26",
@@ -5883,8 +5883,8 @@
         "vocational"
       ],
       "status": "open",
-      "signup": "即日起至2026年12月4日",
-      "schedule": "",
+      "signup": "即日起至2026年12月10日（第二场）",
+      "schedule": "第二场报名及初赛即日起至2026年12月10日；全国决赛即日起至2026年12月10日；决赛获奖公示预计2027年1月。",
       "summary": "全国大学生教育教学能力大赛，初赛免费答题、决赛提交作品，入选普通高校大学生人文类竞赛分析报告榜单赛事。",
       "search": "",
       "official_url": "https://www.52jingsai.com/article-23649-1.html",
@@ -5894,8 +5894,10 @@
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "registration_end": "2026-12-04",
-        "verified_at": "2026-11-19T19:33:47+08:00"
+        "registration_end": "2026-12-10",
+        "verified_at": "2026-12-05T07:07:39+08:00",
+        "event_start": "2026-06-11",
+        "event_end": "2026-12-10"
       }
     },
     {
@@ -6542,6 +6544,56 @@
       "official_site": "",
       "organizer": "远见者杯全国大学生创新促进就业大赛组委会、四川汇鑫创融大数据研究院",
       "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-49af0f0e0840",
+      "name": "2026年第九届普译奖全国大学生英语写作大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2026-12-05T09:00:00+08:00",
+        "event_start": "2026-12-05T15:00:00+08:00",
+        "event_end": "2026-12-05T17:00:00+08:00",
+        "verified_at": "2026-12-05T07:07:39+08:00"
+      },
+      "signup": "即日起至2026年12月5日9时；报名费40元。",
+      "schedule": "2026年12月5日15:00—17:00在线写作；12月6日—20日评审，12月21日15时公布结果。",
+      "summary": "来源：我爱竞赛网。《海外英语》杂志主办的全国大学生英语写作赛事，面向全国高校在校大学生。",
+      "search": "普译奖 英语写作 海外英语 写作大赛",
+      "official_url": "https://www.52jingsai.com/article-24023-1.html",
+      "official_site": "http://py.52jingsai.com/",
+      "organizer": "《海外英语》杂志、我爱竞赛网",
+      "prestige": 4
+    },
+    {
+      "id": "comp-52jingsai-fd14103c14dd",
+      "name": "第二届中华优秀传统文化创造性转化、创新性发展青年创意征集推广活动",
+      "tier": "hobby",
+      "fields": [
+        "culture",
+        "design",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-05T07:07:39+08:00",
+        "review_after": "2026-12-08T07:07:39+08:00"
+      },
+      "signup": "2026年12月至2027年1月，登录活动官网注册投稿。",
+      "schedule": "活动周期2026年12月至2027年2月；2027年2月线上评审，2027年3月线下路演。",
+      "summary": "来源：我爱竞赛网。共青团中央宣传部指导，中国人民大学、共青团福建省委、中共南平市委、南平市人民政府主办的全国青年创意征集活动。",
+      "search": "中华优秀传统文化 创意征集 青年 武夷论坛 数字焕活",
+      "official_url": "https://www.52jingsai.com/article-24238-1.html",
+      "official_site": "https://ds.nptkkj.com",
+      "organizer": "中国人民大学、共青团福建省委、中共南平市委、南平市人民政府",
+      "prestige": 5
     }
   ]
 }
