@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-05T07:07:43.283798+08:00",
+  "last_updated": "2026-12-06T07:06:19+08:00",
   "source": "CampBrief Auto",
-  "total": 305,
+  "total": 310,
   "tiers": [
     {
       "key": "all",
@@ -190,8 +190,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1684,8 +1684,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1708,8 +1708,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1769,8 +1769,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1848,8 +1848,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1910,8 +1910,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -1933,8 +1933,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -4919,7 +4919,7 @@
         "innovation",
         "business"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5094,7 +5094,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5333,7 +5333,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5759,7 +5759,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5992,8 +5992,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -6017,8 +6017,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -6040,8 +6040,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -6079,8 +6079,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6102,8 +6102,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6226,8 +6226,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       }
     },
     {
@@ -6386,7 +6386,7 @@
         "computer",
         "robot"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6487,8 +6487,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       },
       "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
       "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
@@ -6533,8 +6533,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-03T07:23:12+08:00",
-        "review_after": "2026-12-05T07:23:12+08:00"
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
       },
       "signup": "即日起-2026年12月（多场次，任选一场）",
       "schedule": "最近一场考试：2026年12月18日-19日（18日18:00至19日18:00），线上单机位考试",
@@ -6552,7 +6552,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6594,6 +6594,125 @@
       "official_site": "https://ds.nptkkj.com",
       "organizer": "中国人民大学、共青团福建省委、中共南平市委、南平市人民政府",
       "prestige": 5
+    },
+    {
+      "id": "comp-52jingsai-4b8335f0c8b2",
+      "name": "2026年第八届全国高校创新英语挑战赛（NCIECC）英语词汇赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-01-14",
+        "verified_at": "2026-12-06T07:06:19+08:00"
+      },
+      "signup": "即日起至2027年1月14日（报名及初赛）",
+      "schedule": "初赛同期；决赛及获奖公示安排见大赛官网",
+      "summary": "来源：我爱竞赛网。全国高校创新英语挑战赛组委会、《海外英语》杂志主办的英语词汇专项赛事。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-23914-1.html",
+      "official_site": "http://www.nciecc.com/words.php",
+      "organizer": "全国高校创新英语挑战赛组委会、《海外英语》杂志",
+      "prestige": 4
+    },
+    {
+      "id": "comp-52jingsai-9a3dd181045d",
+      "name": "2026年第五届创研杯大学生英语写作竞赛（秋季赛）",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2026-12-25",
+        "verified_at": "2026-12-06T07:06:19+08:00"
+      },
+      "signup": "即日起至2026年12月25日中午12点",
+      "schedule": "题目发布12月15日；作文上传12月15日-12月25日；获奖公布2027年1月中旬",
+      "summary": "来源：我爱竞赛网。华夏文化促进会素质教育委员会主办的创研杯英语写作秋季赛。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-23522-1.html",
+      "official_site": "http://cycupzt.52jingsai.com",
+      "organizer": "华夏文化促进会素质教育委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-b5d7c96122c5",
+      "name": "第四届中华优秀传统文化大会",
+      "tier": "hobby",
+      "fields": [
+        "other"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-10-17",
+        "verified_at": "2026-12-06T07:06:19+08:00"
+      },
+      "signup": "即日起至2027年10月17日",
+      "schedule": "线上知识答题，时间安排见官网",
+      "summary": "来源：我爱竞赛网。华夏文化促进会素质教育委员会主办的传统文化知识答题活动。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24227-1.html",
+      "official_site": "http://ctwh.52jingsai.com/",
+      "organizer": "华夏文化促进会素质教育委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-dd7ff3624148",
+      "name": "2027第七届智能无人系统应用挑战赛",
+      "tier": "hobby",
+      "fields": [
+        "engineering",
+        "robot",
+        "ai"
+      ],
+      "status": "pending",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-06T07:06:19+08:00",
+        "review_after": "2026-12-09T07:06:19+08:00"
+      },
+      "signup": "报名截止时间待后续通知",
+      "schedule": "比赛时间：2027年7月（拟），地点：南京理工大学江阴校区",
+      "summary": "来源：我爱竞赛网。高校与学会联合主办的无人系统学科竞赛，第一轮通知已发布。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24240-1.html",
+      "official_site": "http://www.icaus.cn",
+      "organizer": "南京理工大学、国防科技大学、西北工业大学、中国航空学会、中国惯性技术学会、中国航天基金会、复杂系统控制与智能协同全国重点实验室",
+      "prestige": 5
+    },
+    {
+      "id": "comp-saikr-099730b760a8",
+      "name": "第八届CRH大学生程序设计大赛——算法能力赛道",
+      "tier": "hobby",
+      "fields": [
+        "computer"
+      ],
+      "status": "ongoing",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2026-12-04",
+        "event_start": "2026-12-05",
+        "event_end": "2026-12-06",
+        "verified_at": "2026-12-06T07:06:19+08:00"
+      },
+      "signup": "报名已于2026年12月4日截止",
+      "schedule": "第二场考试：2026年12月5日10:00—12月6日23:00，任选30分钟答题",
+      "summary": "来源：赛氪。湖南省机器人科技教育学会主办的程序设计线上竞赛，设C/C++/Python/Java算法赛道。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/CRH260801",
+      "official_site": "",
+      "organizer": "湖南省机器人科技教育学会",
+      "prestige": 3
     }
   ]
 }
