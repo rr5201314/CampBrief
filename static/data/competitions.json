@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T07:06:19+08:00",
+  "last_updated": "2026-12-07T07:05:37+08:00",
   "source": "CampBrief Auto",
   "total": 310,
   "tiers": [
@@ -5634,7 +5634,7 @@
       "fields": [
         "language"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6386,7 +6386,7 @@
         "computer",
         "robot"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6696,7 +6696,7 @@
       "fields": [
         "computer"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
