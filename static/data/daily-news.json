@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T10:02:58+08:00",
+  "last_updated": "2026-12-07T13:05:21+08:00",
   "source": "CampBrief Auto",
-  "total": 840,
+  "total": 844,
   "items": [
     {
       "id": "news-d968cd28d3772e76",
@@ -16,6 +16,58 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "36氪"
+    },
+    {
+      "id": "news-f8da5aab113b4dfd",
+      "title": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文并限时免费",
+      "url": "https://daily.juya.uk/issues/2026-12-07/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:34:39+00:00",
+      "summary": "OpenCode 宣布 SubQ Savant 1.4 已上线，支持 400 万上下文与文本、图像、PDF 多模态输入，未来几天可免费使用。",
+      "detail": "OpenCode 宣布 Subquadratic 的 SubQ Savant 1.4 已在其平台上线，支持 400 万上下文，接受文本、图像和 PDF 输入，并称该模型不使用用户数据进行训练。模型未来几天在 OpenCode 上免费开放。此前 12 月 3 日发布的 SubQ Savant 以付费 API 形式提供，此次上线 OpenCode 并限免属于新的使用渠道与价格变化。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-c7e3ac7c6ebce0c1",
+      "title": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 向所有用户开放",
+      "url": "https://daily.juya.uk/issues/2026-12-07/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:34:39+00:00",
+      "summary": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 向所有用户开放，可使用 M4 模型，支持分配任务、跟踪进度并连接微信远程使用。",
+      "detail": "MiniMax 推出 AI 助手 Bunny，已在 MiniMax Code 向所有用户开放，可使用最新的 M4 模型，目前处于早期 beta 阶段。据官网介绍，Bunny 可连接本地文件、工具和浏览器，帮助处理编程与办公任务；内置的 Bunny 担任 AI Chief，管理用户所有会话、分配任务、跟踪进度并检查结果。用户还可将 Bunny 连接到微信远程使用。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-ff22b5259ffadd6d",
+      "title": "MiniMax 创始人：M3 失败后全公司转向大模型，M4 或为国内最好模型",
+      "url": "https://daily.juya.uk/issues/2026-12-07/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:34:39+00:00",
+      "summary": "MiniMax 创始人闫俊杰称 M3 表现不佳后公司重构组织并全公司投入大模型研发，M4 或为国内最好模型，将开源 Harness 降低推理成本。",
+      "detail": "MiniMax 创始人闫俊杰在伙伴日表示，M3 表现不佳是因当时只有一个部门在做语言模型，此后公司重构组织与技术基础设施，全公司投入大模型研发。他认为 M4 可能是目前国内最好的模型，基于 2.7T base，预训练后又做两个月强化学习，构建二十几个专家模型再整合。针对 M4 价格偏高，他称将很快开源 Harness，通过 ToolSearch、Prefix-Cache、PTC 降低推理成本。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-a9897d13b11fcba5",
+      "title": "微软 CEO 纳德拉发文：AI 落地别只追最强模型，要按任务算性价比",
+      "url": "https://daily.juya.uk/issues/2026-12-07/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:34:39+00:00",
+      "summary": "微软 CEO 纳德拉发文称企业落地 AI 应按任务难度搭配模型与工具，用可验证的业务成果算清性价比，并提醒关注安全对齐问题。",
+      "detail": "微软 CEO 纳德拉发表长文，指出企业落地 AI 的关键不是给每项任务配最强模型，而是按难度搭配大模型、小模型与上下文工具，用可验证的业务成果写 evals 衡量表现。他以 GitHub Copilot Fusion 多模型编排、联合利华微调开源模型处理贸易索赔为例，说明合理组合能大幅降本并保持前沿效果。他还提醒，随着模型深入网络、密码学与生物等双用途领域，安全对齐的技术理解仍显不足。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
     },
     {
       "id": "news-80157779a276af8b",
