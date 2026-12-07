@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T07:05:37+08:00",
+  "last_updated": "2026-12-08T07:08:37+08:00",
   "source": "CampBrief Auto",
-  "total": 310,
+  "total": 311,
   "tiers": [
     {
       "key": "all",
@@ -5171,7 +5171,7 @@
         "ai",
         "innovation"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6712,6 +6712,29 @@
       "official_url": "https://www.saikr.com/vse/CRH260801",
       "official_site": "",
       "organizer": "湖南省机器人科技教育学会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-591728dff8ef",
+      "name": "2026年第六届“应急科普华夏行”学生急救技能科普竞赛",
+      "tier": "hobby",
+      "fields": [
+        "medical"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2026-12-10",
+        "verified_at": "2026-12-08T07:08:37+08:00"
+      },
+      "signup": "即日起-2026年12月10日，免费参加，60分以上可申领电子证书",
+      "schedule": "答题时间：即日起-2026年12月10日，限时30分钟",
+      "summary": "来源：我爱竞赛网。中国灾害防御协会科普教育培训分会主办的公益急救技能科普答题，面向全国中小学生、大学生免费开放，60分以上可申领电子证书。",
+      "search": "应急科普华夏行 急救技能 科普竞赛 公益答题",
+      "official_url": "https://www.52jingsai.com/article-23849-1.html",
+      "official_site": "http://jijiu.52jingsai.com",
+      "organizer": "中国灾害防御协会科普教育培训分会",
       "prestige": 3
     }
   ]
