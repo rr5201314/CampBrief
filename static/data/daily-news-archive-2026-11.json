@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T10:04:25+08:00",
+  "last_updated": "2026-12-08T13:06:39+08:00",
   "items": [
     {
       "id": "news-fce9a3c61a30e5d0",
@@ -2126,6 +2126,101 @@
       "priority": 2,
       "category": "sports",
       "source": "The Guardian Sport"
+    },
+    {
+      "id": "news-78f9603028067d35",
+      "title": "美国法院允许 Claude Max 用量宣传案部分主张继续",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "加州联邦法院认为 Claude Max“5 倍或 20 倍用量”宣传可能误导消费者，允许部分诉讼主张继续。",
+      "detail": "法官指出消费者可能把月付套餐倍数理解为月度用量，而实际提高主要按 5 小时会话计算，周额度未按同倍增加。法院仅允许过失虚假陈述和违约等部分主张继续，驳回多项请求；这不是已认定 Anthropic 违法。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-2966906fd332c118",
+      "title": "报道称 Anthropic IPO 估值遭质疑，下周启动路演",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "据报道，部分潜在投资者认为 Anthropic 1.5 万亿美元估值偏高，预期更接近 1 万亿至 1.25 万亿美元；公司仍计划下周启动路演。",
+      "detail": "路透社等媒体报道称，部分投资者认为 1.5 万亿美元估值处于预期高端，可能需要更大折价才能锁定认购；CNBC 援引投资者说法称 1 万亿至 1.25 万亿美元更可能，《华尔街日报》称也有投资者认为接近 1 万亿美元。投资者转趋谨慎与科技股抛售、季度亏损及巨额 AI 基建支出有关。The Information 称公司仍计划下周启动路演，争取 11 月 16 日当周在纳斯达克挂牌，代码 ANT。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-2ea23ff720f9f68b",
+      "title": "OpenCode 推出 Browse，让 Agent 操作用户真实浏览器",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "OpenCode 发布 Browse，由 MCP 服务器和 Chromium 扩展让 Agent 操作用户已有标签页、登录状态与扩展。",
+      "detail": "Agent 可打开标签、截图、录屏并导出 HAR；登录、双重验证和付款等步骤会交还用户完成。Browse 支持 OpenCode、Claude Code、Cursor、Codex 等 MCP 客户端，并提供站点允许列表。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-ea49c90af12dd7f1",
+      "title": "OpenAI Dots 可使用邮件验证码代用户完成网站登录",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "OpenAI Dots 可读取已连接收件箱收到的登录验证码，代用户完成登录；用户可按次授权或允许自动填写。",
+      "detail": "OpenAI 产品团队成员称，用户收到登录提示时可选择让 dot 使用一次验证码，或始终允许自动填入。该功能涉及用户连接的收件箱和授权提示，更多登录改进仍在开发中。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-a4e4ee41d166229f",
+      "title": "OpenAI CFO 称继续考虑 2027 年上市",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "OpenAI 首席财务官 Sarah Friar 表示公司将继续考虑在 2027 年上市，美国中期选举不会改变这一计划。",
+      "detail": "Friar 在接受 CNBC 采访时称，除融资外，上市还与其让 AGI 造福人类的使命相关，她希望把 AI 创造的经济价值带给更多人，而不是只限于机构，因此对公开募股感到期待。谈及美国中期选举时，她表示没有发生对公司的重大改变，上市计划不受影响；如果选举让外界更关注数据中心与社区，OpenAI 会继续深入社区并建立信任。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-e0ed7300a94c3690",
+      "title": "Cua 与 Scale AI 发布后台桌面操作基准 Cua Driver Bench",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "Cua 与 Scale AI 推出 Cua Driver Bench，评测智能体能否在不抢占用户前台窗口时完成 macOS 桌面任务。",
+      "detail": "该基准在 10 项 macOS 任务上报告完全通过率：Cua Driver 58%、Codex computer use 33%、Vercel agent-desktop 20%、browser-use 3%。分数来自发布方基准，不能代表所有桌面使用场景。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "juya AI 日报"
+    },
+    {
+      "id": "news-abbb1be29cd5799e",
+      "title": "OpenCode 创始人回应模型卡顿：正在增加容量",
+      "url": "https://daily.juya.uk/issues/2026-11-08/",
+      "date": "2026-11-08",
+      "published": "2026-11-08T02:08:44+00:00",
+      "summary": "用户反映 OpenCode 上的 DeepSeek V4.1 Flash 响应缓慢，创始人 Frank Wang 表示正在增加大量容量，预计情况会逐步改善。",
+      "detail": "近日有用户反映 OpenCode 上的 DeepSeek V4.1 Flash 响应缓慢，连基本任务也难以完成。OpenCode 创始人 Frank Wang 回应称正在增加大量容量，预计情况会逐步改善。另一位创始人 dax 表示，随着业务增长，他难以跟进所有事务，用户遇到推理或 Go 相关问题时可联系更专注于这些事务的 Frank Wang。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报"
     }
   ]
 }
