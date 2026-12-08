@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T10:02:58+08:00",
+  "last_updated": "2026-12-08T10:04:25+08:00",
   "items": [
     {
       "id": "news-fce9a3c61a30e5d0",
@@ -2059,6 +2059,73 @@
       "priority": 1,
       "category": "fun",
       "source": "Atlas Obscura"
+    },
+    {
+      "id": "news-c8fae8c78a200a55",
+      "title": "威利·哈钦森击败布阿齐，夺得 WBC 轻重量级世界冠军",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cqx2vw8demexo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-07",
+      "published": "2026-11-07T23:26:08+00:00",
+      "summary": "威利·哈钦森在曼彻斯特以点数击败乔舒亚·布阿齐，赢得 WBC 轻重量级世界冠军，完成对 2024 年失利的复仇。",
+      "detail": "三名裁判分别以 117 比 112、115 比 113 和 115 比 113 判哈钦森获胜。比赛原定争夺临时头衔，因美国拳手 David Benavidez 放弃 WBC 金腰带升组而改为正式头衔争夺。哈钦森成为自 2017 年 Nathan Cleverly 之后首位英国 WBC 轻重量级冠军。",
+      "image": "",
+      "priority": 2,
+      "category": "sports",
+      "source": "BBC Sport"
+    },
+    {
+      "id": "news-fd5ed6d3dfb71d2d",
+      "title": "ESA Hera 探测器拍下 DART 撞击后的小行星近照",
+      "url": "https://www.solidot.org/story?sid=85825",
+      "date": "2026-11-08",
+      "published": "2026-11-08T00:17:09+08:00",
+      "summary": "ESA Hera 探测器拍下 Didymos 双小行星系统的近距离照片，并将继续调查 NASA DART 撞击 Dimorphos 后对系统的影响。",
+      "detail": "Didymos 直径约 780 米，绕行它的 Dimorphos 直径约 151 米。NASA DART 于 2022 年撞击 Dimorphos，ESA Hera 任务将近距离研究撞击对其轨道和表面的影响。Hera 从约 60 公里外拍摄的首批照片中，Dimorphos 大部分处于阴影，主星 Didymos 清晰可见。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-a69ac6872016b149",
+      "title": "FAA 计划在 2028 年底前淘汰空管系统中的软盘",
+      "url": "https://www.solidot.org/story?sid=85824",
+      "date": "2026-11-08",
+      "published": "2026-11-08T00:05:40+08:00",
+      "summary": "美国联邦航空管理局计划在 2028 年底前，为逾 400 个空管设施更换仍依赖软盘的旧系统。",
+      "detail": "报道援引 Reuters 称，相关旧系统可追溯至 1980 年代，FAA 计划用 Enterprise Information Display System 取代软盘支持的信息流程。FAA 还在使用 Compaq 计算机，部分替换零件需从 eBay 寻找。此次更新属于美国老旧空管基础设施现代化的一部分。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-88cd7b3495852f6b",
+      "title": "广电总局部署新一轮微短剧治理，重点整治 AI 低俗化与同质化",
+      "url": "https://www.solidot.org/story?sid=85821",
+      "date": "2026-11-07",
+      "published": "2026-11-07T19:19:42+08:00",
+      "summary": "国家广播电视总局部署开展为期两个月的微短剧专项治理，重点针对 AI 微短剧的低俗化、同质化及“盗脸”“偷声”等问题。",
+      "detail": "治理自 11 月 1 日至 12 月底，覆盖内容创作与传播推广。内容治理包括低俗有害内容、未按要求备案审核的特殊题材，以及 AI 创作中的“盗脸”“偷声”问题。总局还将整治改名重复播出、低俗宣传和首页及榜单推荐同质化；官方称今年以来已下架违规微短剧 7.5 万部、处置违规账号 1500 余个。",
+      "image": "",
+      "priority": 3,
+      "category": "ai",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-1a2e86aee15bdd9f",
+      "title": "新西兰击败汤加，晋级橄榄球联赛世界杯决赛",
+      "url": "https://www.theguardian.com/sport/2026/nov/07/new-zealand-tonga-rugby-league-world-cup-semi-final-match-report",
+      "date": "2026-11-07",
+      "published": "2026-11-07T11:25:23+00:00",
+      "summary": "新西兰队在男子橄榄球联赛世界杯半决赛以 34 比 10 击败汤加，继 2013 年后再度闯入决赛。",
+      "detail": "上半场双方比分接近；天气转坏后，新西兰队下半场连得 22 分拉开差距。新西兰将于下周与澳大利亚和萨摩亚之间的胜者争冠。球队若夺冠，将是自 2008 年以来首次赢得世界杯。",
+      "image": "",
+      "priority": 2,
+      "category": "sports",
+      "source": "The Guardian Sport"
     }
   ]
 }
