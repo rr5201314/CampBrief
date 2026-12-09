@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-09T07:08:19+08:00",
+  "last_updated": "2026-12-10T07:36:02+08:00",
   "source": "CampBrief Auto",
-  "total": 311,
+  "total": 312,
   "tiers": [
     {
       "key": "all",
@@ -190,8 +190,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1684,8 +1684,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1708,8 +1708,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1769,8 +1769,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1848,8 +1848,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1887,8 +1887,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1910,8 +1910,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -1933,8 +1933,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -5980,7 +5980,7 @@
       "fields": [
         "design"
       ],
-      "status": "pending",
+      "status": "open",
       "signup": "",
       "schedule": "",
       "summary": "面向大学生的配音艺术赛事，第三届“声声不息”大学生配音大赛。",
@@ -5992,8 +5992,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -6005,7 +6005,7 @@
         "business",
         "science"
       ],
-      "status": "pending",
+      "status": "open",
       "signup": "",
       "schedule": "",
       "summary": "高校大学生数据分析大赛，工创杯系列赛事之一。",
@@ -6017,8 +6017,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -6028,7 +6028,7 @@
       "fields": [
         "language"
       ],
-      "status": "pending",
+      "status": "open",
       "signup": "",
       "schedule": "",
       "summary": "中外传播杯大学生英语阅读大赛，面向高校学生的英语阅读赛事。",
@@ -6040,8 +6040,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -6075,12 +6075,12 @@
         "ai",
         "design"
       ],
-      "status": "pending",
+      "status": "open",
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6098,12 +6098,12 @@
       "fields": [
         "language"
       ],
-      "status": "pending",
+      "status": "open",
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6214,7 +6214,7 @@
       "fields": [
         "science"
       ],
-      "status": "pending",
+      "status": "open",
       "signup": "",
       "schedule": "",
       "summary": "来源：赛氪。大学生环保知识大赛秋季赛。",
@@ -6226,8 +6226,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       }
     },
     {
@@ -6487,8 +6487,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       },
       "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
       "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
@@ -6533,8 +6533,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       },
       "signup": "即日起-2026年12月（多场次，任选一场）",
       "schedule": "最近一场考试：2026年12月18日-19日（18日18:00至19日18:00），线上单机位考试",
@@ -6680,8 +6680,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-06T07:06:19+08:00",
-        "review_after": "2026-12-09T07:06:19+08:00"
+        "verified_at": "2026-12-10T07:36:02+08:00",
+        "review_after": "2026-12-13T07:36:02+08:00"
       },
       "signup": "报名截止时间待后续通知",
       "schedule": "比赛时间：2027年7月（拟），地点：南京理工大学江阴校区",
@@ -6739,6 +6739,32 @@
       "official_site": "http://jijiu.52jingsai.com",
       "organizer": "中国灾害防御协会科普教育培训分会",
       "prestige": 3
+    },
+    {
+      "id": "comp-saikr-4ce30968b69f",
+      "name": "2026年高校大学生医学健康知识大赛",
+      "tier": "hobby",
+      "fields": [
+        "medical"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-09-03",
+        "registration_end": "2026-12-19",
+        "event_start": "2026-12-19",
+        "event_end": "2026-12-19",
+        "verified_at": "2026-12-10T07:36:02+08:00"
+      },
+      "signup": "即日起 — 2026年12月19日（本年度最后一场，报名至12月19日22:00）",
+      "schedule": "第四场（最后一场）：2026年12月19日 09:00–23:00，任选1小时作答。",
+      "summary": "来源：赛氪。面向高校在校学生，不限专业，线上考试。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026YXJK",
+      "official_site": "",
+      "organizer": "贵州省实验医学研究院、高校大学生医学健康知识大赛组委会",
+      "prestige": 4
     }
   ]
 }
