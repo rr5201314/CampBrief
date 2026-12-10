@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T11:04:05.748688+08:00",
+  "last_updated": "2026-12-10T11:02:50.067850+08:00",
   "source": "CampBrief",
   "total": 29,
   "categories": [
@@ -207,8 +207,8 @@
       "status": "open",
       "lifecycle": {
         "mode": "rolling",
-        "verified_at": "2026-12-06T11:04:52.815980+08:00",
-        "review_after": "2026-12-09T11:04:51.815992+08:00"
+        "verified_at": "2026-12-10T11:02:50.067850+08:00",
+        "review_after": "2026-12-13T11:02:49.067850+08:00"
       },
       "fee": "约2170元",
       "schedule": "全年多场",
@@ -218,7 +218,7 @@
       "official_portal": "https://ielts-main.neea.cn/",
       "news_list_url": "https://www.chinaielts.org/press-office",
       "official_url": "https://www.chinaielts.org/press-office/jan-to-march-ielts-seats",
-      "last_updated": "2026-12-06T11:04:52.815980+08:00",
+      "last_updated": "2026-12-10T11:02:50.067850+08:00",
       "timeline": [
         {
           "label": "纸笔退市",
