@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-10T07:36:02+08:00",
+  "last_updated": "2026-12-11T07:05:58.718763+08:00",
   "source": "CampBrief Auto",
-  "total": 312,
+  "total": 313,
   "tiers": [
     {
       "key": "all",
@@ -5882,7 +5882,7 @@
       "fields": [
         "vocational"
       ],
-      "status": "open",
+      "status": "done",
       "signup": "即日起至2026年12月10日（第二场）",
       "schedule": "第二场报名及初赛即日起至2026年12月10日；全国决赛即日起至2026年12月10日；决赛获奖公示预计2027年1月。",
       "summary": "全国大学生教育教学能力大赛，初赛免费答题、决赛提交作品，入选普通高校大学生人文类竞赛分析报告榜单赛事。",
@@ -6315,7 +6315,7 @@
         "innovation",
         "computer"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6724,7 +6724,7 @@
       "fields": [
         "medical"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6765,6 +6765,29 @@
       "official_site": "",
       "organizer": "贵州省实验医学研究院、高校大学生医学健康知识大赛组委会",
       "prestige": 4
+    },
+    {
+      "id": "comp-52jingsai-61391aff3ce5",
+      "name": "第七届全国青年摄影大展",
+      "tier": "official",
+      "fields": [
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-05-31",
+        "verified_at": "2026-12-11T07:05:58.718763+08:00"
+      },
+      "signup": "自征稿启事发布之日起至2027年5月31日24:00截止；通过中国摄影家协会征稿平台或图虫投稿。",
+      "schedule": "大展将于2027年下半年在山东省滕州市举办。",
+      "summary": "来源：我爱竞赛网。中国摄影家协会等主办，面向全国14-44周岁青年摄影人征稿，设纪录类、创意类、特别单元及短视频等类别，免费投稿。",
+      "search": "全国青年摄影大展 中国摄影家协会 2027 征稿 摄影",
+      "official_url": "https://www.52jingsai.com/article-24254-1.html",
+      "official_site": "http://zg.cpanet.cn/",
+      "organizer": "中国摄影家协会、山东省文学艺术界联合会、中共枣庄市委宣传部、滕州市人民政府",
+      "prestige": 7
     }
   ]
 }
