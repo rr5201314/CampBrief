@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-11T07:05:58.718763+08:00",
+  "last_updated": "2026-12-12T07:11:08+08:00",
   "source": "CampBrief Auto",
-  "total": 313,
+  "total": 316,
   "tiers": [
     {
       "key": "all",
@@ -4040,7 +4040,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6788,6 +6788,84 @@
       "official_site": "http://zg.cpanet.cn/",
       "organizer": "中国摄影家协会、山东省文学艺术界联合会、中共枣庄市委宣传部、滕州市人民政府",
       "prestige": 7
+    },
+    {
+      "id": "comp-saikr-17371e4a0c2a",
+      "name": "【重磅认定】第五届全国大学生汉语言文字能力大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-08-24",
+        "registration_end": "2026-12-27",
+        "event_start": "2026-12-27",
+        "event_end": "2026-12-27",
+        "verified_at": "2026-12-12T07:11:08+08:00"
+      },
+      "signup": "2026年8月24日—12月27日",
+      "schedule": "2026年12月27日",
+      "summary": "来源：赛氪。主办方《作文周刊》报社，学术支持山西省写作学会，支持单位中华出版促进会。全国大学生汉语言文字能力赛事。",
+      "search": "汉语言文字 能力大赛 作文周刊 第五届",
+      "official_url": "https://www.saikr.com/vse/HYY5/2026",
+      "official_site": "",
+      "organizer": "《作文周刊》报社",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-40a497900d21",
+      "name": "2026大学生麟创杯人工智能知识竞赛（秋季赛）",
+      "tier": "hobby",
+      "fields": [
+        "ai"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-07-13",
+        "registration_end": "2026-12-20",
+        "verified_at": "2026-12-12T07:11:08+08:00"
+      },
+      "signup": "2026年7月13日—12月20日",
+      "schedule": "",
+      "summary": "来源：赛氪。主办方中国技术市场协会数智技术专业委员会、中创世技科技推广（北京）有限公司。",
+      "search": "麟创杯 人工智能 知识竞赛 秋季赛",
+      "official_url": "https://www.saikr.com/vse/LCBRGZN02",
+      "official_site": "",
+      "organizer": "中国技术市场协会数智技术专业委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-bce6d6511776",
+      "name": "第十一届全国大学生集成电路创新创业大赛（集创赛）",
+      "tier": "official",
+      "fields": [
+        "engineering",
+        "computer",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-12-11",
+        "registration_end": "2027-03-05",
+        "event_start": "2026-12-11",
+        "event_end": "2027-07-31",
+        "verified_at": "2026-12-12T07:11:08+08:00"
+      },
+      "signup": "2026年12月11日—2027年3月5日",
+      "schedule": "初赛作品提交截止2027年4月1日；分赛区决赛2027年5月；全国总决赛2027年7月",
+      "summary": "来源：赛氪。工业和信息化部人才交流中心主办的全国大学生集成电路创新创业大赛（第十一届），含校内选拔、初赛、分赛区决赛与全国总决赛。",
+      "search": "集创赛 集成电路 创新创业 第十一届 ciciec",
+      "official_url": "https://www.saikr.com/vse/univ/ciciec/11",
+      "official_site": "",
+      "organizer": "工业和信息化部人才交流中心",
+      "prestige": 8
     }
   ]
 }
