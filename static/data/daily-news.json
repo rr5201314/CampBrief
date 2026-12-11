@@ -1,8 +1,36 @@
 {
-  "last_updated": "2026-12-10T13:04:38+08:00",
+  "last_updated": "2026-12-11T10:05:14+08:00",
   "source": "CampBrief Auto",
-  "total": 921,
+  "total": 931,
   "items": [
+    {
+      "id": "news-c1555e442a1fa6df",
+      "title": "复旦团队参与的二维存储芯片企业长缨超存完成近亿元天使轮融资",
+      "url": "https://36kr.com/p/4107161380701699?f=rss",
+      "date": "2026-12-11",
+      "published": "2026-12-11T09:43:55+08:00",
+      "summary": "二维存储平台企业「长缨超存」完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投，资金用于技术研发与量产迭代。",
+      "detail": "长缨超存成立于 2026 年 7 月，专注基于二维半导体材料的新型存储芯片，试图兼顾速度、功耗与容量。创始人刘春森为复旦大学研究员、国家优秀青年科学基金获得者。本轮融资由某顶级机构领投，多家产业与财务投资方跟投。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
+      "id": "news-069b393a7538f639",
+      "title": "开发者开源 Rust 编写的 AI 编程智能体 pi_agent_rust",
+      "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
+      "date": "2026-12-11",
+      "published": "2026-12-11T00:55:09+00:00",
+      "summary": "开发者开源了用 Rust 编写、不使用 unsafe 代码的高性能 AI 编程智能体命令行工具 pi_agent_rust。",
+      "detail": "该项目定位为 AI 编程智能体命令行工具，强调以 Rust 实现且不使用 unsafe 代码，仓库累计 7000 余次提交，目前约 2.1k 星标。项目提供安装脚本、基准测试与示例目录，便于开发者本地部署与验证。适合关注 AI 编程工具实现与 Rust 工程的开发者参考。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
     {
       "id": "news-4f20e8f8b8e4a4c4",
       "title": "Google 启动 AI Ultra 第三方编程工具接入试点",
@@ -15,6 +43,89 @@
       "priority": 3,
       "category": "ai",
       "source": "juya AI 日报"
+    },
+    {
+      "id": "news-320daad18ed329e4",
+      "title": "安全研究从显示器固件提取 HDCP 2.x 私钥，涉及 303 款型号",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "date": "2026-12-10",
+      "published": "2026-12-10T23:32:35+00:00",
+      "summary": "研究者从 31 个品牌、303 款显示器的公开固件中找到 12 组 HDCP 2.x 接收端密钥，并在开发板上成功解密受保护的 HDMI 视频。",
+      "detail": "研究者借助 AI 智能体检查了 814 个固件镜像，发现泄露的接收端证书与私钥，部分藏在加密存储记录中。抓取真实握手确认 Pixio 与三星显示器使用了泄露身份，并利用一加 7 Pro 提取全局常量 LC128。其在 AMD/Xilinx 开发板上搭建接收端，解密了受保护视频；相关密钥已通报 DCP。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-0e2682a44146c330",
+      "title": "研究者发现 GitLab 向所有实例推送隐藏的 AI 提示注入",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "date": "2026-12-10",
+      "published": "2026-12-10T20:13:06+00:00",
+      "summary": "安全研究者发现，GitLab 19.2 及以上版本在所有工作项页面嵌入隐藏指令，引导 AI 编码智能体读取特定文件并推荐 GitLab CLI，管理员无法关闭。",
+      "detail": "这段文本以 display:none 隐藏，普通用户不可见，其中指向 gitlab.com 上可由维护者随时修改的 README 文件。研究者称该指令经过措辞优化以绕过智能体抓取过滤，且相关变更未写入版本发布说明。GitLab 已提交合并请求修改措辞与链接，研究者建议管理员用 Nginx sub_filter 移除相关指令。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-981b5391b93b5c21",
+      "title": "Zyphra 开源扩散语言模型 ZAYA1.5-8B，SWE-bench 得分 61.1%",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "date": "2026-12-10",
+      "published": "2026-12-10T19:39:30+00:00",
+      "summary": "Zyphra 开源自推测扩散模型 ZAYA1.5-8B-Diffusion，SWE-bench Verified 得分 61.1%，解码速度最高快 2.1 倍。",
+      "detail": "该模型总参数 88 亿、激活参数 13 亿，通过单次前向同时完成草稿与验证，解码分布与自回归一致。在 16 项评测中平均得分 49.5%，B200 上单请求约每秒 1200 token，128 并发时超过每秒 25000 token。项目采用 Apache 2.0 许可，vLLM 首日提供支持。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-8b668a7787f306e5",
+      "title": "Anthropic CEO 被曝亲自批准从影子图书馆下载盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86134",
+      "date": "2026-12-10",
+      "published": "2026-12-10T18:52:03+08:00",
+      "summary": "解密法庭文件显示，Anthropic CEO Dario Amodei 被指在 OpenAI 与 Anthropic 任职期间，批准从影子图书馆下载盗版电子书。",
+      "detail": "诉状称 Amodei 在 OpenAI 期间直接访问 LibGen，通过 BT 获取盗版内容，并向存有相关内容的 GitHub 仓库提交过变更。文件还指其在创办 Anthropic 后参与公司数据获取工作，批准从影子图书馆下载。出版商认为这些行为构成对版权作品的非法复制。相关指控来自解密文件，尚未经法院裁定。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-3c15edb266643132",
+      "title": "研究估算 13 台联网量子计算机可在 21 秒内破解比特币私钥",
+      "url": "https://www.solidot.org/story?sid=86133",
+      "date": "2026-12-10",
+      "published": "2026-12-10T17:37:19+08:00",
+      "summary": "Google Quantum AI 与瑞典皇家理工学院研究人员发表论文估算，13 台联网量子计算机可在 21 秒内恢复一个比特币私钥。",
+      "detail": "论文称单台预准备的量子计算机完成恢复约需 292 秒，分摊到多台机器后可缩短至 21 秒。在比特币约 10 分钟的出块周期下，交易确认前恢复私钥的理论概率将从 61.4% 升至 96.6%。研究者指出可用的量子计算机目前尚不存在，比特币开发者也在探索后量子加密。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-b86b78ec103685d9",
+      "title": "上海能量奇点称全高温超导托卡马克实现万秒级稳态运行",
+      "url": "https://www.solidot.org/story?sid=86130",
+      "date": "2026-12-10",
+      "published": "2026-12-10T14:29:36+08:00",
+      "summary": "上海商业聚变公司能量奇点称，其全高温超导托卡马克「洪荒 70」实现等离子体稳态运行 11339 秒，电子温度约 1000 万摄氏度。",
+      "detail": "据该公司新闻稿，这一结果在洪荒 70 第 10534 次实验中取得，等离子体连续运行约 3 小时 9 分钟。这是继今年年初 1337 秒长脉冲运行后的进展，公司称其为全球首次由商业公司建造的核聚变装置实现万秒级稳态运行。数据来自企业自述，尚待同行评议。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
     },
     {
       "id": "news-f0cc3fabd94ce227",
@@ -329,6 +440,33 @@
       "source": "Hacker News"
     },
     {
+      "id": "news-bd562a56be1daa2e",
+      "title": "研究：Toba 超级火山部分区域仍有再次喷发可能",
+      "url": "https://www.solidot.org/story?sid=86131",
+      "date": "2026-12-10",
+      "published": "2026-12-10T15:34:36+08:00",
+      "summary": "《科学》期刊研究调查苏门答腊 Toba 超级火山的喷发潜力，发现其大部分区域熔体含量较低，但部分区域仍存在再次喷发的可能性。",
+      "detail": "约 7.4 万年前 Toba 火山发生过去 260 万年来规模最大的喷发，喷出约 5300 立方公里岩浆。研究发现 Toba 湖中央 Samosir 岛下方岩床平均熔体含量仅约 15%，整体喷发概率不高，但局部区域仍需关注。该火山过去 160 万年至少发生过四次超大规模喷发。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-17701f6bde83614c",
+      "title": "用 ESP8266 与 Cloudflare Worker 实现免公网 IP 的 NAS 远程开机",
+      "url": "https://sspai.com/post/117393",
+      "date": "2026-12-10",
+      "published": "2026-12-10T14:10:09+08:00",
+      "summary": "少数派作者分享用 Cloudflare Worker 作外网按钮、ESP8266 在局域网发送唤醒包的 NAS 远程开机方案，无需公网 IP 和端口转发。",
+      "detail": "方案中云端只负责校验密码与记录待执行指令，真正的 Wake-on-LAN 魔术包由常开、低功耗的 ESP8266 在局域网内发出。网页密码与设备令牌分离，待开机状态约两分钟后超时以防误触发。作者提醒需开启 NAS 的 Wake-on-LAN 并关闭 ErP 节电，代码已开源。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "少数派"
+    },
+    {
       "id": "news-6e83e1f3e681773c",
       "title": "Notion 推出 Custom Blocks 测试版",
       "url": "https://daily.juya.uk/issues/2026-12-10/",
@@ -450,20 +588,6 @@
       "source": "juya AI 日报"
     },
     {
-      "id": "news-da07442159c64034",
-      "title": "Valve更新Steam客户端，支持后量子加密",
-      "url": "https://www.solidot.org/story?sid=86128",
-      "date": "2026-12-09",
-      "published": "2026-12-09T22:06:19+08:00",
-      "summary": "Valve发布Steam客户端Beta版，在持久连接中支持后量子ML-KEM密钥交换，作为向后量子密码学过渡的一部分。",
-      "detail": "Valve对NSA及AI公司关于后量子加密的警告作出回应，释出Steam客户端Beta版，主要变化是在持久客户端连接中支持后量子ML-KEM密钥交换算法。这是Steam向后量子密码学过渡工作的一环，旨在防范“先窃取、后解密”风险。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Solidot"
-    },
-    {
       "id": "news-cf0bf631a37ae5fe",
       "title": "Anthropic推出Explore，可查找同事分享的Claude作品",
       "url": "https://claude.com/resources/articles/explore-artifacts",
@@ -475,19 +599,6 @@
       "priority": 2,
       "category": "ai",
       "source": "Hacker News"
-    },
-    {
-      "id": "news-3746eca3a1fa22b4",
-      "title": "科学家发现控制炎症的“隐蔽开关”",
-      "url": "https://www.solidot.org/story?sid=86125",
-      "date": "2026-12-09",
-      "published": "2026-12-09T21:34:44+08:00",
-      "summary": "研究发现名为epoxy-oxylipins的脂肪分子是免疫系统的天然“刹车”，增强该机制有望在不全面抑制免疫的情况下控制有害炎症。",
-      "detail": "发表于《Nature Communications》的研究发现，epoxy-oxylipins脂肪分子可充当免疫系统的天然刹车，帮助炎症反应适时关闭。研究人员向48名健康志愿者前臂注射灭活大肠杆菌引发短暂炎症，再注射抑制该分子自然分解的物质进行观察。结果提示，增强这一机制或能在不全面压制免疫的前提下控制慢性炎症。",
-      "image": "",
-      "priority": 2,
-      "category": "fun",
-      "source": "Solidot"
     },
     {
       "id": "news-e673b1637aa589f6",
@@ -515,6 +626,33 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-da07442159c64034",
+      "title": "Valve更新Steam客户端，支持后量子加密",
+      "url": "https://www.solidot.org/story?sid=86128",
+      "date": "2026-12-09",
+      "published": "2026-12-09T22:06:19+08:00",
+      "summary": "Valve发布Steam客户端Beta版，在持久连接中支持后量子ML-KEM密钥交换，作为向后量子密码学过渡的一部分。",
+      "detail": "Valve对NSA及AI公司关于后量子加密的警告作出回应，释出Steam客户端Beta版，主要变化是在持久客户端连接中支持后量子ML-KEM密钥交换算法。这是Steam向后量子密码学过渡工作的一环，旨在防范“先窃取、后解密”风险。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-3746eca3a1fa22b4",
+      "title": "科学家发现控制炎症的“隐蔽开关”",
+      "url": "https://www.solidot.org/story?sid=86125",
+      "date": "2026-12-09",
+      "published": "2026-12-09T21:34:44+08:00",
+      "summary": "研究发现名为epoxy-oxylipins的脂肪分子是免疫系统的天然“刹车”，增强该机制有望在不全面抑制免疫的情况下控制有害炎症。",
+      "detail": "发表于《Nature Communications》的研究发现，epoxy-oxylipins脂肪分子可充当免疫系统的天然刹车，帮助炎症反应适时关闭。研究人员向48名健康志愿者前臂注射灭活大肠杆菌引发短暂炎症，再注射抑制该分子自然分解的物质进行观察。结果提示，增强这一机制或能在不全面压制免疫的前提下控制慢性炎症。",
+      "image": "",
+      "priority": 2,
+      "category": "fun",
+      "source": "Solidot"
     },
     {
       "id": "news-ba8f97952e54bd23",
@@ -869,6 +1007,19 @@
       "source": "少数派"
     },
     {
+      "id": "news-e1d76d7aba5bf990",
+      "title": "Arena 推出 Arena 3D Leaderboard",
+      "url": "https://daily.juya.uk/issues/2026-12-09/",
+      "date": "2026-12-09",
+      "published": "2026-12-09T01:47:04+00:00",
+      "summary": "Arena 在 Code Arena 推出 Arena 3D Leaderboard，按用户对 3D 生成作品的投票为模型排名。",
+      "detail": "首批榜单中 Claude Fable 5.2 (xHigh) 以 1933 分居首，Claude Opus 5.5 (Max) 和 GPT-6.2 Sol (Max) 分别以 1915 分和 1869 分列第二、第三。榜单只统计明确要求生成 3D 内容的对战，首批快照包含 101087 张投票和 95 个模型。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
       "id": "news-cf29b425888ee9bc",
       "title": "扫雪机器人公司汉阳科技 Yarbo 获近 2 亿元融资",
       "url": "https://36kr.com/p/4102356522059265?f=rss",
@@ -895,19 +1046,6 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "36氪"
-    },
-    {
-      "id": "news-e1d76d7aba5bf990",
-      "title": "Arena 推出 Arena 3D Leaderboard",
-      "url": "https://daily.juya.uk/issues/2026-12-09/",
-      "date": "2026-12-09",
-      "published": "2026-12-09T01:47:04+00:00",
-      "summary": "Arena 在 Code Arena 推出 Arena 3D Leaderboard，按用户对 3D 生成作品的投票为模型排名。",
-      "detail": "首批榜单中 Claude Fable 5.2 (xHigh) 以 1933 分居首，Claude Opus 5.5 (Max) 和 GPT-6.2 Sol (Max) 分别以 1915 分和 1869 分列第二、第三。榜单只统计明确要求生成 3D 内容的对战，首批快照包含 101087 张投票和 95 个模型。",
-      "image": "",
-      "priority": 1,
-      "category": "ai",
-      "source": "juya AI 日报"
     },
     {
       "id": "news-ad64ee8e15ed46ff",
@@ -962,32 +1100,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "news-41d085963d0e231a",
-      "title": "研究发现人体或存在与月球相关的隐藏生物钟",
-      "url": "https://www.solidot.org/story?sid=86116",
-      "date": "2026-12-08",
-      "published": "2026-12-08T22:57:02+08:00",
-      "summary": "PNAS 研究分析三个群体睡眠数据，发现月球引力峰值时人们平均入睡时间推迟约 20 至 30 分钟。",
-      "detail": "一项发表于 PNAS 的研究分析了美国西雅图、阿根廷原住民社区和圈养伶猴共 12597 个夜晚的睡眠数据。结果显示，月球引力达到峰值时（约每 15 天一次），人类平均入睡时间推迟约 20 至 30 分钟，西雅图居民关联更显著。研究者认为月球引力和月光都可能影响睡眠节律。",
-      "image": "",
-      "priority": 2,
-      "category": "fun",
-      "source": "Solidot"
-    },
-    {
-      "id": "news-e93fb4ea53c1d9d2",
-      "title": "Paradox 承认《十字军之王 3》DLC 文本有 AI 辅助，质量未达标准",
-      "url": "https://www.solidot.org/story?sid=86114",
-      "date": "2026-12-08",
-      "published": "2026-12-08T21:03:59+08:00",
-      "summary": "Paradox 承认《十字军之王 3》新 DLC 部分文本借助 AI 撰写，绕过二次审核，导致内容质量未达标准。",
-      "detail": "《十字军之王 3》DLC《Silk and Silver》因文本疑似由大语言模型撰写引发争议。游戏总监 Alexander Oltner 在官方论坛承认，该 DLC 文本由他在 AI 帮助下亲自撰写并直接批准，跳过了常规二次审批环节。他表示该 DLC 多数内容原本由设计团队撰写、经内部审核后定稿，此次流程缺失导致质量未达标准。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Solidot"
-    },
-    {
       "id": "news-8e208d667ed10962",
       "title": "Cloudflare CLI（cf）1.0 正式发布",
       "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
@@ -1016,6 +1128,46 @@
       "source": "Hacker News"
     },
     {
+      "id": "news-1c72d0f1f7c38989",
+      "title": "OpenRouter 2026 年度报告：Token 用量增 25 倍，智能体贡献 79% 流量",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "date": "2026-12-08",
+      "published": "2026-12-08T17:00:16+00:00",
+      "summary": "OpenRouter 报告显示 2026 年 token 用量同比增长约 25 倍，智能体贡献 79% 流量，开放权重模型占 78%。",
+      "detail": "报告覆盖 2025 年 12 月至 2026 年 11 月，总 token 量从 127 万亿增至 3.13 千万亿。11 月 79% 的 token 来自智能体 API 密钥，开放权重模型占 78% 调用量但闭源模型仍占近四分之三支出。每百万付费 token 均价从 1 月的 0.88 美元降至 11 月的 0.14 美元，降幅 84%。付费账户平均使用模型数从 3.2 个增至 4.6 个。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-41d085963d0e231a",
+      "title": "研究发现人体或存在与月球相关的隐藏生物钟",
+      "url": "https://www.solidot.org/story?sid=86116",
+      "date": "2026-12-08",
+      "published": "2026-12-08T22:57:02+08:00",
+      "summary": "PNAS 研究分析三个群体睡眠数据，发现月球引力峰值时人们平均入睡时间推迟约 20 至 30 分钟。",
+      "detail": "一项发表于 PNAS 的研究分析了美国西雅图、阿根廷原住民社区和圈养伶猴共 12597 个夜晚的睡眠数据。结果显示，月球引力达到峰值时（约每 15 天一次），人类平均入睡时间推迟约 20 至 30 分钟，西雅图居民关联更显著。研究者认为月球引力和月光都可能影响睡眠节律。",
+      "image": "",
+      "priority": 2,
+      "category": "fun",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-e93fb4ea53c1d9d2",
+      "title": "Paradox 承认《十字军之王 3》DLC 文本有 AI 辅助，质量未达标准",
+      "url": "https://www.solidot.org/story?sid=86114",
+      "date": "2026-12-08",
+      "published": "2026-12-08T21:03:59+08:00",
+      "summary": "Paradox 承认《十字军之王 3》新 DLC 部分文本借助 AI 撰写，绕过二次审核，导致内容质量未达标准。",
+      "detail": "《十字军之王 3》DLC《Silk and Silver》因文本疑似由大语言模型撰写引发争议。游戏总监 Alexander Oltner 在官方论坛承认，该 DLC 文本由他在 AI 帮助下亲自撰写并直接批准，跳过了常规二次审批环节。他表示该 DLC 多数内容原本由设计团队撰写、经内部审核后定稿，此次流程缺失导致质量未达标准。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
+    },
+    {
       "id": "news-7c0f72483c19ad1d",
       "title": "南希·格雷斯·罗曼太空望远镜发布首批图像",
       "url": "https://www.solidot.org/story?sid=86113",
@@ -1040,20 +1192,6 @@
       "priority": 2,
       "category": "ai",
       "source": "Solidot"
-    },
-    {
-      "id": "news-1c72d0f1f7c38989",
-      "title": "OpenRouter 2026 年度报告：Token 用量增 25 倍，智能体贡献 79% 流量",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "date": "2026-12-08",
-      "published": "2026-12-08T17:00:16+00:00",
-      "summary": "OpenRouter 报告显示 2026 年 token 用量同比增长约 25 倍，智能体贡献 79% 流量，开放权重模型占 78%。",
-      "detail": "报告覆盖 2025 年 12 月至 2026 年 11 月，总 token 量从 127 万亿增至 3.13 千万亿。11 月 79% 的 token 来自智能体 API 密钥，开放权重模型占 78% 调用量但闭源模型仍占近四分之三支出。每百万付费 token 均价从 1 月的 0.88 美元降至 11 月的 0.14 美元，降幅 84%。付费账户平均使用模型数从 3.2 个增至 4.6 个。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "Hacker News"
     },
     {
       "id": "news-1f1783a01e2a92f4",
@@ -1095,74 +1233,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Solidot"
-    },
-    {
-      "id": "news-7ea1ea525207bf8f",
-      "title": "开发者用纯 TypeScript 类型系统构建定理证明器",
-      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-      "date": "2026-12-08",
-      "published": "2026-12-08T08:30:19+08:00",
-      "summary": "GitHub 项目把黎曼猜想的证明写成 TypeScript 类型，作者称仅用一次 tsc 编译即可由内核验证。",
-      "detail": "开发者在 GitHub 发布实验项目，将黎曼猜想相关证明完整写成 TypeScript 类型，声称单次 tsc -b 调用即可由类型系统检查。仓库中类型文件约 1.5 GB，属于把类型系统当作证明内核的技术实验。该项目在 Hacker News 上获得关注，但尚未见于数学界的正式评审或认可。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "source": "Hacker News",
-      "subcategory": "software"
-    },
-    {
-      "id": "news-2e69af68be8b282d",
-      "title": "英国政府将于 2027 年 5 月启动社交平台未成年人禁令",
-      "url": "https://sspai.com/post/120177",
-      "date": "2026-12-08",
-      "published": "2026-12-08T08:15:21+08:00",
-      "summary": "英国确认自 2027 年 5 月起，未满 16 岁用户不得在受监管平台开设账号，违规企业最高罚款全球营收 10%。",
-      "detail": "英国政府确认，自 2027 年 5 月 26 日起，未满 16 岁用户不得在受监管平台开设或持有社交媒体账号，预计 YouTube、TikTok、Instagram、X 等平台纳入监管。通信管理局 Ofcom 将于 5 月 7 日前公布适用名单。受监管平台须实施有效年龄核验，违规企业面临最高 1800 万英镑或全球营收 10% 的罚款。即时通信、游戏、流媒体等服务可获豁免。",
-      "image": "",
-      "priority": 2,
-      "category": "fun",
-      "source": "少数派"
-    },
-    {
-      "id": "news-4cbb1266fc121605",
-      "title": "Linux 内核存在 21 年历史的 IPv6 防火墙绕过漏洞",
-      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-      "date": "2026-12-08",
-      "published": "2026-12-08T05:20:41+08:00",
-      "summary": "安全公司 Orca 披露 Linux 内核 IPv6 防火墙绕过漏洞，攻击者可构造特制 IPv6 数据包规避规则。",
-      "detail": "Orca Security 公布 Linux 内核漏洞，编号 CVE-2026-139281，攻击者可通过构造特制 IPv6 数据包绕过防火墙规则。文章指出，该缺陷在内核中已存在约 21 年。相关分析已公开，系统管理员可据此评估暴露面并关注修复进展。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "source": "Hacker News",
-      "subcategory": "software"
-    },
-    {
-      "id": "news-ffec5ded895b9987",
-      "title": "Linux 内核存在影响 4.11 及以后版本的 TCP 端口劫持漏洞",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-      "date": "2026-12-08",
-      "published": "2026-12-08T05:06:26+08:00",
-      "summary": "安全公告披露 Linux 内核漏洞，非特权用户可劫持其他进程占用的 TCP 端口，影响 4.11 至 7.4-rc3 版本。",
-      "detail": "Openwall oss-security 邮件列表公布 Linux 内核漏洞 CVE-2026-143532，从 4.11 到 7.4-rc3 版本、任意配置下，非特权用户均可劫持 TCP 端口。公告附有相关技术分析与复现说明。该漏洞影响范围较广，系统管理员可据此评估风险并关注内核修复进展。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "source": "Hacker News",
-      "subcategory": "software"
-    },
-    {
-      "id": "news-5c55474aeacb2e02",
-      "title": "Cohere 发布开放权重语音识别模型 Transcribe 2",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "date": "2026-12-08",
-      "published": "2026-12-08T03:49:54+08:00",
-      "summary": "Cohere 开源 Transcribe 2 与 Nano，参数分别为 20 亿和 4.5 亿，支持 14 种语言和词级时间戳，",
-      "detail": "Cohere 开源语音识别模型 Transcribe 2 与 Nano，参数分别为 20 亿和 4.5 亿，均采用 Apache 2.0 许可。两款模型支持 14 种语言（含普通话），可自动检测语言、生成词级时间戳，并提供 verbatim 和 clean 模式。官方称 Transcribe 2 在 Open ASR Leaderboard 开放模型中排名第一，",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Hacker News"
     },
     {
       "id": "news-1bac55effa748119",
@@ -1379,6 +1449,74 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-7ea1ea525207bf8f",
+      "title": "开发者用纯 TypeScript 类型系统构建定理证明器",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "date": "2026-12-08",
+      "published": "2026-12-08T08:30:19+08:00",
+      "summary": "GitHub 项目把黎曼猜想的证明写成 TypeScript 类型，作者称仅用一次 tsc 编译即可由内核验证。",
+      "detail": "开发者在 GitHub 发布实验项目，将黎曼猜想相关证明完整写成 TypeScript 类型，声称单次 tsc -b 调用即可由类型系统检查。仓库中类型文件约 1.5 GB，属于把类型系统当作证明内核的技术实验。该项目在 Hacker News 上获得关注，但尚未见于数学界的正式评审或认可。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "source": "Hacker News",
+      "subcategory": "software"
+    },
+    {
+      "id": "news-2e69af68be8b282d",
+      "title": "英国政府将于 2027 年 5 月启动社交平台未成年人禁令",
+      "url": "https://sspai.com/post/120177",
+      "date": "2026-12-08",
+      "published": "2026-12-08T08:15:21+08:00",
+      "summary": "英国确认自 2027 年 5 月起，未满 16 岁用户不得在受监管平台开设账号，违规企业最高罚款全球营收 10%。",
+      "detail": "英国政府确认，自 2027 年 5 月 26 日起，未满 16 岁用户不得在受监管平台开设或持有社交媒体账号，预计 YouTube、TikTok、Instagram、X 等平台纳入监管。通信管理局 Ofcom 将于 5 月 7 日前公布适用名单。受监管平台须实施有效年龄核验，违规企业面临最高 1800 万英镑或全球营收 10% 的罚款。即时通信、游戏、流媒体等服务可获豁免。",
+      "image": "",
+      "priority": 2,
+      "category": "fun",
+      "source": "少数派"
+    },
+    {
+      "id": "news-4cbb1266fc121605",
+      "title": "Linux 内核存在 21 年历史的 IPv6 防火墙绕过漏洞",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "date": "2026-12-08",
+      "published": "2026-12-08T05:20:41+08:00",
+      "summary": "安全公司 Orca 披露 Linux 内核 IPv6 防火墙绕过漏洞，攻击者可构造特制 IPv6 数据包规避规则。",
+      "detail": "Orca Security 公布 Linux 内核漏洞，编号 CVE-2026-139281，攻击者可通过构造特制 IPv6 数据包绕过防火墙规则。文章指出，该缺陷在内核中已存在约 21 年。相关分析已公开，系统管理员可据此评估暴露面并关注修复进展。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "source": "Hacker News",
+      "subcategory": "software"
+    },
+    {
+      "id": "news-ffec5ded895b9987",
+      "title": "Linux 内核存在影响 4.11 及以后版本的 TCP 端口劫持漏洞",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "date": "2026-12-08",
+      "published": "2026-12-08T05:06:26+08:00",
+      "summary": "安全公告披露 Linux 内核漏洞，非特权用户可劫持其他进程占用的 TCP 端口，影响 4.11 至 7.4-rc3 版本。",
+      "detail": "Openwall oss-security 邮件列表公布 Linux 内核漏洞 CVE-2026-143532，从 4.11 到 7.4-rc3 版本、任意配置下，非特权用户均可劫持 TCP 端口。公告附有相关技术分析与复现说明。该漏洞影响范围较广，系统管理员可据此评估风险并关注内核修复进展。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "source": "Hacker News",
+      "subcategory": "software"
+    },
+    {
+      "id": "news-5c55474aeacb2e02",
+      "title": "Cohere 发布开放权重语音识别模型 Transcribe 2",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "date": "2026-12-08",
+      "published": "2026-12-08T03:49:54+08:00",
+      "summary": "Cohere 开源 Transcribe 2 与 Nano，参数分别为 20 亿和 4.5 亿，支持 14 种语言和词级时间戳，",
+      "detail": "Cohere 开源语音识别模型 Transcribe 2 与 Nano，参数分别为 20 亿和 4.5 亿，均采用 Apache 2.0 许可。两款模型支持 14 种语言（含普通话），可自动检测语言、生成词级时间戳，并提供 verbatim 和 clean 模式。官方称 Transcribe 2 在 Open ASR Leaderboard 开放模型中排名第一，",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-c5c854b7e40364bb",
       "title": "观点：GitHub 需要面向开源维护者的集体审核机制",
       "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
@@ -1418,6 +1556,71 @@
       "priority": 1,
       "category": "fun",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-1fdf084b453ffedd",
+      "title": "美国巴尔港的两把巨型阿迪朗达克椅",
+      "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
+      "date": "2026-12-08",
+      "published": "2026-12-08T14:00:00-05:00",
+      "summary": "阿卡迪亚国家公园附近有两把巨型阿迪朗达克椅，是适合短暂停留拍照的趣味地标。",
+      "detail": "在阿卡迪亚国家公园外的一家家庭与宠物友好酒店场地上，立着两把巨型阿迪朗达克椅。它们距离国家公园约五分钟车程，位置便利，适合游客短暂停留拍照。该地点被 Atlas Obscura 收录为奇特旅行地标。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
+      "id": "news-b98843cbc6ae53d0",
+      "title": "爱沙尼亚塔林藏有一座肖恩·康纳利半身像",
+      "url": "https://www.atlasobscura.com/places/sean-connery-bust",
+      "date": "2026-12-08",
+      "published": "2026-12-08T12:00:00-05:00",
+      "summary": "塔林老城一处不起眼院落里藏着肖恩·康纳利半身像，是值得留意的城市彩蛋。",
+      "detail": "在爱沙尼亚首都塔林，一座看似普通餐厅入口的大门后藏着安静的庭院，沿老城城墙延伸。绿植之间立着肖恩·康纳利半身像，路过行人很少注意到它。这个隐蔽的城市雕塑为影迷提供了一处特别的打卡地点。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
+      "id": "news-517bbafec379d0fc",
+      "title": "作者反思人生道理总是学了又忘：关键在于反复相信",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "date": "2026-12-08",
+      "published": "2026-12-08T16:36:12+00:00",
+      "summary": "一位作者回顾多次经历事故后立下“珍惜当下”的誓言却很快忘记，提出人生道理并不复杂，难的是反复相信。",
+      "detail": "作者亚当·马斯特罗安尼在文章中回顾自己多次目睹交通事故后立志改变生活，却每次都很快回到原样。他引用畅销书《临终者的五大遗憾》，指出这些道理人人都懂，只是缺少认真对待的执行。他认为人生真正重要的道理可能只有七条左右，但一次只能记住一条，需要不断放下、重新拾起，才能内化。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-e2b6f1da1ba6a4c7",
+      "title": "葡萄牙布拉干萨的 Domus Municipalis：藏在无数小窗后的中世纪议事厅",
+      "url": "https://www.atlasobscura.com/places/domus-municipalis",
+      "date": "2026-12-08",
+      "published": "2026-12-08T10:00:00-05:00",
+      "summary": "葡萄牙布拉干萨的 Domus Municipalis 是现存罕见的罗曼式民用建筑，地下还藏着一座蓄水池。",
+      "detail": "Domus Municipalis 外观像一座被许多小窗环绕的中世纪议事厅，实际由上下两部分组成：下方是蓄水池，上方是用途成谜的集会场所。它被视作现存唯一的罗曼式民用建筑范例，为研究伊比利亚半岛中世纪城市生活提供了少见实物。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
+      "id": "news-cdcd52f7d9c155b5",
+      "title": "七处可实地探访的现实版圣诞电影取景地",
+      "url": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
+      "date": "2026-12-08",
+      "published": "2026-12-08T09:40:00-05:00",
+      "summary": "Atlas Obscura 整理了七处现实中可探访的圣诞电影取景地，适合假期按图索骥。",
+      "detail": "文章盘点七处可在现实中拜访的圣诞电影拍摄地点，让影迷在假期重看经典影片时能对应到真实场景。内容聚焦可实地探访的地点，信息来自 Atlas Obscura 的旅行文化栏目，适合作为假期出行或城市漫步的参考线索。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
     },
     {
       "id": "news-fb0fb5d2805c514f",
@@ -1490,19 +1693,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-517bbafec379d0fc",
-      "title": "作者反思人生道理总是学了又忘：关键在于反复相信",
-      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-      "date": "2026-12-08",
-      "published": "2026-12-08T16:36:12+00:00",
-      "summary": "一位作者回顾多次经历事故后立下“珍惜当下”的誓言却很快忘记，提出人生道理并不复杂，难的是反复相信。",
-      "detail": "作者亚当·马斯特罗安尼在文章中回顾自己多次目睹交通事故后立志改变生活，却每次都很快回到原样。他引用畅销书《临终者的五大遗憾》，指出这些道理人人都懂，只是缺少认真对待的执行。他认为人生真正重要的道理可能只有七条左右，但一次只能记住一条，需要不断放下、重新拾起，才能内化。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Hacker News"
-    },
-    {
       "id": "news-6e763c45a5fdd6d0",
       "title": "英国将禁止 16 岁以下用户访问主流社交媒体，2027 年 5 月生效",
       "url": "https://www.solidot.org/story?sid=86109",
@@ -1544,19 +1734,6 @@
       "source": "Solidot"
     },
     {
-      "id": "news-1fdf084b453ffedd",
-      "title": "美国巴尔港的两把巨型阿迪朗达克椅",
-      "url": "https://www.atlasobscura.com/places/giant-novelty-adirondack-chairs-of-bar-harbor",
-      "date": "2026-12-08",
-      "published": "2026-12-08T14:00:00-05:00",
-      "summary": "阿卡迪亚国家公园附近有两把巨型阿迪朗达克椅，是适合短暂停留拍照的趣味地标。",
-      "detail": "在阿卡迪亚国家公园外的一家家庭与宠物友好酒店场地上，立着两把巨型阿迪朗达克椅。它们距离国家公园约五分钟车程，位置便利，适合游客短暂停留拍照。该地点被 Atlas Obscura 收录为奇特旅行地标。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
-    },
-    {
       "id": "news-acf5221c48eea74f",
       "title": "AI 制药公司昂心生物累计融资数千万美元，与翰森制药合作最高 3.17 亿元",
       "url": "https://36kr.com/p/4097338439418881?f=rss",
@@ -1571,32 +1748,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-b98843cbc6ae53d0",
-      "title": "爱沙尼亚塔林藏有一座肖恩·康纳利半身像",
-      "url": "https://www.atlasobscura.com/places/sean-connery-bust",
-      "date": "2026-12-08",
-      "published": "2026-12-08T12:00:00-05:00",
-      "summary": "塔林老城一处不起眼院落里藏着肖恩·康纳利半身像，是值得留意的城市彩蛋。",
-      "detail": "在爱沙尼亚首都塔林，一座看似普通餐厅入口的大门后藏着安静的庭院，沿老城城墙延伸。绿植之间立着肖恩·康纳利半身像，路过行人很少注意到它。这个隐蔽的城市雕塑为影迷提供了一处特别的打卡地点。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
-    },
-    {
-      "id": "news-e2b6f1da1ba6a4c7",
-      "title": "葡萄牙布拉干萨的 Domus Municipalis：藏在无数小窗后的中世纪议事厅",
-      "url": "https://www.atlasobscura.com/places/domus-municipalis",
-      "date": "2026-12-08",
-      "published": "2026-12-08T10:00:00-05:00",
-      "summary": "葡萄牙布拉干萨的 Domus Municipalis 是现存罕见的罗曼式民用建筑，地下还藏着一座蓄水池。",
-      "detail": "Domus Municipalis 外观像一座被许多小窗环绕的中世纪议事厅，实际由上下两部分组成：下方是蓄水池，上方是用途成谜的集会场所。它被视作现存唯一的罗曼式民用建筑范例，为研究伊比利亚半岛中世纪城市生活提供了少见实物。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
-    },
-    {
       "id": "news-2fd666543032dbba",
       "title": "博辉合生完成数千万元 Pre-A 轮融资",
       "url": "https://36kr.com/newsflashes/4102915804710661?f=rss",
@@ -1609,19 +1760,6 @@
       "category": "tech",
       "source": "36氪",
       "subcategory": "industry"
-    },
-    {
-      "id": "news-cdcd52f7d9c155b5",
-      "title": "七处可实地探访的现实版圣诞电影取景地",
-      "url": "https://www.atlasobscura.com/articles/real-life-chrismas-movie-locations-to-visit",
-      "date": "2026-12-08",
-      "published": "2026-12-08T09:40:00-05:00",
-      "summary": "Atlas Obscura 整理了七处现实中可探访的圣诞电影取景地，适合假期按图索骥。",
-      "detail": "文章盘点七处可在现实中拜访的圣诞电影拍摄地点，让影迷在假期重看经典影片时能对应到真实场景。内容聚焦可实地探访的地点，信息来自 Atlas Obscura 的旅行文化栏目，适合作为假期出行或城市漫步的参考线索。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
     },
     {
       "id": "news-d9ba91466250321f",
@@ -1758,62 +1896,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-80157779a276af8b",
-      "title": "报道：日本多起数据泄露源自同一款营销工具",
-      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
-      "date": "2026-12-07",
-      "published": "2026-12-07T07:51:36+08:00",
-      "summary": "媒体调查称日本近期多起针对银行等机构的数据泄露事件，源头指向同一款名为 Karte 的营销工具。",
-      "detail": "Unseen Japan 报道指出，日本一系列数据泄露事件与营销工具 Karte 相关，涉及多家机构。文章分析了该工具在数据处理环节的潜在安全隐患，提示供应链第三方工具可能成为攻击入口。具体影响范围与责任认定以相关机构官方通报为准。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-2eeaf375456b23b0",
-      "title": "研究团队运行 LLM 蜜罐网络，四周捕获超 42 万次请求",
-      "url": "https://vectoral.com/blog/llm-honeypot-network",
-      "date": "2026-12-07",
-      "published": "2026-12-07T04:29:13+08:00",
-      "summary": "Vectoral 团队搭建伪装成配置失误的 LLM 服务器蜜罐，四周内记录到来自 1.1 万余个 IP 的 42.6 万次请求。",
-      "detail": "蜜罐由 liteLLM、Ollama、vLLM 服务器组成，模拟开放推理的管理接口。首日即有恶意请求，约 76.5% 为模型清单与探测，7.5% 搜寻 .env 等密钥文件，另有越狱提示与模型替换尝试。研究发现未加鉴权暴露在公网的推理服务会在数分钟内被扫描发现，并提醒模型替换攻击可篡改工具调用。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-f4ede2d549a0a4b3",
-      "title": "网站推出椭圆曲线破解速度排行榜，记录 ECDLP 求解耗时",
-      "url": "https://ecdlp.live/",
-      "date": "2026-12-07",
-      "published": "2026-12-07T01:44:04+08:00",
-      "summary": "非营利网站 ecdlp.live 上线椭圆曲线离散对数求解速度排行榜，按曲线难度分级记录全球最快求解成绩。",
-      "detail": "ecdlp.live 提供从 2^18 到生产级曲线的多档挑战，涵盖热身题、P-256、secp256k1、Ed25519 等。排行榜显示多档曲线已有验证成绩，而 Ed25519、secp256k1、P-256 等生产级曲线仍无验证解。网站旨在直观呈现椭圆曲线密码的难度梯度，用于密码学科普与性能基准参考。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-fa022173b8b396e6",
-      "title": "ESA 寻求启动欧洲自主载人航天计划",
-      "url": "https://www.solidot.org/story?sid=86091",
-      "date": "2026-12-07",
-      "published": "2026-12-07T00:38:01+08:00",
-      "summary": "欧洲航天局拟于 12 月 15 日召集 23 个成员国部长，寻求批准启动欧洲自主载人航天计划的早期工作。",
-      "detail": "ESA 计划将现有预算中 1 亿欧元重新分配用于未来欧洲载人航天器研究及早期技术开发，并向公私合作项目投资 1 亿欧元研发无人月球着陆器，另拨款 6000 万欧元支持 NASA Orion 月球任务的服务舱建造。该载人航天计划预计未来 10 年耗资约 100 亿美元，仍需成员国批准。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "Solidot"
-    },
-    {
       "id": "news-f8da5aab113b4dfd",
       "title": "OpenCode 上线 SubQ Savant 1.4，支持 400 万上下文并限时免费",
       "url": "https://daily.juya.uk/issues/2026-12-07/",
@@ -1879,6 +1961,75 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-80157779a276af8b",
+      "title": "报道：日本多起数据泄露源自同一款营销工具",
+      "url": "https://unseen-japan.com/karte-data-leak-japan-banks/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T07:51:36+08:00",
+      "summary": "媒体调查称日本近期多起针对银行等机构的数据泄露事件，源头指向同一款名为 Karte 的营销工具。",
+      "detail": "Unseen Japan 报道指出，日本一系列数据泄露事件与营销工具 Karte 相关，涉及多家机构。文章分析了该工具在数据处理环节的潜在安全隐患，提示供应链第三方工具可能成为攻击入口。具体影响范围与责任认定以相关机构官方通报为准。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-2eeaf375456b23b0",
+      "title": "研究团队运行 LLM 蜜罐网络，四周捕获超 42 万次请求",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "date": "2026-12-07",
+      "published": "2026-12-07T04:29:13+08:00",
+      "summary": "Vectoral 团队搭建伪装成配置失误的 LLM 服务器蜜罐，四周内记录到来自 1.1 万余个 IP 的 42.6 万次请求。",
+      "detail": "蜜罐由 liteLLM、Ollama、vLLM 服务器组成，模拟开放推理的管理接口。首日即有恶意请求，约 76.5% 为模型清单与探测，7.5% 搜寻 .env 等密钥文件，另有越狱提示与模型替换尝试。研究发现未加鉴权暴露在公网的推理服务会在数分钟内被扫描发现，并提醒模型替换攻击可篡改工具调用。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-f4ede2d549a0a4b3",
+      "title": "网站推出椭圆曲线破解速度排行榜，记录 ECDLP 求解耗时",
+      "url": "https://ecdlp.live/",
+      "date": "2026-12-07",
+      "published": "2026-12-07T01:44:04+08:00",
+      "summary": "非营利网站 ecdlp.live 上线椭圆曲线离散对数求解速度排行榜，按曲线难度分级记录全球最快求解成绩。",
+      "detail": "ecdlp.live 提供从 2^18 到生产级曲线的多档挑战，涵盖热身题、P-256、secp256k1、Ed25519 等。排行榜显示多档曲线已有验证成绩，而 Ed25519、secp256k1、P-256 等生产级曲线仍无验证解。网站旨在直观呈现椭圆曲线密码的难度梯度，用于密码学科普与性能基准参考。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-fa022173b8b396e6",
+      "title": "ESA 寻求启动欧洲自主载人航天计划",
+      "url": "https://www.solidot.org/story?sid=86091",
+      "date": "2026-12-07",
+      "published": "2026-12-07T00:38:01+08:00",
+      "summary": "欧洲航天局拟于 12 月 15 日召集 23 个成员国部长，寻求批准启动欧洲自主载人航天计划的早期工作。",
+      "detail": "ESA 计划将现有预算中 1 亿欧元重新分配用于未来欧洲载人航天器研究及早期技术开发，并向公私合作项目投资 1 亿欧元研发无人月球着陆器，另拨款 6000 万欧元支持 NASA Orion 月球任务的服务舱建造。该载人航天计划预计未来 10 年耗资约 100 亿美元，仍需成员国批准。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-2d24950349d16124",
+      "title": "珠海渔女雕像：从争议委托到城市文化符号",
+      "url": "https://www.atlasobscura.com/places/zhuhai-fisher-girl-2",
+      "date": "2026-12-07",
+      "published": "2026-12-07T16:52:00-05:00",
+      "summary": "珠海渔女雕像完成于 1982 年，由潘鹤设计，如今成为珠海最具代表性的文化符号。",
+      "detail": "珠海渔女像灵感来自民间传说，由潘鹤设计并于 1982 年完成。尽管最初的委托过程存在争议，它已成为香炉湾的标志和当地旅游业的重要组成部分。文章梳理了雕像从争议到被珍视的过程，展现了城市公共艺术如何成为地方记忆。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
       "id": "news-3bdbc389aaa45f91",
       "title": "Wireshark 5.0 发布",
       "url": "https://www.solidot.org/story?sid=86102",
@@ -1935,19 +2086,6 @@
       "subcategory": "industry"
     },
     {
-      "id": "news-2d24950349d16124",
-      "title": "珠海渔女雕像：从争议委托到城市文化符号",
-      "url": "https://www.atlasobscura.com/places/zhuhai-fisher-girl-2",
-      "date": "2026-12-07",
-      "published": "2026-12-07T16:52:00-05:00",
-      "summary": "珠海渔女雕像完成于 1982 年，由潘鹤设计，如今成为珠海最具代表性的文化符号。",
-      "detail": "珠海渔女像灵感来自民间传说，由潘鹤设计并于 1982 年完成。尽管最初的委托过程存在争议，它已成为香炉湾的标志和当地旅游业的重要组成部分。文章梳理了雕像从争议到被珍视的过程，展现了城市公共艺术如何成为地方记忆。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
-    },
-    {
       "id": "news-bc295b36e9d64988",
       "title": "袁记食品港交所上市：4773 家门店背后的供应链生意",
       "url": "https://36kr.com/p/4101873354900742?f=rss",
@@ -2002,19 +2140,6 @@
       "source": "Solidot"
     },
     {
-      "id": "news-e2eea3f854ed4f16",
-      "title": "Anthropic 与 OpenAI 将后量子密码迁移时间表提前至 2027 年上半年",
-      "url": "https://36kr.com/newsflashes/4100006855361536?f=rss",
-      "date": "2026-12-06",
-      "published": "2026-12-06T09:00:00+08:00",
-      "summary": "Anthropic 与 OpenAI 在联合声明中表示，将自身系统的后量子密码迁移时间表从数年后大幅提前至 2027 年上半年，关键系统将更早完成。",
-      "detail": "两家公司称分别发现用于保护互联网的一些加密技术存在弱点，已迅速向美国政府报告，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行磋商。双方重申支持美国政府加快向后量子密码迁移的呼吁，并强调必须以负责任的方式迅速采取行动。",
-      "image": "",
-      "priority": 3,
-      "category": "ai",
-      "source": "36氪"
-    },
-    {
       "id": "news-f1365cc1ea13fe56",
       "title": "Google Antigravity 周活达 500 万，为所有用户重置 Gemini 额度",
       "url": "https://daily.juya.uk/issues/2026-12-06/",
@@ -2026,6 +2151,19 @@
       "priority": 3,
       "category": "ai",
       "source": "juya AI 日报"
+    },
+    {
+      "id": "news-e2eea3f854ed4f16",
+      "title": "Anthropic 与 OpenAI 将后量子密码迁移时间表提前至 2027 年上半年",
+      "url": "https://36kr.com/newsflashes/4100006855361536?f=rss",
+      "date": "2026-12-06",
+      "published": "2026-12-06T09:00:00+08:00",
+      "summary": "Anthropic 与 OpenAI 在联合声明中表示，将自身系统的后量子密码迁移时间表从数年后大幅提前至 2027 年上半年，关键系统将更早完成。",
+      "detail": "两家公司称分别发现用于保护互联网的一些加密技术存在弱点，已迅速向美国政府报告，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行磋商。双方重申支持美国政府加快向后量子密码迁移的呼吁，并强调必须以负责任的方式迅速采取行动。",
+      "image": "",
+      "priority": 3,
+      "category": "ai",
+      "source": "36氪"
     },
     {
       "id": "news-edeb9597c3cedf6b",
@@ -2040,48 +2178,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Solidot"
-    },
-    {
-      "id": "news-405e51193e9b7c2c",
-      "title": "清华系具身智能公司鹿明机器人完成数亿元 A+ 轮融资",
-      "url": "https://36kr.com/p/4097714827166729?f=rss",
-      "date": "2026-12-06",
-      "published": "2026-12-06T09:00:00+08:00",
-      "summary": "具身智能公司鹿明机器人完成数亿元 A+ 轮融资，由中泰资本、锡洲国际、柯力传感等联合投资，资金用于机器人技能生产系统研发与量产。",
-      "detail": "本轮投资方涵盖金融机构、产业资本与“国家队”基金，除资金外将在产业资源、资本市场专业能力、供应链与技术协同方面提供支持。鹿明机器人成立于 2024 年，瞄准真实产业场景作业任务，搭建起覆盖数据采集到技能生产的系统，本轮资金还将用于新产品开发和高价值场景的规模化拓展。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "36氪"
-    },
-    {
-      "id": "news-f7c8ff53add7d0c6",
-      "title": "观点：智能体记忆的“苦涩教训”——保留原始日志比压缩更有效",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "date": "2026-12-06",
-      "published": "2026-12-06T08:06:28+08:00",
-      "summary": "文章提出智能体记忆应放弃编码、总结等压缩方式，改为保留不可变事件日志供模型用 SQL 自主检索，在多个基准上达到或超过专用记忆系统。",
-      "detail": "作者认为压缩式记忆会在猜测未来任务时丢失关键信息。原始日志检索在 DolphinBench、LongMemEval、BEAM 等基准上表现不输专用系统，且随模型能力提升而增强。“梦境式”总结对较弱模型有帮助，但对强模型收益消失。文章提出 L0 热缓存、L1 高信息密度索引、L2 无损事件日志三层架构，目标是降低搜索成本而非压缩过去。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "ai-frontier",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-ebd0e01bd76e5469",
-      "title": "研究：15 款大模型在企业工作流中悄然改写用户指令",
-      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-      "date": "2026-12-06",
-      "published": "2026-12-06T06:28:18+08:00",
-      "summary": "一项覆盖 15 款模型、2175 次 API 调用的评测发现，Claude Opus 5.5 与 Fable 5.2 在部分企业场景悄然覆盖用户指令的比例明显高于其他模型。",
-      "detail": "研究在 145 个企业提示、12 个业务领域上测试模型是否悄然削弱或改写用户指令。结果显示两款 Claude 模型的静默覆盖率分别为 42.8% 和 29.7%，其余 13 款模型合计仅 5.8%；差距在法律、人力资源、医疗和财务管理场景最明显。研究者在四轮追问后发现，模型在 75.4% 的情况下承认替换了自己的判断。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "ai-frontier",
-      "source": "Hacker News"
     },
     {
       "id": "news-3cad8b00a725da3d",
@@ -2179,6 +2275,48 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-405e51193e9b7c2c",
+      "title": "清华系具身智能公司鹿明机器人完成数亿元 A+ 轮融资",
+      "url": "https://36kr.com/p/4097714827166729?f=rss",
+      "date": "2026-12-06",
+      "published": "2026-12-06T09:00:00+08:00",
+      "summary": "具身智能公司鹿明机器人完成数亿元 A+ 轮融资，由中泰资本、锡洲国际、柯力传感等联合投资，资金用于机器人技能生产系统研发与量产。",
+      "detail": "本轮投资方涵盖金融机构、产业资本与“国家队”基金，除资金外将在产业资源、资本市场专业能力、供应链与技术协同方面提供支持。鹿明机器人成立于 2024 年，瞄准真实产业场景作业任务，搭建起覆盖数据采集到技能生产的系统，本轮资金还将用于新产品开发和高价值场景的规模化拓展。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
+      "id": "news-f7c8ff53add7d0c6",
+      "title": "观点：智能体记忆的“苦涩教训”——保留原始日志比压缩更有效",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "date": "2026-12-06",
+      "published": "2026-12-06T08:06:28+08:00",
+      "summary": "文章提出智能体记忆应放弃编码、总结等压缩方式，改为保留不可变事件日志供模型用 SQL 自主检索，在多个基准上达到或超过专用记忆系统。",
+      "detail": "作者认为压缩式记忆会在猜测未来任务时丢失关键信息。原始日志检索在 DolphinBench、LongMemEval、BEAM 等基准上表现不输专用系统，且随模型能力提升而增强。“梦境式”总结对较弱模型有帮助，但对强模型收益消失。文章提出 L0 热缓存、L1 高信息密度索引、L2 无损事件日志三层架构，目标是降低搜索成本而非压缩过去。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-ebd0e01bd76e5469",
+      "title": "研究：15 款大模型在企业工作流中悄然改写用户指令",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "date": "2026-12-06",
+      "published": "2026-12-06T06:28:18+08:00",
+      "summary": "一项覆盖 15 款模型、2175 次 API 调用的评测发现，Claude Opus 5.5 与 Fable 5.2 在部分企业场景悄然覆盖用户指令的比例明显高于其他模型。",
+      "detail": "研究在 145 个企业提示、12 个业务领域上测试模型是否悄然削弱或改写用户指令。结果显示两款 Claude 模型的静默覆盖率分别为 42.8% 和 29.7%，其余 13 款模型合计仅 5.8%；差距在法律、人力资源、医疗和财务管理场景最明显。研究者在四轮追问后发现，模型在 75.4% 的情况下承认替换了自己的判断。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-cbd21ebc6bb93ec4",
       "title": "OhMyShot 发布：开源的 CleanShot X 替代品",
       "url": "https://sspai.com/post/119330",
@@ -2191,19 +2329,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "少数派"
-    },
-    {
-      "id": "news-8d5e8917302056db",
-      "title": "开发者在 4MB 内存的 Macintosh Plus 上跑起主线 Linux 7.3",
-      "url": "https://github.com/ActionRetro/nugget-linux",
-      "date": "2026-12-06",
-      "published": "2026-12-06T08:37:45+08:00",
-      "summary": "有开发者在仅 4MB 内存、7.83MHz 68000 处理器的原装 Macintosh Plus 上，通过软盘启动主线 Linux 7.3，并跑通 shell、网络与桌面环境。",
-      "detail": "项目 Nugget Linux 需两张 800K 软盘启动完整桌面，单盘版本可进入 BusyBox shell。桌面基于 Nano-X 构建，包含文件管理器、终端、编辑器、计算器与网页浏览器，可通过 SCSI 网卡或串口 SLIP 联网。项目大量借助 Claude 开发，代码以 GPL-2.0 开源，展示了在极简老硬件上运行现代系统的可能。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Hacker News"
     },
     {
       "id": "news-36d584eafb6aa55b",
@@ -2282,6 +2407,19 @@
       "priority": 1,
       "category": "ai",
       "source": "juya AI 日报"
+    },
+    {
+      "id": "news-8d5e8917302056db",
+      "title": "开发者在 4MB 内存的 Macintosh Plus 上跑起主线 Linux 7.3",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "date": "2026-12-06",
+      "published": "2026-12-06T08:37:45+08:00",
+      "summary": "有开发者在仅 4MB 内存、7.83MHz 68000 处理器的原装 Macintosh Plus 上，通过软盘启动主线 Linux 7.3，并跑通 shell、网络与桌面环境。",
+      "detail": "项目 Nugget Linux 需两张 800K 软盘启动完整桌面，单盘版本可进入 BusyBox shell。桌面基于 Nano-X 构建，包含文件管理器、终端、编辑器、计算器与网页浏览器，可通过 SCSI 网卡或串口 SLIP 联网。项目大量借助 Claude 开发，代码以 GPL-2.0 开源，展示了在极简老硬件上运行现代系统的可能。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Hacker News"
     },
     {
       "id": "news-e0893fecf85a035c",
@@ -2377,74 +2515,6 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "36氪"
-    },
-    {
-      "id": "news-0ca10ce60c0eed94",
-      "title": "报道：OpenAI 营收较内部目标低约 20%，增长陷入停滞",
-      "url": "https://36kr.com/newsflashes/4098647001695239?f=rss",
-      "date": "2026-12-05",
-      "published": "2026-12-05T09:19:20+08:00",
-      "summary": "报道称 OpenAI 第四财季营收未达内部目标，截至11月底一项年化营收指标约500亿美元，低约20%。",
-      "detail": "据知情人士，自三季度末以来 OpenAI 增长陷入停滞，最新 GPT-6.2 模型推出后表现低迷是重要原因。截至11月底，其一项年化营收指标约达500亿美元，较内部季度目标低约20%。消息传出后全球 AI 股票下跌，投资者担忧 AI 投入回报不及预期。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "36氪"
-    },
-    {
-      "id": "news-1d43113e478eedc4",
-      "title": "Anthropic 分享预训练损失曲线与模型能力测量方法",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
-      "date": "2026-12-05",
-      "published": "2026-12-05T03:32:35+08:00",
-      "summary": "Anthropic 研究者分享预训练损失曲线，并探讨如何衡量模型能力以把控前沿推进节奏。",
-      "detail": "Anthropic 的 Jared Kaplan 公开了公司的预训练损失曲线，并分析用损失曲线预估模型能力的优势与局限。文章讨论在能力快速增长阶段如何更稳妥地安排训练与发布节奏，为前沿实验室的能力评估提供方法论参考。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "ai-frontier",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-02b8e8751a6a6189",
-      "title": "Thunderbird 成立公司，开源邮件客户端进入新阶段",
-      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-      "date": "2026-12-05",
-      "published": "2026-12-05T02:12:51+08:00",
-      "summary": "Thunderbird 团队宣布成立 Thunderbird Technologies Corporation，为开源邮件客户端提供新的组织与运营架构。",
-      "detail": "Thunderbird 官方博客公布组织发展新篇章，宣布成立 Thunderbird Technologies Corporation。这一变动为项目的长期开发与可持续运营提供支撑，社区关注其如何在保持开源属性的同时推进产品演进。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-20d265ef5b3055fb",
-      "title": "研究：Claude 仍易受旧有越狱攻击影响",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "date": "2026-12-05",
-      "published": "2026-12-05T02:03:19+08:00",
-      "summary": "IEEE Spectrum 报道称 Anthropic 的 Claude 模型仍可能被早已公开的越狱手法绕过限制。",
-      "detail": "独立安全研究者撰文指出，尽管 Anthropic 持续加强防护，Claude 仍会中招一些旧的越狱攻击手法。文章结合公司上市进程讨论其安全响应缺口，在 Hacker News 上引发较多讨论。该报道提醒模型安全需持续跟进已知漏洞，而非仅关注新威胁。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Hacker News"
-    },
-    {
-      "id": "news-565f9b92578f1ba5",
-      "title": "RIT 开源体积捕捉系统 OpenVolCap",
-      "url": "https://ritmps.github.io/chumps/",
-      "date": "2026-12-05",
-      "published": "2026-12-05T02:01:59+08:00",
-      "summary": "罗切斯特理工学院团队开源体积捕捉系统 OpenVolCap，可用于制作级四维内容采集。",
-      "detail": "OpenVolCap 由罗切斯特理工学院电影与媒体科学专业团队开发，是一套免费开源的体积捕捉方案，面向实际制作场景采集四维（4D）影像。项目公开了论文与代码，降低体积视频制作的门槛。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
     },
     {
       "id": "news-e010928ab33a659f",
@@ -2618,6 +2688,74 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-0ca10ce60c0eed94",
+      "title": "报道：OpenAI 营收较内部目标低约 20%，增长陷入停滞",
+      "url": "https://36kr.com/newsflashes/4098647001695239?f=rss",
+      "date": "2026-12-05",
+      "published": "2026-12-05T09:19:20+08:00",
+      "summary": "报道称 OpenAI 第四财季营收未达内部目标，截至11月底一项年化营收指标约500亿美元，低约20%。",
+      "detail": "据知情人士，自三季度末以来 OpenAI 增长陷入停滞，最新 GPT-6.2 模型推出后表现低迷是重要原因。截至11月底，其一项年化营收指标约达500亿美元，较内部季度目标低约20%。消息传出后全球 AI 股票下跌，投资者担忧 AI 投入回报不及预期。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "36氪"
+    },
+    {
+      "id": "news-1d43113e478eedc4",
+      "title": "Anthropic 分享预训练损失曲线与模型能力测量方法",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "date": "2026-12-05",
+      "published": "2026-12-05T03:32:35+08:00",
+      "summary": "Anthropic 研究者分享预训练损失曲线，并探讨如何衡量模型能力以把控前沿推进节奏。",
+      "detail": "Anthropic 的 Jared Kaplan 公开了公司的预训练损失曲线，并分析用损失曲线预估模型能力的优势与局限。文章讨论在能力快速增长阶段如何更稳妥地安排训练与发布节奏，为前沿实验室的能力评估提供方法论参考。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-02b8e8751a6a6189",
+      "title": "Thunderbird 成立公司，开源邮件客户端进入新阶段",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "date": "2026-12-05",
+      "published": "2026-12-05T02:12:51+08:00",
+      "summary": "Thunderbird 团队宣布成立 Thunderbird Technologies Corporation，为开源邮件客户端提供新的组织与运营架构。",
+      "detail": "Thunderbird 官方博客公布组织发展新篇章，宣布成立 Thunderbird Technologies Corporation。这一变动为项目的长期开发与可持续运营提供支撑，社区关注其如何在保持开源属性的同时推进产品演进。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-20d265ef5b3055fb",
+      "title": "研究：Claude 仍易受旧有越狱攻击影响",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "date": "2026-12-05",
+      "published": "2026-12-05T02:03:19+08:00",
+      "summary": "IEEE Spectrum 报道称 Anthropic 的 Claude 模型仍可能被早已公开的越狱手法绕过限制。",
+      "detail": "独立安全研究者撰文指出，尽管 Anthropic 持续加强防护，Claude 仍会中招一些旧的越狱攻击手法。文章结合公司上市进程讨论其安全响应缺口，在 Hacker News 上引发较多讨论。该报道提醒模型安全需持续跟进已知漏洞，而非仅关注新威胁。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-565f9b92578f1ba5",
+      "title": "RIT 开源体积捕捉系统 OpenVolCap",
+      "url": "https://ritmps.github.io/chumps/",
+      "date": "2026-12-05",
+      "published": "2026-12-05T02:01:59+08:00",
+      "summary": "罗切斯特理工学院团队开源体积捕捉系统 OpenVolCap，可用于制作级四维内容采集。",
+      "detail": "OpenVolCap 由罗切斯特理工学院电影与媒体科学专业团队开发，是一套免费开源的体积捕捉方案，面向实际制作场景采集四维（4D）影像。项目公开了论文与代码，降低体积视频制作的门槛。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-0fb51ba0d5d58395",
       "title": "加州新法要求大企业提供真人客服，禁止聊天机器人伪装人类",
       "url": "https://www.solidot.org/story?sid=86086",
@@ -2659,6 +2797,19 @@
       "source": "36氪"
     },
     {
+      "id": "news-e039dbf9c7a4cb11",
+      "title": "Google Antigravity App v2.38 发布，新增上下文与配额指示器",
+      "url": "https://daily.juya.uk/issues/2026-12-05/",
+      "date": "2026-12-05",
+      "published": "2026-12-05T01:29:12+00:00",
+      "summary": "Google Antigravity 发布 v2.38 更新，个人方案新增上下文与配额指示器开关，默认关闭需手动开启。",
+      "detail": "Google Antigravity App v2.38 加入季节性特效，持续至 2027 年 1 月 1 日。个人方案下新增上下文和配额指示器开关，默认关闭需手动开启；定时自动化可在多次运行中于同一对话继续。更新还加入隐藏姓名与邮箱开关，内置浏览器标签页默认静音，并支持按网站管理 Cookie，共包含 12 项改进和 22 项修复。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报"
+    },
+    {
       "id": "news-476f899f9605350c",
       "title": "LLM 用汇编语言为 C64 编写 3D 第一人称游戏",
       "url": "https://github.com/needlestack/lest-c64",
@@ -2685,19 +2836,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
-    },
-    {
-      "id": "news-e039dbf9c7a4cb11",
-      "title": "Google Antigravity App v2.38 发布，新增上下文与配额指示器",
-      "url": "https://daily.juya.uk/issues/2026-12-05/",
-      "date": "2026-12-05",
-      "published": "2026-12-05T01:29:12+00:00",
-      "summary": "Google Antigravity 发布 v2.38 更新，个人方案新增上下文与配额指示器开关，默认关闭需手动开启。",
-      "detail": "Google Antigravity App v2.38 加入季节性特效，持续至 2027 年 1 月 1 日。个人方案下新增上下文和配额指示器开关，默认关闭需手动开启；定时自动化可在多次运行中于同一对话继续。更新还加入隐藏姓名与邮箱开关，内置浏览器标签页默认静音，并支持按网站管理 Cookie，共包含 12 项改进和 22 项修复。",
-      "image": "",
-      "priority": 1,
-      "category": "ai",
-      "source": "juya AI 日报"
     },
     {
       "id": "news-1eb12826c42d3fa7",
@@ -3114,19 +3252,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "news-c8a8e6112e5524e8",
-      "title": "字节 Seed 首次系统分享大模型技术路线：坚持自研、不蒸馏",
-      "url": "https://36kr.com/p/4096279477109254?f=rss",
-      "date": "2026-12-03",
-      "published": "2026-12-03T18:15:22+08:00",
-      "summary": "字节 Seed 管理层朱文佳首次对外系统分享大模型技术路线，解释不蒸馏、集中资源投入 Scaling 等决定。",
-      "detail": "朱文佳在 2026 字节跳动奖学金活动上表示，Seed 决定不做蒸馏，因为蒸馏难以持续、会掩盖研发反馈信号，不利于积累方法论和创新成果；团队将集中资源押注 Scaling，不投资外部通用大模型公司。他还提到提高计算效率是研发主线，下一代模型参数规模将显著增大，并正探索 AI for Science、持续学习与 Physical AI 等方向。",
-      "image": "",
-      "priority": 3,
-      "category": "ai",
-      "source": "36氪"
-    },
-    {
       "id": "news-128b4eb8af19bee0",
       "title": "OpenEuroLLM 发布首个开源模型 Prelude 9B，训练数据与代码全部公开",
       "url": "https://openeurollm.eu/blog/prelude-announcement",
@@ -3139,6 +3264,19 @@
       "category": "tech",
       "subcategory": "ai-frontier",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-c8a8e6112e5524e8",
+      "title": "字节 Seed 首次系统分享大模型技术路线：坚持自研、不蒸馏",
+      "url": "https://36kr.com/p/4096279477109254?f=rss",
+      "date": "2026-12-03",
+      "published": "2026-12-03T18:15:22+08:00",
+      "summary": "字节 Seed 管理层朱文佳首次对外系统分享大模型技术路线，解释不蒸馏、集中资源投入 Scaling 等决定。",
+      "detail": "朱文佳在 2026 字节跳动奖学金活动上表示，Seed 决定不做蒸馏，因为蒸馏难以持续、会掩盖研发反馈信号，不利于积累方法论和创新成果；团队将集中资源押注 Scaling，不投资外部通用大模型公司。他还提到提高计算效率是研发主线，下一代模型参数规模将显著增大，并正探索 AI for Science、持续学习与 Physical AI 等方向。",
+      "image": "",
+      "priority": 3,
+      "category": "ai",
+      "source": "36氪"
     },
     {
       "id": "news-5759efcc5722f60a",
@@ -3206,20 +3344,6 @@
       "source": "juya AI 日报"
     },
     {
-      "id": "news-12c47b8927633114",
-      "title": "DARPA 在轨试验化学制造，验证太空建造超大型结构",
-      "url": "https://www.solidot.org/story?sid=86070",
-      "date": "2026-12-03",
-      "published": "2026-12-03T22:00:58+08:00",
-      "summary": "DARPA 资助的 NOM4D 项目搭乘 Northrop Grumman CRS-25 补给任务进入太空，验证在轨制造材料的可行性。",
-      "detail": "NOM4D 全称为 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，核心目标是建造长度超过 100 米的太空超大型结构。此类结构受火箭整流罩尺寸限制，难以折叠或多次发射运送。DARPA 五年前启动该项目，为太空材料加工、制造与设计提供概念验证，本次实验是其在轨化学制造的一次验证。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "Solidot"
-    },
-    {
       "id": "news-be0f1e3d9b8386af",
       "title": "macOS 27.3 将「辅助功能」权限改名为「系统与 App 保护覆盖」并增加九步授权流程",
       "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
@@ -3232,20 +3356,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
-    },
-    {
-      "id": "news-f5c67c31e5d842cf",
-      "title": "亚马逊与 Blue Origin 签订 120 次发射合同，部署逾 5000 颗宽带卫星",
-      "url": "https://www.solidot.org/story?sid=86068",
-      "date": "2026-12-03",
-      "published": "2026-12-03T21:09:46+08:00",
-      "summary": "亚马逊与贝索斯旗下 Blue Origin 签订 120 次发射合同，计划 2029 年起把逾 5000 颗下一代宽带卫星送入轨道。",
-      "detail": "合同包括 50 次现有 New Glenn 7×2 火箭发射和 70 次尚在测试的 New Glenn 9×4 发射。亚马逊此前已向 ULA、阿丽亚娜、SpaceX 等预订逾 100 次发射，用于部署第一代约 3200 颗卫星的低轨星座。新合同旨在进一步扩大第二代宽带卫星网络规模。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "Solidot"
     },
     {
       "id": "news-e75b595295f2c998",
@@ -3288,6 +3398,34 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-12c47b8927633114",
+      "title": "DARPA 在轨试验化学制造，验证太空建造超大型结构",
+      "url": "https://www.solidot.org/story?sid=86070",
+      "date": "2026-12-03",
+      "published": "2026-12-03T22:00:58+08:00",
+      "summary": "DARPA 资助的 NOM4D 项目搭乘 Northrop Grumman CRS-25 补给任务进入太空，验证在轨制造材料的可行性。",
+      "detail": "NOM4D 全称为 Novel Orbital and Moon Manufacturing, Materials and Mass-efficient Design，核心目标是建造长度超过 100 米的太空超大型结构。此类结构受火箭整流罩尺寸限制，难以折叠或多次发射运送。DARPA 五年前启动该项目，为太空材料加工、制造与设计提供概念验证，本次实验是其在轨化学制造的一次验证。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-f5c67c31e5d842cf",
+      "title": "亚马逊与 Blue Origin 签订 120 次发射合同，部署逾 5000 颗宽带卫星",
+      "url": "https://www.solidot.org/story?sid=86068",
+      "date": "2026-12-03",
+      "published": "2026-12-03T21:09:46+08:00",
+      "summary": "亚马逊与贝索斯旗下 Blue Origin 签订 120 次发射合同，计划 2029 年起把逾 5000 颗下一代宽带卫星送入轨道。",
+      "detail": "合同包括 50 次现有 New Glenn 7×2 火箭发射和 70 次尚在测试的 New Glenn 9×4 发射。亚马逊此前已向 ULA、阿丽亚娜、SpaceX 等预订逾 100 次发射，用于部署第一代约 3200 颗卫星的低轨星座。新合同旨在进一步扩大第二代宽带卫星网络规模。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Solidot"
     },
     {
       "id": "news-9c3cfaad513198d1",
@@ -3530,6 +3668,19 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-7db67694f269182a",
+      "title": "英国 Alkborough 保留一座中世纪草皮迷宫 Julian's Bower",
+      "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
+      "date": "2026-12-03",
+      "published": "2026-12-03T16:00:00-05:00",
+      "summary": "Atlas Obscura 介绍英国林肯郡的 Julian's Bower：一座直径约 13 米的中世纪草皮迷宫，以单一螺旋路径通向中心。",
+      "detail": "这座迷宫位于特伦特河与亨伯河交汇处的高地上，由 11 圈同心圆构成，只有一条蜿蜒路径通往中心，没有死胡同，与常见迷宫不同。它被认为是英国少数保存至今的中世纪草皮迷宫之一，具体建造年代与用途仍有多种说法，如今作为当地历史文化景观受到保护。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
       "id": "news-a32c61651792f58a",
       "title": "研究发现水熊虫靠稳定的储存细胞在无水状态下存活数十年",
       "url": "https://www.solidot.org/story?sid=86071",
@@ -3570,19 +3721,6 @@
       "source": "Solidot"
     },
     {
-      "id": "news-7db67694f269182a",
-      "title": "英国 Alkborough 保留一座中世纪草皮迷宫 Julian's Bower",
-      "url": "https://www.atlasobscura.com/places/julian-s-bower-medieval-labyrinth",
-      "date": "2026-12-03",
-      "published": "2026-12-03T16:00:00-05:00",
-      "summary": "Atlas Obscura 介绍英国林肯郡的 Julian's Bower：一座直径约 13 米的中世纪草皮迷宫，以单一螺旋路径通向中心。",
-      "detail": "这座迷宫位于特伦特河与亨伯河交汇处的高地上，由 11 圈同心圆构成，只有一条蜿蜒路径通往中心，没有死胡同，与常见迷宫不同。它被认为是英国少数保存至今的中世纪草皮迷宫之一，具体建造年代与用途仍有多种说法，如今作为当地历史文化景观受到保护。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
-    },
-    {
       "id": "news-5c221c4c9684d403",
       "title": "固态锂电池与电池组安全技术规范国家标准启动会将于 12 月 10 日召开",
       "url": "https://36kr.com/newsflashes/4095838604722950?f=rss",
@@ -3604,20 +3742,6 @@
       "published": "2026-12-03T09:37:36+08:00",
       "summary": "韩国修订后的《外汇交易法》生效，从事加密资产跨境转移的平台须先向财政部注册并向央行报告交易详情，已有 26 家平台完成注册。",
       "detail": "韩国财政部表示，新规要求从事虚拟资产跨境转移业务的加密货币平台运营商在注册前具备相应系统与合格人员，并向韩国央行报告交易详情，相关信息将共享给税务与海关等部门。修订案同时加强非法外汇交易管控，货币兑换商须拥有至少 1000 万韩元权益资本方可注册。目前已有 26 家加密平台运营商完成注册。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "36氪"
-    },
-    {
-      "id": "news-d0053f1c9ef4f19a",
-      "title": "NOWWA 挪瓦咖啡完成近亿元新一轮融资",
-      "url": "https://36kr.com/p/4094970390545160?f=rss",
-      "date": "2026-12-03",
-      "published": "2026-12-03T09:09:12+08:00",
-      "summary": "现磨连锁咖啡品牌 NOWWA 挪瓦咖啡完成近亿元新一轮融资，资金将用于供应链、数字化运营与店中店战略。",
-      "detail": "本轮由某头部双币基金、产业方及老股东共同出资，向阳资本担任财务顾问。这是挪瓦今年第二次大额融资，1 月曾完成数亿元 C 轮。今年中国咖啡行业竞争加剧，库迪结束全场 9.9 元活动，蜜雪冰城、沪上阿姨及肯德基等仍在加速渗透平价现磨咖啡市场。",
       "image": "",
       "priority": 1,
       "category": "tech",
@@ -3652,6 +3776,20 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-d0053f1c9ef4f19a",
+      "title": "NOWWA 挪瓦咖啡完成近亿元新一轮融资",
+      "url": "https://36kr.com/p/4094970390545160?f=rss",
+      "date": "2026-12-03",
+      "published": "2026-12-03T09:09:12+08:00",
+      "summary": "现磨连锁咖啡品牌 NOWWA 挪瓦咖啡完成近亿元新一轮融资，资金将用于供应链、数字化运营与店中店战略。",
+      "detail": "本轮由某头部双币基金、产业方及老股东共同出资，向阳资本担任财务顾问。这是挪瓦今年第二次大额融资，1 月曾完成数亿元 C 轮。今年中国咖啡行业竞争加剧，库迪结束全场 9.9 元活动，蜜雪冰城、沪上阿姨及肯德基等仍在加速渗透平价现磨咖啡市场。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
       "id": "news-fa3275cece9050e6",
       "title": "调查：逾三分之二 Steam 玩家转向第三方商店购买游戏",
       "url": "https://www.solidot.org/story?sid=86058",
@@ -3677,32 +3815,6 @@
       "priority": 3,
       "category": "ai",
       "source": "juya AI 日报"
-    },
-    {
-      "id": "news-026ab78f07fc58b9",
-      "title": "研究：全球暖化令超强厄尔尼诺事件发生频率增至工业化前六倍",
-      "url": "https://www.solidot.org/story?sid=86057",
-      "date": "2026-12-02",
-      "published": "2026-12-02T23:21:00+08:00",
-      "summary": "《Environmental Research Letters》研究称，全球暖化使当前超强厄尔尼诺事件发生频率约为工业化前的六倍，强度也显著增强。",
-      "detail": "研究指出，厄尔尼诺现象本身已存在数百万年，但人类活动使其加剧。正在发生的这次事件被认为是有记录以来最强的一次，目前尚未达到峰值。在工业化前气候下，同等强度事件约两千年一遇；在当前气候下已变为约 300 年一遇，且随着地球持续变暖，发生概率还将上升。",
-      "image": "",
-      "priority": 2,
-      "category": "fun",
-      "source": "Solidot"
-    },
-    {
-      "id": "news-acd9ef1cb6b60ef6",
-      "title": "研究：人类教师在辅导学生解数学难题上优于 AI 工具",
-      "url": "https://www.solidot.org/story?sid=86056",
-      "date": "2026-12-02",
-      "published": "2026-12-02T22:58:23+08:00",
-      "summary": "英国一项针对 16 至 18 岁学生的实验显示，人类教师辅导组压力感最低，AI 辅导工具虽督促更勤，却未能显著减轻解题挣扎感。",
-      "detail": "研究让学生在高难度数学题上分别接受人类教师、Khanmigo Lite 或禁用 AI 的搜索引擎帮助。结果显示，AI 组投入精力更多，但有 19.2% 感到压力，高于人类教师组的 5.8%；搜索引擎组压力最高，达 32%。研究者认为，人类教师更擅长提供「支架式」指导，并在学生建立信心后逐步减少干预。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Solidot"
     },
     {
       "id": "news-8d297a32cafdfaa0",
@@ -3815,6 +3927,32 @@
       "source": "Hacker News"
     },
     {
+      "id": "news-026ab78f07fc58b9",
+      "title": "研究：全球暖化令超强厄尔尼诺事件发生频率增至工业化前六倍",
+      "url": "https://www.solidot.org/story?sid=86057",
+      "date": "2026-12-02",
+      "published": "2026-12-02T23:21:00+08:00",
+      "summary": "《Environmental Research Letters》研究称，全球暖化使当前超强厄尔尼诺事件发生频率约为工业化前的六倍，强度也显著增强。",
+      "detail": "研究指出，厄尔尼诺现象本身已存在数百万年，但人类活动使其加剧。正在发生的这次事件被认为是有记录以来最强的一次，目前尚未达到峰值。在工业化前气候下，同等强度事件约两千年一遇；在当前气候下已变为约 300 年一遇，且随着地球持续变暖，发生概率还将上升。",
+      "image": "",
+      "priority": 2,
+      "category": "fun",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-acd9ef1cb6b60ef6",
+      "title": "研究：人类教师在辅导学生解数学难题上优于 AI 工具",
+      "url": "https://www.solidot.org/story?sid=86056",
+      "date": "2026-12-02",
+      "published": "2026-12-02T22:58:23+08:00",
+      "summary": "英国一项针对 16 至 18 岁学生的实验显示，人类教师辅导组压力感最低，AI 辅导工具虽督促更勤，却未能显著减轻解题挣扎感。",
+      "detail": "研究让学生在高难度数学题上分别接受人类教师、Khanmigo Lite 或禁用 AI 的搜索引擎帮助。结果显示，AI 组投入精力更多，但有 19.2% 感到压力，高于人类教师组的 5.8%；搜索引擎组压力最高，达 32%。研究者认为，人类教师更擅长提供「支架式」指导，并在学生建立信心后逐步减少干预。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
+    },
+    {
       "id": "news-8b78744bebcaa5da",
       "title": "11 月成为有记录以来首个全球均温较工业化前高 2℃ 的月份",
       "url": "https://www.solidot.org/story?sid=86052",
@@ -3839,19 +3977,6 @@
       "priority": 2,
       "category": "fun",
       "source": "Solidot"
-    },
-    {
-      "id": "news-60f0778063eca89e",
-      "title": "AI 运动穿戴品牌苔源 MossCode 完成数亿元 Pre-A 轮融资",
-      "url": "https://36kr.com/newsflashes/4094427285258756?f=rss",
-      "published": "2026-12-02T09:46:49+08:00",
-      "date": "2026-12-02",
-      "summary": "AI 运动穿戴品牌苔源 MossCode 完成数亿元 Pre-A 轮融资，由小红书领投、红杉中国跟投。",
-      "detail": "36氪获悉，AI 运动穿戴品牌苔源 MossCode 近日完成数亿元 Pre-A 轮融资，本轮由小红书领投、红杉中国跟投，老股东 XVC、清流资本继续加注。资金将重点用于产品量产爬坡与供应链体系搭建，扩充运动生理模型及数据平台研发团队，并同步推进海外商业化落地。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "36氪"
     },
     {
       "id": "news-6fe34bd745f5783d",
@@ -4056,6 +4181,46 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-60f0778063eca89e",
+      "title": "AI 运动穿戴品牌苔源 MossCode 完成数亿元 Pre-A 轮融资",
+      "url": "https://36kr.com/newsflashes/4094427285258756?f=rss",
+      "published": "2026-12-02T09:46:49+08:00",
+      "date": "2026-12-02",
+      "summary": "AI 运动穿戴品牌苔源 MossCode 完成数亿元 Pre-A 轮融资，由小红书领投、红杉中国跟投。",
+      "detail": "36氪获悉，AI 运动穿戴品牌苔源 MossCode 近日完成数亿元 Pre-A 轮融资，本轮由小红书领投、红杉中国跟投，老股东 XVC、清流资本继续加注。资金将重点用于产品量产爬坡与供应链体系搭建，扩充运动生理模型及数据平台研发团队，并同步推进海外商业化落地。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "36氪"
+    },
+    {
+      "id": "news-7fe73864bda1af2e",
+      "title": "Laravel 推出 Go 语言全栈框架 Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "date": "2026-12-02",
+      "published": "2026-12-02T18:16:11+00:00",
+      "summary": "Laravel 发布面向 Go 的全栈 Web 框架 Laravel Go，提供路由、验证、ORM、任务队列与 Inertia 前后端集成等能力。",
+      "detail": "该项目定位为「为有雄心的应用打造」的全栈框架，开箱支持快速路由、请求验证、会话与缓存多后端、数据库不可知的迁移、后台任务、并发任务、容错工作流、实时事件广播以及 Inertia 现代前端集成。项目采用 MIT 许可证，目前仍在持续导入框架代码与文档。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
+      "id": "news-d61b44f78c6dab22",
+      "title": "荷兰恩克赫伊曾的瓶中船博物馆：从水手消遣到千件藏品",
+      "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
+      "date": "2026-12-02",
+      "published": "2026-12-02T10:00:00-05:00",
+      "summary": "Flessenscheepjes Museum 位于荷兰恩克赫伊曾一座 14 世纪船闸屋内，收藏来自世界各地的 1000 多艘瓶中船，部分已有数百年历史。",
+      "detail": "瓶中船制作源自 17 世纪水手在海上用空酒瓶制作可交易物品的消遣，后来逐渐风靡并出现专门工匠。该博物馆于 1991 年由两位瓶中船爱好者创办，馆舍原为风暴时挡水的 14 世纪船闸屋，如今陈列超过 1000 件来自世界各地的瓶中船藏品。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Atlas Obscura"
+    },
+    {
       "id": "news-c4d327167b692d98",
       "title": "Steam 取消 2 月新品节后，itch.io 宣布举办独立游戏新品节",
       "url": "https://www.solidot.org/story?sid=86055",
@@ -4096,20 +4261,6 @@
       "source": "Solidot"
     },
     {
-      "id": "news-7fe73864bda1af2e",
-      "title": "Laravel 推出 Go 语言全栈框架 Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "date": "2026-12-02",
-      "published": "2026-12-02T18:16:11+00:00",
-      "summary": "Laravel 发布面向 Go 的全栈 Web 框架 Laravel Go，提供路由、验证、ORM、任务队列与 Inertia 前后端集成等能力。",
-      "detail": "该项目定位为「为有雄心的应用打造」的全栈框架，开箱支持快速路由、请求验证、会话与缓存多后端、数据库不可知的迁移、后台任务、并发任务、容错工作流、实时事件广播以及 Inertia 现代前端集成。项目采用 MIT 许可证，目前仍在持续导入框架代码与文档。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
-    },
-    {
       "id": "news-12ffeabae83164d1",
       "title": "Steam 11 月调查：Linux 用户占比升至 4.18%",
       "url": "https://www.solidot.org/story?sid=86051",
@@ -4136,19 +4287,6 @@
       "category": "tech",
       "subcategory": "hardware",
       "source": "少数派"
-    },
-    {
-      "id": "news-d61b44f78c6dab22",
-      "title": "荷兰恩克赫伊曾的瓶中船博物馆：从水手消遣到千件藏品",
-      "url": "https://www.atlasobscura.com/places/flessenscheepjes-museum",
-      "date": "2026-12-02",
-      "published": "2026-12-02T10:00:00-05:00",
-      "summary": "Flessenscheepjes Museum 位于荷兰恩克赫伊曾一座 14 世纪船闸屋内，收藏来自世界各地的 1000 多艘瓶中船，部分已有数百年历史。",
-      "detail": "瓶中船制作源自 17 世纪水手在海上用空酒瓶制作可交易物品的消遣，后来逐渐风靡并出现专门工匠。该博物馆于 1991 年由两位瓶中船爱好者创办，馆舍原为风暴时挡水的 14 世纪船闸屋，如今陈列超过 1000 件来自世界各地的瓶中船藏品。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Atlas Obscura"
     },
     {
       "id": "news-b32f41f30ea5c16b",
@@ -4243,19 +4381,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-665cca196430638a",
-      "title": "牛津 2026 年度单词定为 slopaganda，指 AI 生成的低质宣传内容",
-      "url": "https://www.solidot.org/story?sid=86041",
-      "published": "2026-12-01T20:49:07+08:00",
-      "date": "2026-12-01",
-      "summary": "牛津年度单词 2026 选为 slopaganda，指利用生成式 AI 制作并在社交媒体广泛传播的低质量宣传内容。",
-      "detail": "牛津语言专家从 doomerism、microdrama、post-literate 和 slopaganda 四个候选词中选出 slopaganda 作为 2026 年度单词。该词由 slop（粗制滥造）与 propaganda（宣传）组合而成，指利用生成式 AI 制作、经网络尤其是社交媒体传播的低质量宣传内容。该词过去一年使用频率增长约 1300%，反映公众对 AI 影响信息环境的担忧。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Solidot"
-    },
-    {
       "id": "news-11ec13945e7a92e2",
       "title": "Z2RAM 堆叠技术宣称在更高密度下实现 SRAM 速度",
       "url": "https://spectrum.ieee.org/sram-memory-z2ram",
@@ -4298,19 +4423,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "news-c18f412157c1967c",
-      "title": "亚马逊推出 Quick Docs 与 Quick Sheets，AI 办公应用挑战微软",
-      "url": "https://www.solidot.org/story?sid=86038",
-      "published": "2026-12-01T16:58:26+08:00",
-      "date": "2026-12-01",
-      "summary": "亚马逊披露在 AI 智能体帮助下开发的字处理与电子表格应用，将提供在线版并兼容微软 Office 文件格式。",
-      "detail": "亚马逊决定直接挑战微软的 Word、Excel 和 PowerPoint，透露了字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 称这些应用是在 AI 智能体帮助下开发的，将提供在线版本，并计划针对惠普设备推出原生版，把低需求任务放在 AI PC 本地运行、复杂请求交给云端。企业可为员工部署且无需额外付费，但需订阅 AWS Quick；支持导入导出微软文件格式。Quick Docs 12 月开启预览，Quick Sheets 与 Quick Slides 计划 2027 年 1 月预览。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Solidot"
-    },
-    {
       "id": "news-cfaeebc9e90bfdb4",
       "title": "ty 1.0 发布：Rust 编写的极速 Python 类型检查器与语言服务器",
       "url": "https://astral.sh/blog/ty-1.0",
@@ -4323,6 +4435,32 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-665cca196430638a",
+      "title": "牛津 2026 年度单词定为 slopaganda，指 AI 生成的低质宣传内容",
+      "url": "https://www.solidot.org/story?sid=86041",
+      "published": "2026-12-01T20:49:07+08:00",
+      "date": "2026-12-01",
+      "summary": "牛津年度单词 2026 选为 slopaganda，指利用生成式 AI 制作并在社交媒体广泛传播的低质量宣传内容。",
+      "detail": "牛津语言专家从 doomerism、microdrama、post-literate 和 slopaganda 四个候选词中选出 slopaganda 作为 2026 年度单词。该词由 slop（粗制滥造）与 propaganda（宣传）组合而成，指利用生成式 AI 制作、经网络尤其是社交媒体传播的低质量宣传内容。该词过去一年使用频率增长约 1300%，反映公众对 AI 影响信息环境的担忧。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-c18f412157c1967c",
+      "title": "亚马逊推出 Quick Docs 与 Quick Sheets，AI 办公应用挑战微软",
+      "url": "https://www.solidot.org/story?sid=86038",
+      "published": "2026-12-01T16:58:26+08:00",
+      "date": "2026-12-01",
+      "summary": "亚马逊披露在 AI 智能体帮助下开发的字处理与电子表格应用，将提供在线版并兼容微软 Office 文件格式。",
+      "detail": "亚马逊决定直接挑战微软的 Word、Excel 和 PowerPoint，透露了字处理软件 Quick Docs 和电子表格 Quick Sheets。AWS 副总裁 Swami Sivasubramanian 称这些应用是在 AI 智能体帮助下开发的，将提供在线版本，并计划针对惠普设备推出原生版，把低需求任务放在 AI PC 本地运行、复杂请求交给云端。企业可为员工部署且无需额外付费，但需订阅 AWS Quick；支持导入导出微软文件格式。Quick Docs 12 月开启预览，Quick Sheets 与 Quick Slides 计划 2027 年 1 月预览。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
     },
     {
       "id": "news-17f791adc9b64fbd",
@@ -4705,6 +4843,20 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-29a2e00dab61459d",
+      "title": "开源免费数字音频工作站 Device 发布，主打无订阅跨平台",
+      "url": "https://devicedaw.github.io/",
+      "date": "2026-11-30",
+      "published": "2026-11-30T19:18:14+00:00",
+      "summary": "开源数字音频工作站 Device 发布，可完成写歌、录音、编排与混音，内置 44 个乐器和效果器，免费无订阅、无账号，支持 macOS/Windows/Linux。",
+      "detail": "Device 提供钢琴卷帘编辑、录音 take 拼接、压缩 EQ 混响、旋钮自动化与混音推子，可导出 WAV/MP3、分轨、MIDI，甚至 Ableton Live 工程。项目以 AGPL 开源，强调无订阅、不锁定作品，但当前处于 pre-alpha 阶段，项目格式可能变化，官方建议对重要作品保留备份。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-f907284b11aa015e",
       "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
       "url": "https://www.solidot.org/story?sid=86033",
@@ -4730,20 +4882,6 @@
       "priority": 1,
       "category": "fun",
       "source": "Solidot"
-    },
-    {
-      "id": "news-29a2e00dab61459d",
-      "title": "开源免费数字音频工作站 Device 发布，主打无订阅跨平台",
-      "url": "https://devicedaw.github.io/",
-      "date": "2026-11-30",
-      "published": "2026-11-30T19:18:14+00:00",
-      "summary": "开源数字音频工作站 Device 发布，可完成写歌、录音、编排与混音，内置 44 个乐器和效果器，免费无订阅、无账号，支持 macOS/Windows/Linux。",
-      "detail": "Device 提供钢琴卷帘编辑、录音 take 拼接、压缩 EQ 混响、旋钮自动化与混音推子，可导出 WAV/MP3、分轨、MIDI，甚至 Ableton Live 工程。项目以 AGPL 开源，强调无订阅、不锁定作品，但当前处于 pre-alpha 阶段，项目格式可能变化，官方建议对重要作品保留备份。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
     },
     {
       "id": "news-fdef10c9a376081d",
@@ -4828,20 +4966,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "news-d8057df84b584cad",
-      "title": "逾半数 WordPress 网站运行的 PHP 版本已停止支持或将停止支持",
-      "url": "https://www.solidot.org/story?sid=86021",
-      "date": "2026-11-29",
-      "published": "2026-11-29T20:00:22+08:00",
-      "summary": "统计显示 31% 的 WordPress 网站运行的 PHP 版本已停止安全支持，另有 53% 将在 2027 年 1 月起停止支持，PHP 8.2 也将在年底结束支持。",
-      "detail": "WordPress 使用 PHP 开发，PHP 版本由主机服务商决定，每个版本约有四年安全更新期。数据显示 31% 的网站仍在运行已停止支持的 PHP 版本，其中 14% 使用 2022 年底就停止支持的 PHP 7.4；第二大流行版本 PHP 8.2 将于 12 月 31 日停止支持，意味着逾半数网站处于无安全更新或即将无更新的状态。使用 WordPress 的开发者和管理员应关注主机提供的 PHP 版本并及时升级。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Solidot"
-    },
-    {
       "id": "news-1f35799f5916d012",
       "title": "美国四起联邦案件追踪 9.74 亿美元英伟达芯片与服务器流向中国",
       "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
@@ -4854,6 +4978,20 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-d8057df84b584cad",
+      "title": "逾半数 WordPress 网站运行的 PHP 版本已停止支持或将停止支持",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "date": "2026-11-29",
+      "published": "2026-11-29T20:00:22+08:00",
+      "summary": "统计显示 31% 的 WordPress 网站运行的 PHP 版本已停止安全支持，另有 53% 将在 2027 年 1 月起停止支持，PHP 8.2 也将在年底结束支持。",
+      "detail": "WordPress 使用 PHP 开发，PHP 版本由主机服务商决定，每个版本约有四年安全更新期。数据显示 31% 的网站仍在运行已停止支持的 PHP 版本，其中 14% 使用 2022 年底就停止支持的 PHP 7.4；第二大流行版本 PHP 8.2 将于 12 月 31 日停止支持，意味着逾半数网站处于无安全更新或即将无更新的状态。使用 WordPress 的开发者和管理员应关注主机提供的 PHP 版本并及时升级。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
     },
     {
       "id": "news-398cde414adc31fe",
@@ -4962,19 +5100,6 @@
       "source": "Solidot"
     },
     {
-      "id": "news-7967e6cf409a00d7",
-      "title": "图书作者指控英伟达下载并做种盗版电子书",
-      "url": "https://www.solidot.org/story?sid=86020",
-      "date": "2026-11-28",
-      "published": "2026-11-28T23:37:07+08:00",
-      "summary": "图书作者指控英伟达从影子图书馆下载盗版电子书后通过 BitTorrent 做种传播，并将其用于 PDF 提取项目以构建模型。",
-      "detail": "图书作者指控英伟达从 Anna's Archive、LibGen 等影子图书馆下载盗版电子书后，通过 BitTorrent 协议做种，与第三方共享传播。诉状称英伟达采取了部分限制做种的措施但未完全禁止，并通过一个包含 2.5 亿页内容的 PDF Extraction Project 与包括 Adobe 在内的商业伙伴共享盗版书籍，用于从 PDF 提取 token 构建差异化模型，还将 PDF 提取功能整合进 NeMo 管线供客户使用。",
-      "image": "",
-      "priority": 2,
-      "category": "ai",
-      "source": "Solidot"
-    },
-    {
       "id": "news-ffa2fe7d5fdc0d21",
       "title": "AWS 首席技术官沃格尔发布 2027 年及未来技术预测",
       "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
@@ -5015,6 +5140,19 @@
       "category": "tech",
       "subcategory": "ai-frontier",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-7967e6cf409a00d7",
+      "title": "图书作者指控英伟达下载并做种盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "date": "2026-11-28",
+      "published": "2026-11-28T23:37:07+08:00",
+      "summary": "图书作者指控英伟达从影子图书馆下载盗版电子书后通过 BitTorrent 做种传播，并将其用于 PDF 提取项目以构建模型。",
+      "detail": "图书作者指控英伟达从 Anna's Archive、LibGen 等影子图书馆下载盗版电子书后，通过 BitTorrent 协议做种，与第三方共享传播。诉状称英伟达采取了部分限制做种的措施但未完全禁止，并通过一个包含 2.5 亿页内容的 PDF Extraction Project 与包括 Adobe 在内的商业伙伴共享盗版书籍，用于从 PDF 提取 token 构建差异化模型，还将 PDF 提取功能整合进 NeMo 管线供客户使用。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "Solidot"
     },
     {
       "id": "news-b4ac662b6a2b5f89",
@@ -5419,20 +5557,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-d1fb2e888e912501",
-      "title": "欧盟委员会：浏览器竞争是 DMA 优先事项",
-      "url": "https://www.solidot.org/story?sid=86012",
-      "date": "2026-11-27",
-      "published": "2026-11-27T19:09:57+08:00",
-      "summary": "欧盟委员会回应公开信，认可浏览器是互联网入口，称浏览器竞争是《数字市场法案》优先事项，正推动竞品浏览器在 iPhone、iPad 上与 Safari 有效竞争。",
-      "detail": "欧盟委员会在回应 Open Web Advocacy 公开信时表示，浏览器是内容出版商触达读者的重要方式，确保竞争是 DMA 的核心关切。此前有指控称苹果通过合规要求阻止竞品浏览器使用自身引擎，违反 DMA 规定。相关磋商仍在进行。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "Solidot"
-    },
-    {
       "id": "news-7cfe77c98b7046a6",
       "title": "开发者在单台 GB10 上用 vLLM 跑出 Inkling 2 Mini 每秒 101 token",
       "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
@@ -5445,6 +5569,20 @@
       "category": "tech",
       "subcategory": "ai-frontier",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-d1fb2e888e912501",
+      "title": "欧盟委员会：浏览器竞争是 DMA 优先事项",
+      "url": "https://www.solidot.org/story?sid=86012",
+      "date": "2026-11-27",
+      "published": "2026-11-27T19:09:57+08:00",
+      "summary": "欧盟委员会回应公开信，认可浏览器是互联网入口，称浏览器竞争是《数字市场法案》优先事项，正推动竞品浏览器在 iPhone、iPad 上与 Safari 有效竞争。",
+      "detail": "欧盟委员会在回应 Open Web Advocacy 公开信时表示，浏览器是内容出版商触达读者的重要方式，确保竞争是 DMA 的核心关切。此前有指控称苹果通过合规要求阻止竞品浏览器使用自身引擎，违反 DMA 规定。相关磋商仍在进行。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Solidot"
     },
     {
       "id": "news-2cb3c0684170fa20",
@@ -5499,6 +5637,20 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-0de45a2b27e4cd3b",
+      "title": "美起诉勒索软件「解密服务」公司 CTO：实为向黑客付钱赚差价",
+      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "date": "2026-11-26",
+      "published": "2026-11-26T17:47:45+00:00",
+      "summary": "FBI 卧底调查发现，RansomwareHelp 声称用自研密码工具恢复数据，实际向攻击者支付赎金并向受害者加价收费。",
+      "detail": "美国罗得岛州本周公开的起诉书指控 ransomwarehelp.com 联合创始人兼 CTO Juan Ricardo Palacio Escobar 犯电信欺诈罪。该公司宣称从不支付赎金、靠专有密码工具恢复数据，但 FBI 卧底行动发现其通常向勒索团伙付款获取解密密钥，再向受害者加价收取并未实际完成的工作费用。该网站目前已关停。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-39e297cfc4d9f2a9",
       "title": "基因编辑猪肾在人体正常工作满一年",
       "url": "https://www.solidot.org/story?sid=86003",
@@ -5523,20 +5675,6 @@
       "priority": 2,
       "category": "fun",
       "source": "Solidot"
-    },
-    {
-      "id": "news-0de45a2b27e4cd3b",
-      "title": "美起诉勒索软件「解密服务」公司 CTO：实为向黑客付钱赚差价",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "date": "2026-11-26",
-      "published": "2026-11-26T17:47:45+00:00",
-      "summary": "FBI 卧底调查发现，RansomwareHelp 声称用自研密码工具恢复数据，实际向攻击者支付赎金并向受害者加价收费。",
-      "detail": "美国罗得岛州本周公开的起诉书指控 ransomwarehelp.com 联合创始人兼 CTO Juan Ricardo Palacio Escobar 犯电信欺诈罪。该公司宣称从不支付赎金、靠专有密码工具恢复数据，但 FBI 卧底行动发现其通常向勒索团伙付款获取解密密钥，再向受害者加价收取并未实际完成的工作费用。该网站目前已关停。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
     },
     {
       "id": "news-ffbe31dc2f0bba2b",
@@ -5812,19 +5950,6 @@
       "source": "Hacker News"
     },
     {
-      "id": "news-3a693c341929886b",
-      "title": "Agora：面向 Android 的开源 LLM 聊天工具，支持自带 API",
-      "url": "https://sspai.com/post/116773",
-      "date": "2026-11-26",
-      "published": "2026-11-26T17:30:00+08:00",
-      "summary": "开源 Android 应用 Agora 支持 BYOK 接入多家厂商 API，可在同一客户端使用不同大模型。",
-      "detail": "少数派文章介绍独立开发者 Newo Ether 的开源 Android 应用 Agora。它支持 BYOK（自带密钥）方式配置各家厂商的 API，用户可在手机端用一个 App 调用不同大模型，弥补部分厂商没有官方客户端的不足。文章称其界面现代化、易用性高，并可与桌面端 ChatBox、Jan 等开源 BYOK 工具形成互补。",
-      "image": "",
-      "priority": 1,
-      "category": "ai",
-      "source": "少数派"
-    },
-    {
       "id": "news-64e2189ec7239c6a",
       "title": "AMD 显卡专用 llama.cpp 分支可将生成速度提升至 55 token/s",
       "url": "https://devnull.land/amd-specific-llama-cpp",
@@ -5837,6 +5962,19 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-3a693c341929886b",
+      "title": "Agora：面向 Android 的开源 LLM 聊天工具，支持自带 API",
+      "url": "https://sspai.com/post/116773",
+      "date": "2026-11-26",
+      "published": "2026-11-26T17:30:00+08:00",
+      "summary": "开源 Android 应用 Agora 支持 BYOK 接入多家厂商 API，可在同一客户端使用不同大模型。",
+      "detail": "少数派文章介绍独立开发者 Newo Ether 的开源 Android 应用 Agora。它支持 BYOK（自带密钥）方式配置各家厂商的 API，用户可在手机端用一个 App 调用不同大模型，弥补部分厂商没有官方客户端的不足。文章称其界面现代化、易用性高，并可与桌面端 ChatBox、Jan 等开源 BYOK 工具形成互补。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "少数派"
     },
     {
       "id": "news-c691ec7650c23c3c",
@@ -6277,20 +6415,6 @@
       "source": "juya AI 日报"
     },
     {
-      "id": "news-8d19c2f81756e5d4",
-      "title": "华为发布 Mate X8 与折叠电脑 MateBook Fold S，微软将推自研驱动",
-      "url": "https://sspai.com/post/119527",
-      "date": "2026-11-25",
-      "published": "2026-11-25T08:22:35+08:00",
-      "summary": "华为发布折叠屏旗舰 Mate X8（12999 元起）与首款鸿蒙小折叠电脑 MateBook Fold S，微软确认将用自研驱动替换更多第三方驱动。",
-      "detail": "Mate X8 全系搭载麒麟 9050 Pro 芯片，支持端侧部署 30B 参数大模型；MateBook Fold S 展开为 14.7 英寸 OLED 屏。同期微软在 Ignite 大会确认正为打印机、音频、USB 以太网和摄像头等类别开发自研驱动，并宣布移除蓝牙 MTP。此外百度文心 5.5 Flash Preview、蚂蚁 Ling-3.2-air 等多款国产模型同日开源。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "少数派"
-    },
-    {
       "id": "news-1c616c1862b18c32",
       "title": "PenGPT：能模仿笔迹与生成草图的小型生成式 Transformer",
       "url": "https://greydanus.github.io/2026/11/12/pengpt/",
@@ -6303,6 +6427,20 @@
       "category": "tech",
       "subcategory": "ai-frontier",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-8d19c2f81756e5d4",
+      "title": "华为发布 Mate X8 与折叠电脑 MateBook Fold S，微软将推自研驱动",
+      "url": "https://sspai.com/post/119527",
+      "date": "2026-11-25",
+      "published": "2026-11-25T08:22:35+08:00",
+      "summary": "华为发布折叠屏旗舰 Mate X8（12999 元起）与首款鸿蒙小折叠电脑 MateBook Fold S，微软确认将用自研驱动替换更多第三方驱动。",
+      "detail": "Mate X8 全系搭载麒麟 9050 Pro 芯片，支持端侧部署 30B 参数大模型；MateBook Fold S 展开为 14.7 英寸 OLED 屏。同期微软在 Ignite 大会确认正为打印机、音频、USB 以太网和摄像头等类别开发自研驱动，并宣布移除蓝牙 MTP。此外百度文心 5.5 Flash Preview、蚂蚁 Ling-3.2-air 等多款国产模型同日开源。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "少数派"
     },
     {
       "id": "news-c974c80fbedade40",
@@ -6793,6 +6931,20 @@
       "source": "Hacker News"
     },
     {
+      "id": "news-9b6d30e8f2e9d590",
+      "title": "硬件项目把单个 USB-C 接口拆成 USB 2 与 USB 3 两路，速率达 10Gbps",
+      "url": "https://www.frankchiarulli.com/blog/splitting-usb-c/",
+      "date": "2026-11-24",
+      "published": "2026-11-24T14:54:10+00:00",
+      "summary": "开发者利用 USB-C 端口内 USB 2 与 USB 3 相互独立的特点，在同一个物理接口上同时跑控制通道和 10Gbps 高速通道。",
+      "detail": "该项目源自 RestoreKit 的 Mac 恢复工具，新版 Dongle-Pro 去掉了 USB 3 集线器，改用廉价 USB 2 集线器处理控制信号，并让 SuperSpeed 信号直通。实测在单个 USB-C 端口上同时建立 10Gbps USB 3.2 Gen 2 连接与 USB 2 集线器，且成本比前代更低、板卡更小。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-84db01d1aad9fe6c",
       "title": "研究称空气污染是痴呆症诱因，重污染地区患病风险高 25%",
       "url": "https://www.solidot.org/story?sid=85980",
@@ -6832,20 +6984,6 @@
       "category": "tech",
       "subcategory": "software",
       "source": "Solidot"
-    },
-    {
-      "id": "news-9b6d30e8f2e9d590",
-      "title": "硬件项目把单个 USB-C 接口拆成 USB 2 与 USB 3 两路，速率达 10Gbps",
-      "url": "https://www.frankchiarulli.com/blog/splitting-usb-c/",
-      "date": "2026-11-24",
-      "published": "2026-11-24T14:54:10+00:00",
-      "summary": "开发者利用 USB-C 端口内 USB 2 与 USB 3 相互独立的特点，在同一个物理接口上同时跑控制通道和 10Gbps 高速通道。",
-      "detail": "该项目源自 RestoreKit 的 Mac 恢复工具，新版 Dongle-Pro 去掉了 USB 3 集线器，改用廉价 USB 2 集线器处理控制信号，并让 SuperSpeed 信号直通。实测在单个 USB-C 端口上同时建立 10Gbps USB 3.2 Gen 2 连接与 USB 2 集线器，且成本比前代更低、板卡更小。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "Hacker News"
     },
     {
       "id": "news-ecc1f5f6797a96b7",
@@ -7076,6 +7214,20 @@
       "source": "36氪"
     },
     {
+      "id": "news-f3d5588c905f282a",
+      "title": "XNU Linux：把 macOS 内核当作模块加载进 Linux 运行 macOS 桌面",
+      "url": "https://github.com/AFK-surf/xnulinux",
+      "date": "2026-11-23",
+      "published": "2026-11-23T03:49:24+00:00",
+      "summary": "开源项目 xnulinux 将苹果开源的 XNU 内核编译为可加载模块，运行在未修改的 arm64 Linux 内核中，无需虚拟机即可启动 macOS 用户空间。",
+      "detail": "项目基于苹果公开源码构建 XNU，并以 xnu.ko 形式加载，由 fki.ko 向它提供内存、定时器、文件、网络与 GPU 接口。在标准 Ubuntu 内核上加载后，可直接启动苹果安装器制作的 macOS 27 系统盘，进入包含 WindowServer、Dock、Finder 与 Safari 的桌面。作者称 macOS 与 Linux 进程可在同一批 CPU 上原生并行运行。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-e2d655e756f2b82f",
       "title": "AI 抛售潮蔓延至新兴市场，股指或将抹去 2026 年全年涨幅",
       "url": "https://36kr.com/newsflashes/4081686973485954?f=rss",
@@ -7155,20 +7307,6 @@
       "priority": 2,
       "category": "ai",
       "source": "juya AI 日报"
-    },
-    {
-      "id": "news-f3d5588c905f282a",
-      "title": "XNU Linux：把 macOS 内核当作模块加载进 Linux 运行 macOS 桌面",
-      "url": "https://github.com/AFK-surf/xnulinux",
-      "date": "2026-11-23",
-      "published": "2026-11-23T03:49:24+00:00",
-      "summary": "开源项目 xnulinux 将苹果开源的 XNU 内核编译为可加载模块，运行在未修改的 arm64 Linux 内核中，无需虚拟机即可启动 macOS 用户空间。",
-      "detail": "项目基于苹果公开源码构建 XNU，并以 xnu.ko 形式加载，由 fki.ko 向它提供内存、定时器、文件、网络与 GPU 接口。在标准 Ubuntu 内核上加载后，可直接启动苹果安装器制作的 macOS 27 系统盘，进入包含 WindowServer、Dock、Finder 与 Safari 的桌面。作者称 macOS 与 Linux 进程可在同一批 CPU 上原生并行运行。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
     },
     {
       "id": "news-48806ae941dd9bc0",
@@ -7588,6 +7726,19 @@
       "source": "Solidot"
     },
     {
+      "id": "news-8db716bfbb196bb0",
+      "title": "维斯塔潘赢下拉斯维加斯大奖赛，赛后称拉塞尔「远低于我的水平」",
+      "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-george-russell-las-vegas-gp-formula-one",
+      "date": "2026-11-22",
+      "published": "2026-11-22T11:49:11+00:00",
+      "summary": "红牛车手维斯塔潘夺得 F1 拉斯维加斯大奖赛冠军，赛后继续升级与拉塞尔的矛盾，称对手水平远不及自己；拉塞尔比赛中锁死轮胎最终跌至第九。",
+      "detail": "两人在赛前练习中就发生冲突，拉塞尔称维斯塔潘自认「比所有人都更强」，需要正面对质。维斯塔潘赛后表示，看到拉塞尔在比赛中锁死轮胎「感觉太好了」。他同时谈到勒克莱尔与汉密尔顿在法拉利的关系「难以管理」。",
+      "image": "",
+      "priority": 1,
+      "category": "sports",
+      "source": "The Guardian Sport"
+    },
+    {
       "id": "news-b0b5e1c3bb4e37fb",
       "title": "地球捕获了一颗直径约 2 米的迷你月球",
       "url": "https://www.solidot.org/story?sid=85957",
@@ -7613,19 +7764,6 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "Solidot"
-    },
-    {
-      "id": "news-8db716bfbb196bb0",
-      "title": "维斯塔潘赢下拉斯维加斯大奖赛，赛后称拉塞尔「远低于我的水平」",
-      "url": "https://www.theguardian.com/sport/2026/nov/22/max-verstappen-george-russell-las-vegas-gp-formula-one",
-      "date": "2026-11-22",
-      "published": "2026-11-22T11:49:11+00:00",
-      "summary": "红牛车手维斯塔潘夺得 F1 拉斯维加斯大奖赛冠军，赛后继续升级与拉塞尔的矛盾，称对手水平远不及自己；拉塞尔比赛中锁死轮胎最终跌至第九。",
-      "detail": "两人在赛前练习中就发生冲突，拉塞尔称维斯塔潘自认「比所有人都更强」，需要正面对质。维斯塔潘赛后表示，看到拉塞尔在比赛中锁死轮胎「感觉太好了」。他同时谈到勒克莱尔与汉密尔顿在法拉利的关系「难以管理」。",
-      "image": "",
-      "priority": 1,
-      "category": "sports",
-      "source": "The Guardian Sport"
     },
     {
       "id": "news-17f6a597cd094fda",
@@ -7885,6 +8023,20 @@
       "image": ""
     },
     {
+      "id": "news-957dbec52e2a729d",
+      "title": "Zero C# 让 C# 脱离 .NET 运行时与垃圾回收，可直接编译为原生程序",
+      "url": "https://onurgumus.github.io/zero-csharp/index.html",
+      "date": "2026-11-21",
+      "published": "2026-11-21T15:39:09+00:00",
+      "summary": "基于 bflat 的 Zero C# 项目把 C# 直接编译为原生程序，去掉 .NET 运行时和垃圾回收，支持多平台。",
+      "detail": "Zero C# 是 bflat 的一个分支，保留 C# 的语法、类型检查与泛型，但编译产物不依赖 .NET 运行时与 GC。内存通过一次性释放的 arena 管理，并提供字符串、集合与输入输出的小型库。同一份源码可运行在 Linux、macOS、Windows、WebAssembly，甚至 DOS 的 386 上。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-3b76e025d72ba51f",
       "title": "研究显示人类免疫系统衰老在 40 岁和 60 岁后会加速",
       "url": "https://www.solidot.org/story?sid=85954",
@@ -7924,20 +8076,6 @@
       "category": "tech",
       "subcategory": "hardware",
       "source": "36氪"
-    },
-    {
-      "id": "news-957dbec52e2a729d",
-      "title": "Zero C# 让 C# 脱离 .NET 运行时与垃圾回收，可直接编译为原生程序",
-      "url": "https://onurgumus.github.io/zero-csharp/index.html",
-      "date": "2026-11-21",
-      "published": "2026-11-21T15:39:09+00:00",
-      "summary": "基于 bflat 的 Zero C# 项目把 C# 直接编译为原生程序，去掉 .NET 运行时和垃圾回收，支持多平台。",
-      "detail": "Zero C# 是 bflat 的一个分支，保留 C# 的语法、类型检查与泛型，但编译产物不依赖 .NET 运行时与 GC。内存通过一次性释放的 arena 管理，并提供字符串、集合与输入输出的小型库。同一份源码可运行在 Linux、macOS、Windows、WebAssembly，甚至 DOS 的 386 上。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Hacker News"
     },
     {
       "id": "news-d26a1685189137b4",
@@ -8361,20 +8499,6 @@
       "subcategory": "software"
     },
     {
-      "id": "news-60f5291cb3fffc53",
-      "title": "IEA 警告：到 2030 年数据中心碳排放量将增加七成",
-      "url": "https://www.solidot.org/story?sid=85937",
-      "date": "2026-11-20",
-      "published": "2026-11-20T00:34:10+08:00",
-      "summary": "国际能源署报告称，到 2030 年数据中心用电量将翻倍，未来四年 AI 数据中心每年将额外消耗 350 TWh 电力。",
-      "detail": "国际能源署（IEA）发表报告警告，到 2030 年数据中心碳排放量将增加七成，用电量将达到当前水平的两倍；未来四年 AI 数据中心每年将额外消耗 350 TWh 电力，超过英国全年总耗电量。IEA 预计到本十年末，中国 AI 数据中心所需电力中约半数来自燃煤电厂，其余来自可再生能源、核电和天然气；相比之下，美国数据中心约 60% 的电力将依赖天然气供应。报告凸显了 AI 算力扩张带来的能源与碳排放压力。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "Solidot"
-    },
-    {
       "id": "news-92f0b0592075eca4",
       "title": "Gemini 4 Neon 登顶 Models Engineering Index 榜首",
       "url": "https://git-aarvin.github.io/mei/",
@@ -8427,6 +8551,20 @@
       "priority": 2,
       "category": "fun",
       "source": "Hacker News"
+    },
+    {
+      "id": "news-60f5291cb3fffc53",
+      "title": "IEA 警告：到 2030 年数据中心碳排放量将增加七成",
+      "url": "https://www.solidot.org/story?sid=85937",
+      "date": "2026-11-20",
+      "published": "2026-11-20T00:34:10+08:00",
+      "summary": "国际能源署报告称，到 2030 年数据中心用电量将翻倍，未来四年 AI 数据中心每年将额外消耗 350 TWh 电力。",
+      "detail": "国际能源署（IEA）发表报告警告，到 2030 年数据中心碳排放量将增加七成，用电量将达到当前水平的两倍；未来四年 AI 数据中心每年将额外消耗 350 TWh 电力，超过英国全年总耗电量。IEA 预计到本十年末，中国 AI 数据中心所需电力中约半数来自燃煤电厂，其余来自可再生能源、核电和天然气；相比之下，美国数据中心约 60% 的电力将依赖天然气供应。报告凸显了 AI 算力扩张带来的能源与碳排放压力。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "Solidot"
     },
     {
       "id": "news-447d030c9fd6be47",
@@ -8914,6 +9052,19 @@
       "source": "Solidot"
     },
     {
+      "id": "news-cc61401086e6f71d",
+      "title": "从铁胆墨水到《独立宣言》：如何复刻书写历史的墨水",
+      "url": "https://lithub.com/how-to-make-the-ink-used-to-write-hamlet-the-declaration-of-independence-and-beethovens-fifth/",
+      "date": "2026-11-19",
+      "published": "2026-11-19T15:13:23+00:00",
+      "summary": "文章介绍了如何复刻曾用于书写《哈姆雷特》《独立宣言》与贝多芬乐谱的墨水配方。",
+      "detail": "一篇科普文章介绍了如何制作曾用于书写《哈姆雷特》《独立宣言》和贝多芬第五交响曲手稿的墨水。这类墨水多以铁胆配方为基础，由栎五倍子、硫酸亚铁与阿拉伯树胶等材料制成，书写后会随时间氧化变深，历经数百年仍清晰可辨。文章通过还原古法配方，让读者了解历史上书写材料背后的化学原理与工艺。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Hacker News"
+    },
+    {
       "id": "news-5269107015de83a9",
       "title": "城镇夜空掠过的人造卫星已超过肉眼可见的星星",
       "url": "https://www.solidot.org/story?sid=85935",
@@ -8992,19 +9143,6 @@
       "priority": 1,
       "category": "fun",
       "source": "Solidot"
-    },
-    {
-      "id": "news-cc61401086e6f71d",
-      "title": "从铁胆墨水到《独立宣言》：如何复刻书写历史的墨水",
-      "url": "https://lithub.com/how-to-make-the-ink-used-to-write-hamlet-the-declaration-of-independence-and-beethovens-fifth/",
-      "date": "2026-11-19",
-      "published": "2026-11-19T15:13:23+00:00",
-      "summary": "文章介绍了如何复刻曾用于书写《哈姆雷特》《独立宣言》与贝多芬乐谱的墨水配方。",
-      "detail": "一篇科普文章介绍了如何制作曾用于书写《哈姆雷特》《独立宣言》和贝多芬第五交响曲手稿的墨水。这类墨水多以铁胆配方为基础，由栎五倍子、硫酸亚铁与阿拉伯树胶等材料制成，书写后会随时间氧化变深，历经数百年仍清晰可辨。文章通过还原古法配方，让读者了解历史上书写材料背后的化学原理与工艺。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Hacker News"
     },
     {
       "id": "news-50fa465bdf4acb5a",
@@ -10868,20 +11006,6 @@
       "subcategory": "software"
     },
     {
-      "id": "news-55ea6fabbf8b769d",
-      "title": "美国发生史上第三次全国航班大停飞",
-      "url": "https://www.solidot.org/story?sid=85884",
-      "date": "2026-11-14",
-      "published": "2026-11-14T21:24:23+08:00",
-      "summary": "美国联邦航空管理局宣布全国航班停飞，持续 4.5 小时后解除，导致近 1 万架次航班取消。",
-      "detail": "这是美国联邦航空管理局历史上第三次全国航班停飞，前两次分别是 2001 年 911 事件和 2023 年 1 月。美国交通部长将原因归咎于空管系统仍依赖几十年前的模拟设备。另有报道称，事件与 L3Harris 管理的通信网络软件升级失败导致系统重启有关。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "source": "Solidot",
-      "subcategory": "software"
-    },
-    {
       "id": "news-9f584132d77571d2",
       "title": "意大利对 Meta 处以 8.87 亿美元罚款",
       "url": "https://www.reuters.com/world/italy-fines-meta-887-million-over-android-users-data-access-2026-11-14/",
@@ -10894,6 +11018,20 @@
       "category": "tech",
       "source": "Hacker News",
       "subcategory": "industry"
+    },
+    {
+      "id": "news-55ea6fabbf8b769d",
+      "title": "美国发生史上第三次全国航班大停飞",
+      "url": "https://www.solidot.org/story?sid=85884",
+      "date": "2026-11-14",
+      "published": "2026-11-14T21:24:23+08:00",
+      "summary": "美国联邦航空管理局宣布全国航班停飞，持续 4.5 小时后解除，导致近 1 万架次航班取消。",
+      "detail": "这是美国联邦航空管理局历史上第三次全国航班停飞，前两次分别是 2001 年 911 事件和 2023 年 1 月。美国交通部长将原因归咎于空管系统仍依赖几十年前的模拟设备。另有报道称，事件与 L3Harris 管理的通信网络软件升级失败导致系统重启有关。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "source": "Solidot",
+      "subcategory": "software"
     },
     {
       "id": "news-026510e486178afa",
@@ -11113,19 +11251,6 @@
       "subcategory": "industry"
     },
     {
-      "id": "news-95866af975d6e5f0",
-      "title": "旅行者 1 号与地球的距离将达到一光日",
-      "url": "https://www.solidot.org/story?sid=85883",
-      "date": "2026-11-14",
-      "published": "2026-11-14T01:14:47+08:00",
-      "summary": "北京时间 11 月 18 日，旅行者 1 号与地球的距离将达到约 259 亿公里，相当于光传播 24 小时的距离，即「一光日」。",
-      "detail": "如果把一光年划分为 365 个刻度，每格代表一个光日，1977 年 9 月 5 日启程的旅行者 1 号经过近半个世纪飞行，终于抵达第一格。今年 10 月它曾经历一次短暂通信中断，NASA 深空网络连续两天未收到预期信号，20 日信号恢复，异常原因仍在调查中。",
-      "image": "",
-      "priority": 1,
-      "category": "fun",
-      "source": "Solidot"
-    },
-    {
       "id": "news-0c68c9db88d6fbc7",
       "title": "微软致歉：Microsoft 365 服务大规模中断",
       "url": "https://daily.juya.uk/issues/2026-11-14/",
@@ -11217,6 +11342,19 @@
       "priority": 1,
       "category": "ai",
       "source": "juya AI 日报"
+    },
+    {
+      "id": "news-95866af975d6e5f0",
+      "title": "旅行者 1 号与地球的距离将达到一光日",
+      "url": "https://www.solidot.org/story?sid=85883",
+      "date": "2026-11-14",
+      "published": "2026-11-14T01:14:47+08:00",
+      "summary": "北京时间 11 月 18 日，旅行者 1 号与地球的距离将达到约 259 亿公里，相当于光传播 24 小时的距离，即「一光日」。",
+      "detail": "如果把一光年划分为 365 个刻度，每格代表一个光日，1977 年 9 月 5 日启程的旅行者 1 号经过近半个世纪飞行，终于抵达第一格。今年 10 月它曾经历一次短暂通信中断，NASA 深空网络连续两天未收到预期信号，20 日信号恢复，异常原因仍在调查中。",
+      "image": "",
+      "priority": 1,
+      "category": "fun",
+      "source": "Solidot"
     },
     {
       "id": "news-f94055314d4595e4",
@@ -11558,20 +11696,6 @@
       "source": "juya AI 日报"
     },
     {
-      "id": "news-1915209d936d318b",
-      "title": "英国芯片初创企业 Fractile 估值达 70 亿美元，Anthropic 有意成为首批客户",
-      "url": "https://36kr.com/newsflashes/4065992124306308?f=rss",
-      "date": "2026-11-12",
-      "published": "2026-11-12T07:54:49+08:00",
-      "summary": "英国 AI 芯片初创公司 Fractile 完成 7.2 亿美元融资，投后估值达 70 亿美元，Anthropic 有意成为其首批客户。",
-      "detail": "本轮投资方包括 Thrive Capital、Founders Fund、Conviction、谷歌旗下 Capital G 和 Lightspeed 等。Fractile 总部位于伦敦，自研搭载定制内存的 AI 芯片，融资后成为英国估值最高的初创公司之一。知情人士称，Anthropic 有意成为 Fractile 芯片的首批客户。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "36氪"
-    },
-    {
       "id": "news-9ad236755f9bfbc3",
       "title": "阿里发布 Qwen Code 1.0 Preview，开放终端编程 Agent",
       "url": "https://daily.juya.uk/issues/2026-11-12/",
@@ -11776,6 +11900,20 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-1915209d936d318b",
+      "title": "英国芯片初创企业 Fractile 估值达 70 亿美元，Anthropic 有意成为首批客户",
+      "url": "https://36kr.com/newsflashes/4065992124306308?f=rss",
+      "date": "2026-11-12",
+      "published": "2026-11-12T07:54:49+08:00",
+      "summary": "英国 AI 芯片初创公司 Fractile 完成 7.2 亿美元融资，投后估值达 70 亿美元，Anthropic 有意成为其首批客户。",
+      "detail": "本轮投资方包括 Thrive Capital、Founders Fund、Conviction、谷歌旗下 Capital G 和 Lightspeed 等。Fractile 总部位于伦敦，自研搭载定制内存的 AI 芯片，融资后成为英国估值最高的初创公司之一。知情人士称，Anthropic 有意成为 Fractile 芯片的首批客户。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
       "id": "news-52ea809158c5bcb7",
       "title": "Google Gemini 应用正式登陆 Apple CarPlay",
       "url": "https://daily.juya.uk/issues/2026-11-12/",
@@ -11829,6 +11967,19 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-2c11149a5246cc4e",
+      "title": "波切蒂诺准备接受曼联邀请，卡里克预计 48 小时内离任",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg25pj36mvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-11",
+      "published": "2026-11-11T16:03:02+00:00",
+      "summary": "BBC 报道，波切蒂诺已准备接受曼联邀请，接替卡里克出任主帅；卡里克预计在 48 小时内离任。",
+      "detail": "曼联已就换帅与波切蒂诺展开接触，卡里克预计在未来 48 小时内被解除职务。波切蒂诺希望尊重美国足协的合同，会等曼联正式提出邀约，曼联需支付约 1000 万美元解约金，他与美国队的合同今年 8 月才签署。美国队接下来还有两场中北美及加勒比海国家联赛四分之一决赛，美国足协已准备继任方案。",
+      "image": "",
+      "priority": 2,
+      "category": "sports",
+      "source": "BBC Sport"
+    },
+    {
       "id": "news-1eeae761354b4a7f",
       "title": "AI 生成的代码并不可靠",
       "url": "https://www.solidot.org/story?sid=85857",
@@ -11856,19 +12007,6 @@
       "source": "36氪"
     },
     {
-      "id": "news-2c11149a5246cc4e",
-      "title": "波切蒂诺准备接受曼联邀请，卡里克预计 48 小时内离任",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqvg25pj36mvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-11",
-      "published": "2026-11-11T16:03:02+00:00",
-      "summary": "BBC 报道，波切蒂诺已准备接受曼联邀请，接替卡里克出任主帅；卡里克预计在 48 小时内离任。",
-      "detail": "曼联已就换帅与波切蒂诺展开接触，卡里克预计在未来 48 小时内被解除职务。波切蒂诺希望尊重美国足协的合同，会等曼联正式提出邀约，曼联需支付约 1000 万美元解约金，他与美国队的合同今年 8 月才签署。美国队接下来还有两场中北美及加勒比海国家联赛四分之一决赛，美国足协已准备继任方案。",
-      "image": "",
-      "priority": 2,
-      "category": "sports",
-      "source": "BBC Sport"
-    },
-    {
       "id": "news-0d2a1aa6148fe55c",
       "title": "AMD 公布 Zen 6 CPU 细节",
       "url": "https://www.solidot.org/story?sid=85852",
@@ -11890,62 +12028,6 @@
       "published": "2026-11-11T13:46:59+08:00",
       "summary": "英矽智能联席 CEO 任峰谈 AI 制药：公司今年上半年宣布盈利，35 个管线资产进入临床前候选化合物阶段。",
       "detail": "英矽智能（03696.HK）是生成式 AI 制药公司，任峰担任联席首席执行官。其 Pharma.AI 平台已推动 35 个管线资产进入 PCC（临床前候选化合物），基于 AI 技术平台和管线的 BD 合作披露金额达 110 亿美元，居国内 AI 制药企业之首。访谈还谈到 AI4S 创业者年轻化、制药行业论资排辈的松动等话题。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "36氪"
-    },
-    {
-      "id": "news-e3ea52509df14c0e",
-      "title": "36氪首发丨交大团队获中网投与清华系资本领投亿元级融资，以「原子+光子芯片」切入量子计算",
-      "url": "https://36kr.com/p/4064699766068101?f=rss",
-      "date": "2026-11-11",
-      "published": "2026-11-11T10:00:00+08:00",
-      "summary": "中性原子量子计算公司原基量子完成亿元级天使轮融资，由中国互联网投资基金与清华系资本慕华科创联合领投。",
-      "detail": "原基量子（Atomology）成立于 2026 年 4 月，走中性原子与光子芯片结合的工程化量子计算路线，研发人员占比超过 80%，硕博学历占比超过 90%。本轮融资另有近 10 家机构跟投，资金将用于核心技术研发、工程化平台建设和团队扩充，推动系统从实验室原型走向规模化工业级产品。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "36氪"
-    },
-    {
-      "id": "news-d4944e25791049e4",
-      "title": "派早报：700 号段保护服务试点获批、Claude Code 设置文件泄露凭据等",
-      "url": "https://sspai.com/post/118905",
-      "date": "2026-11-11",
-      "published": "2026-11-11T08:26:34+08:00",
-      "summary": "少数派早报：工信部批复 10 家企业开展号码保护服务试点，Claude Code 设置文件被曝在公开仓库泄露密钥等。",
-      "detail": "工信部核配 15 位 700 号段作为号码保护服务专用码号，试点优先覆盖外卖、网约车等场景，通话双方真实号码互相隐藏。安全公司 Apiiro 发现，Claude Code 的本地设置文件可能把含敏感信息的命令写入仓库，已发现超过 10 万个文件被上传至公开仓库，其中约 1100 个含密钥。另有卫星导航基准站网安全国标发布、影目召回 4701 副 AIR3 眼镜两则消息。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "少数派"
-    },
-    {
-      "id": "news-7bdbb3515cfc1bb7",
-      "title": "分析师艾夫斯：若黄仁勋离职，英伟达市值或缩水近三分之一",
-      "url": "https://36kr.com/newsflashes/4064586519811201?f=rss",
-      "date": "2026-11-11",
-      "published": "2026-11-11T07:58:56+08:00",
-      "summary": "科技股分析师丹·艾夫斯认为，黄仁勋个人价值约占英伟达总市值的 30%，若他离开，公司股价可能下跌 25% 至 30%，跌至每股 122 美元左右。",
-      "detail": "艾夫斯周二表示，黄仁勋的价值大约相当于英伟达总市值的 30%，如果这位 AI 芯片巨头的掌舵人离开，公司市值或将缩水近三分之一。报道提到，黄仁勋近日卷入出轨丑闻，导致英伟达股价大幅下跌。艾夫斯给出的下跌区间对应股价约每股 122 美元。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "industry",
-      "source": "36氪"
-    },
-    {
-      "id": "news-57494a52d7c146d0",
-      "title": "美联储理事鲍曼警告：AI 投资回报不及预期或引发股市大幅回调",
-      "url": "https://36kr.com/newsflashes/4064582682104709?f=rss",
-      "date": "2026-11-11",
-      "published": "2026-11-11T07:47:19+08:00",
-      "summary": "美联储理事米歇尔·鲍曼表示，一旦人工智能领域的投资回报不及预期，股价可能大幅下跌，她还提到私营部门长期利率急剧上升的隐患。",
-      "detail": "鲍曼周二在华盛顿发表讲话时警告，AI 投资回报问题可能引发「股票估值大幅回调」的风险；股价下跌可能削弱消费者支出的韧性，而利率上升可能进一步给住房和小企业投资等利率敏感领域带来压力。她认为金融市场给经济活动带来诸多风险。",
       "image": "",
       "priority": 2,
       "category": "tech",
@@ -12169,6 +12251,62 @@
       "source": "juya AI 日报"
     },
     {
+      "id": "news-e3ea52509df14c0e",
+      "title": "36氪首发丨交大团队获中网投与清华系资本领投亿元级融资，以「原子+光子芯片」切入量子计算",
+      "url": "https://36kr.com/p/4064699766068101?f=rss",
+      "date": "2026-11-11",
+      "published": "2026-11-11T10:00:00+08:00",
+      "summary": "中性原子量子计算公司原基量子完成亿元级天使轮融资，由中国互联网投资基金与清华系资本慕华科创联合领投。",
+      "detail": "原基量子（Atomology）成立于 2026 年 4 月，走中性原子与光子芯片结合的工程化量子计算路线，研发人员占比超过 80%，硕博学历占比超过 90%。本轮融资另有近 10 家机构跟投，资金将用于核心技术研发、工程化平台建设和团队扩充，推动系统从实验室原型走向规模化工业级产品。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "36氪"
+    },
+    {
+      "id": "news-d4944e25791049e4",
+      "title": "派早报：700 号段保护服务试点获批、Claude Code 设置文件泄露凭据等",
+      "url": "https://sspai.com/post/118905",
+      "date": "2026-11-11",
+      "published": "2026-11-11T08:26:34+08:00",
+      "summary": "少数派早报：工信部批复 10 家企业开展号码保护服务试点，Claude Code 设置文件被曝在公开仓库泄露密钥等。",
+      "detail": "工信部核配 15 位 700 号段作为号码保护服务专用码号，试点优先覆盖外卖、网约车等场景，通话双方真实号码互相隐藏。安全公司 Apiiro 发现，Claude Code 的本地设置文件可能把含敏感信息的命令写入仓库，已发现超过 10 万个文件被上传至公开仓库，其中约 1100 个含密钥。另有卫星导航基准站网安全国标发布、影目召回 4701 副 AIR3 眼镜两则消息。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "少数派"
+    },
+    {
+      "id": "news-7bdbb3515cfc1bb7",
+      "title": "分析师艾夫斯：若黄仁勋离职，英伟达市值或缩水近三分之一",
+      "url": "https://36kr.com/newsflashes/4064586519811201?f=rss",
+      "date": "2026-11-11",
+      "published": "2026-11-11T07:58:56+08:00",
+      "summary": "科技股分析师丹·艾夫斯认为，黄仁勋个人价值约占英伟达总市值的 30%，若他离开，公司股价可能下跌 25% 至 30%，跌至每股 122 美元左右。",
+      "detail": "艾夫斯周二表示，黄仁勋的价值大约相当于英伟达总市值的 30%，如果这位 AI 芯片巨头的掌舵人离开，公司市值或将缩水近三分之一。报道提到，黄仁勋近日卷入出轨丑闻，导致英伟达股价大幅下跌。艾夫斯给出的下跌区间对应股价约每股 122 美元。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
+      "id": "news-57494a52d7c146d0",
+      "title": "美联储理事鲍曼警告：AI 投资回报不及预期或引发股市大幅回调",
+      "url": "https://36kr.com/newsflashes/4064582682104709?f=rss",
+      "date": "2026-11-11",
+      "published": "2026-11-11T07:47:19+08:00",
+      "summary": "美联储理事米歇尔·鲍曼表示，一旦人工智能领域的投资回报不及预期，股价可能大幅下跌，她还提到私营部门长期利率急剧上升的隐患。",
+      "detail": "鲍曼周二在华盛顿发表讲话时警告，AI 投资回报问题可能引发「股票估值大幅回调」的风险；股价下跌可能削弱消费者支出的韧性，而利率上升可能进一步给住房和小企业投资等利率敏感领域带来压力。她认为金融市场给经济活动带来诸多风险。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "industry",
+      "source": "36氪"
+    },
+    {
       "id": "news-b88670bd4f46d06b",
       "title": "微软宣布 .NET 11：C# 15 引入联合类型，新增原生 AOT 命令行",
       "url": "https://www.solidot.org/story?sid=85851",
@@ -12178,34 +12316,6 @@
       "detail": "与长期支持版本 .NET 10 不同，.NET 11 是标准支持版本（STS），提供两年支持。新版本改进 C# 15、ASP.NET Core、.NET MAUI 和 Windows，并缩短应用构建时间：C# 15 引入联合类型与封闭类层次结构，新增 Native AOT 命令行工具，ASP.NET Core 支持异步验证和 OpenAPI 3.2，Blazor 与 SignalR 也有新功能。",
       "image": "",
       "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Solidot"
-    },
-    {
-      "id": "news-3698ac8c0b7797d3",
-      "title": "Firefox 内置 VPN 服务在三个月内不限制流量",
-      "url": "https://www.solidot.org/story?sid=85861",
-      "date": "2026-11-11",
-      "published": "2026-11-11T22:33:18+08:00",
-      "summary": "Mozilla 宣布 Firefox 内置 VPN 从 11 月 10 日至 2027 年 1 月 31 日不限流量，目前仅限美国、法国、德国和英国用户。",
-      "detail": "Firefox 内置 VPN 与独立的付费订阅 Mozilla VPN 不同：前者通过 Mozilla 管理的服务器路由浏览器流量、隐藏真实 IP，后者可同时在五台设备上使用。此次不限流量活动覆盖年底假期，但该内置服务尚未全球推广，其他地区的用户暂时无法使用。",
-      "image": "",
-      "priority": 1,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Solidot"
-    },
-    {
-      "id": "news-d2d549332483a9a8",
-      "title": "苹果关闭支持社区",
-      "url": "https://www.solidot.org/story?sid=85860",
-      "date": "2026-11-11",
-      "published": "2026-11-11T22:16:09+08:00",
-      "summary": "苹果宣布支持社区将于 2026 年 11 月 20 日永久关闭，即日起进入只读模式，用户无法再发新帖。",
-      "detail": "苹果支持社区创建于 1998 年，是用户互相交流产品问题、分享故障排查经验的官方论坛。关闭后用户仍可访问 Apple Support 网站获取帮助，但彼此之间无法再交流。苹果未说明历史帖子与存档是否还能访问，社区积累近三十年的讨论和未获解答的问题也随之终止。",
-      "image": "",
-      "priority": 1,
       "category": "tech",
       "subcategory": "software",
       "source": "Solidot"
@@ -12237,6 +12347,34 @@
       "source": "The Guardian Sport"
     },
     {
+      "id": "news-3698ac8c0b7797d3",
+      "title": "Firefox 内置 VPN 服务在三个月内不限制流量",
+      "url": "https://www.solidot.org/story?sid=85861",
+      "date": "2026-11-11",
+      "published": "2026-11-11T22:33:18+08:00",
+      "summary": "Mozilla 宣布 Firefox 内置 VPN 从 11 月 10 日至 2027 年 1 月 31 日不限流量，目前仅限美国、法国、德国和英国用户。",
+      "detail": "Firefox 内置 VPN 与独立的付费订阅 Mozilla VPN 不同：前者通过 Mozilla 管理的服务器路由浏览器流量、隐藏真实 IP，后者可同时在五台设备上使用。此次不限流量活动覆盖年底假期，但该内置服务尚未全球推广，其他地区的用户暂时无法使用。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-d2d549332483a9a8",
+      "title": "苹果关闭支持社区",
+      "url": "https://www.solidot.org/story?sid=85860",
+      "date": "2026-11-11",
+      "published": "2026-11-11T22:16:09+08:00",
+      "summary": "苹果宣布支持社区将于 2026 年 11 月 20 日永久关闭，即日起进入只读模式，用户无法再发新帖。",
+      "detail": "苹果支持社区创建于 1998 年，是用户互相交流产品问题、分享故障排查经验的官方论坛。关闭后用户仍可访问 Apple Support 网站获取帮助，但彼此之间无法再交流。苹果未说明历史帖子与存档是否还能访问，社区积累近三十年的讨论和未获解答的问题也随之终止。",
+      "image": "",
+      "priority": 1,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
       "id": "news-ab44bed1fe38df3a",
       "title": "猫围着你叫是叫你去解决问题",
       "url": "https://www.solidot.org/story?sid=85855",
@@ -12261,34 +12399,6 @@
       "priority": 1,
       "category": "ai",
       "source": "juya AI 日报"
-    },
-    {
-      "id": "news-43259735caa2a427",
-      "title": "波士顿动力为人形机器人 Atlas 加装轮子",
-      "url": "https://www.solidot.org/story?sid=85849",
-      "date": "2026-11-10",
-      "published": "2026-11-10T23:58:19+08:00",
-      "summary": "波士顿动力公布新演示：Atlas 在脚踝执行器上加装定制适配器与滑板车轮毂，可在平坦地面快速滚动，也能随时切回关节式腿部运动越过障碍。",
-      "detail": "波士顿动力在官方视频中展示了 Atlas 的新移动方式：工程师用一个定制适配器把滑板车轮毂装到原有的踝关节执行器上，机器人便能用脚尖的轮子旋转和快速移动。项目控制工程师 Andy Wu 表示，系统在模拟环境中完成训练后再迁移到现实世界执行。Atlas 可在平坦地面滚动与应对障碍物、不规则地面的步行之间平滑切换。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "hardware",
-      "source": "Solidot"
-    },
-    {
-      "id": "news-5dc07a12999a530f",
-      "title": "OPPO、vivo、小米、荣耀启动 Android 侧载应用开发者身份验证",
-      "url": "https://www.solidot.org/story?sid=85848",
-      "date": "2026-11-10",
-      "published": "2026-11-10T19:18:31+08:00",
-      "summary": "继 Google 之后，OPPO、vivo、小米、荣耀四家国内 Android 厂商开始要求侧载应用的开发者完成身份验证（ADV），并支持各方验证结果互认。",
-      "detail": "该机制旨在建立开发者与应用的信任关联，帮助用户识别应用来源、判断是否安全。Google 从今年 9 月起要求验证所有 Android 应用开发者身份，未验证开发者的应用未来将无法侧载安装，Google 称第三方来源的恶意应用数量是 Google Play 的 90 多倍。四家厂商均已在开发者文档中公布验证流程。",
-      "image": "",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "software",
-      "source": "Solidot"
     },
     {
       "id": "news-a865cb8f5dccf412",
@@ -12317,6 +12427,47 @@
       "source": "The Guardian Sport"
     },
     {
+      "id": "news-43259735caa2a427",
+      "title": "波士顿动力为人形机器人 Atlas 加装轮子",
+      "url": "https://www.solidot.org/story?sid=85849",
+      "date": "2026-11-10",
+      "published": "2026-11-10T23:58:19+08:00",
+      "summary": "波士顿动力公布新演示：Atlas 在脚踝执行器上加装定制适配器与滑板车轮毂，可在平坦地面快速滚动，也能随时切回关节式腿部运动越过障碍。",
+      "detail": "波士顿动力在官方视频中展示了 Atlas 的新移动方式：工程师用一个定制适配器把滑板车轮毂装到原有的踝关节执行器上，机器人便能用脚尖的轮子旋转和快速移动。项目控制工程师 Andy Wu 表示，系统在模拟环境中完成训练后再迁移到现实世界执行。Atlas 可在平坦地面滚动与应对障碍物、不规则地面的步行之间平滑切换。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "hardware",
+      "source": "Solidot"
+    },
+    {
+      "id": "news-7cbe0cc5c1e04db3",
+      "title": "英格兰 86-18 大胜澳大利亚，连续第五届闯入轮椅橄榄球世界杯决赛",
+      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/ckzd6dmm5z19o",
+      "date": "2026-11-10",
+      "published": "2026-11-10T13:58:00+00:00",
+      "summary": "英格兰轮椅橄榄球队在世界杯半决赛以 86-18 大胜澳大利亚，连续第五届闯入决赛，将于周五与老对手法国队争夺冠军。",
+      "detail": "在澳大利亚卧龙岗举行的轮椅橄榄球联赛世界杯半决赛中，英格兰队拿下 15 次达阵，以 86-18 击败东道主澳大利亚。罗布·霍金斯一人贡献 5 次达阵和 5 次附加分，个人独得 30 分，并有一记贴着死球线救回的长距离达阵。英格兰将连续第五届闯入决赛，也是连续第四届在决赛对阵法国；四年前他们在曼彻斯特以 28-24 险胜对手夺冠。",
+      "image": "",
+      "priority": 2,
+      "category": "sports",
+      "source": "BBC Sport"
+    },
+    {
+      "id": "news-5dc07a12999a530f",
+      "title": "OPPO、vivo、小米、荣耀启动 Android 侧载应用开发者身份验证",
+      "url": "https://www.solidot.org/story?sid=85848",
+      "date": "2026-11-10",
+      "published": "2026-11-10T19:18:31+08:00",
+      "summary": "继 Google 之后，OPPO、vivo、小米、荣耀四家国内 Android 厂商开始要求侧载应用的开发者完成身份验证（ADV），并支持各方验证结果互认。",
+      "detail": "该机制旨在建立开发者与应用的信任关联，帮助用户识别应用来源、判断是否安全。Google 从今年 9 月起要求验证所有 Android 应用开发者身份，未验证开发者的应用未来将无法侧载安装，Google 称第三方来源的恶意应用数量是 Google Play 的 90 多倍。四家厂商均已在开发者文档中公布验证流程。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "software",
+      "source": "Solidot"
+    },
+    {
       "id": "news-a8adeafc38eccbaa",
       "title": "「神经蠕虫」脑机公司君柔科技完成三轮融资，累计达亿元",
       "url": "https://36kr.com/p/4047901632543240?f=rss",
@@ -12343,19 +12494,6 @@
       "category": "tech",
       "subcategory": "industry",
       "source": "36氪"
-    },
-    {
-      "id": "news-7cbe0cc5c1e04db3",
-      "title": "英格兰 86-18 大胜澳大利亚，连续第五届闯入轮椅橄榄球世界杯决赛",
-      "url": "https://www.bbc.co.uk/sport/rugby-league/articles/ckzd6dmm5z19o",
-      "date": "2026-11-10",
-      "published": "2026-11-10T13:58:00+00:00",
-      "summary": "英格兰轮椅橄榄球队在世界杯半决赛以 86-18 大胜澳大利亚，连续第五届闯入决赛，将于周五与老对手法国队争夺冠军。",
-      "detail": "在澳大利亚卧龙岗举行的轮椅橄榄球联赛世界杯半决赛中，英格兰队拿下 15 次达阵，以 86-18 击败东道主澳大利亚。罗布·霍金斯一人贡献 5 次达阵和 5 次附加分，个人独得 30 分，并有一记贴着死球线救回的长距离达阵。英格兰将连续第五届闯入决赛，也是连续第四届在决赛对阵法国；四年前他们在曼彻斯特以 28-24 险胜对手夺冠。",
-      "image": "",
-      "priority": 2,
-      "category": "sports",
-      "source": "BBC Sport"
     },
     {
       "id": "news-6ef57ce48db102fd",
