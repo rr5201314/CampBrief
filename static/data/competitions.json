@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-12T07:11:08+08:00",
+  "last_updated": "2026-12-13T07:06:34+08:00",
   "source": "CampBrief Auto",
-  "total": 316,
+  "total": 317,
   "tiers": [
     {
       "key": "all",
@@ -3506,7 +3506,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -3919,7 +3919,7 @@
       "fields": [
         "computer"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -3943,7 +3943,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6866,6 +6866,34 @@
       "official_site": "",
       "organizer": "工业和信息化部人才交流中心",
       "prestige": 8
+    },
+    {
+      "id": "comp-saikr-9063c1bdf130",
+      "name": "2026年第二届计算机能力竞赛暨城市联赛（冬季赛）——AI大模型创新应用挑战赛道",
+      "tier": "hobby",
+      "fields": [
+        "computer",
+        "ai",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-08-01",
+        "registration_end": "2026-12-31",
+        "event_start": "2026-09-23",
+        "event_end": "2026-12-27",
+        "verified_at": "2026-12-13T07:06:34+08:00"
+      },
+      "signup": "报名时间：2026年8月—2026年12月。",
+      "schedule": "2026年冬季赛共三场：9月23—24日、11月7—8日、12月26—27日（最后一场）。",
+      "summary": "大连市计算机学会、苏州市计算机学会、天津市计算机学会主办的线上计算机能力竞赛 AI 大模型创新应用挑战赛道，考察大模型概念、提示词工程、RAG、Agent 与多模态应用等知识。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/CLAIBM2026WN",
+      "official_site": "",
+      "organizer": "大连市计算机学会、苏州市计算机学会、天津市计算机学会",
+      "prestige": 3
     }
   ]
 }
