@@ -1,8 +1,154 @@
 {
-  "last_updated": "2026-12-13T10:03:05+08:00",
+  "last_updated": "2026-12-14T09:56:12.836370+08:00",
   "source": "GitHub Trending",
   "total": 84,
   "items": [
+    {
+      "id": "github-daily-2026-12-14",
+      "title": "12月14日 GitHub趋势日榜",
+      "url": "https://github.com/trending?since=daily",
+      "date": "2026-12-14",
+      "published": "2026-12-14T09:56:12.836370+08:00",
+      "summary": "12月14日 GitHub趋势日榜，Top 10 项目涵盖 JavaScript、TypeScript 等，今日社区最受关注的开源项目。",
+      "detail": "mksglu/context-mode - Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.\nDietrichGebert/ponytail - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\ncloudflare/security-audit-skill - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings\ntwobirdsfly/Hentai-Park - 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls\nkoala73/worldmonitor - Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.\nKeygraphHQ/shannon - Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.\nAlexsJones/llmfit - Hundreds of models & providers. One command to find what runs on your hardware.\nNousResearch/hermes-agent - The agent that grows with you\nshiyu-coder/Kronos - Kronos: A Foundation Model for the Language of Financial Markets\nMervinPraison/PraisonAI - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "github",
+      "source": "GitHub Trending",
+      "trend_type": "daily",
+      "repos": [
+        {
+          "rank": 1,
+          "name": "mksglu/context-mode",
+          "url": "https://github.com/mksglu/context-mode",
+          "language": "JavaScript",
+          "stars": 39142,
+          "forks": 2785,
+          "stars_delta": 1059,
+          "trend_period": "today",
+          "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
+        },
+        {
+          "rank": 2,
+          "name": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "language": "JavaScript",
+          "stars": 212060,
+          "forks": 12791,
+          "stars_delta": 1316,
+          "trend_period": "today",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
+        },
+        {
+          "rank": 3,
+          "name": "cloudflare/security-audit-skill",
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "language": "JavaScript",
+          "stars": 87073,
+          "forks": 6392,
+          "stars_delta": 820,
+          "trend_period": "today",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
+        },
+        {
+          "rank": 4,
+          "name": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "language": "TypeScript",
+          "stars": 11861,
+          "forks": 1530,
+          "stars_delta": 1646,
+          "trend_period": "today",
+          "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+          "chinese_summary": "跨平台的成人内容聚合客户端，支持聚合搜索、排行榜、订阅追更与离线下载。",
+          "solves_what": "为相关资源提供统一的跨平台搜索与管理入口。"
+        },
+        {
+          "rank": 5,
+          "name": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "language": "TypeScript",
+          "stars": 94216,
+          "forks": 14961,
+          "stars_delta": 604,
+          "trend_period": "today",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "chinese_summary": "开源的实时全球情报仪表盘，提供 REST API 与 MCP 服务，覆盖地缘政治、冲突、航运、市场与国家风险。",
+          "solves_what": "把分散的全球事件与风险数据汇聚到统一界面和接口，便于实时追踪与集成。"
+        },
+        {
+          "rank": 6,
+          "name": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "language": "TypeScript",
+          "stars": 53449,
+          "forks": 6449,
+          "stars_delta": 83,
+          "trend_period": "today",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "chinese_summary": "面向 Web 应用和 API 的 AI 渗透测试工具，能分析源码、识别攻击路径并执行真实漏洞利用。",
+          "solves_what": "在代码上线前自动发现并验证安全漏洞，帮助开发团队提前修复。"
+        },
+        {
+          "rank": 7,
+          "name": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "language": "Rust",
+          "stars": 40227,
+          "forks": 2775,
+          "stars_delta": 202,
+          "trend_period": "today",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "chinese_summary": "收录数百个模型与服务商信息，用一条命令查出你的硬件能运行哪些模型。",
+          "solves_what": "帮助用户在本地部署 AI 模型前判断硬件是否跑得动，免去逐个试错。"
+        },
+        {
+          "rank": 8,
+          "name": "NousResearch/hermes-agent",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "language": "Python",
+          "stars": 271692,
+          "forks": 62450,
+          "stars_delta": 576,
+          "trend_period": "today",
+          "description": "The agent that grows with you",
+          "chinese_summary": "NousResearch 推出的可扩展 AI 智能体项目，支持命令行、桌面、插件、技能与多模型集成。",
+          "solves_what": "为开发者和高级用户提供可在多种环境运行、可持续扩展的个性化智能体框架。"
+        },
+        {
+          "rank": 9,
+          "name": "shiyu-coder/Kronos",
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "language": "Python",
+          "stars": 49092,
+          "forks": 8204,
+          "stars_delta": 67,
+          "trend_period": "today",
+          "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "chinese_summary": "面向金融市场语言的基础模型 Kronos。",
+          "solves_what": "为金融时序数据和市场语言提供专用基础模型，支持行情建模与分析。"
+        },
+        {
+          "rank": 10,
+          "name": "MervinPraison/PraisonAI",
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "language": "Python",
+          "stars": 10308,
+          "forks": 1909,
+          "stars_delta": 31,
+          "trend_period": "today",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "chinese_summary": "可完全离线运行的开源 Python 私有 AI 智能体框架，面向高监管行业团队和本地部署用户。",
+          "solves_what": "让对数据敏感的用户无需联网也能搭建和使用 AI 智能体。"
+        }
+      ]
+    },
     {
       "id": "github-daily-2026-12-13",
       "title": "12月13日 GitHub趋势日榜",
@@ -27,8 +173,8 @@
           "stars_delta": 1274,
           "trend_period": "today",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "chinese_summary": "免费的本地插件，把工具输出从编程智能体的上下文窗口中移出，改用沙箱与 SQLite FTS5 检索，可减少约 99% 的上下文字节占用。",
-          "solves_what": "解决编码智能体读取大量工具输出时上下文窗口被挤爆的问题，让模型按需检索历史输出而非全部塞入上下文。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 2,
@@ -92,8 +238,8 @@
           "stars_delta": 1416,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码智能体技能，用于分阶段安全审计，产出经独立验证、机器可读的审计发现。",
-          "solves_what": "让编码智能体按统一流程开展安全审计，并把结果以可程序处理的格式输出，便于复核与集成。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 7,
@@ -105,8 +251,8 @@
           "stars_delta": 607,
           "trend_period": "today",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-          "chinese_summary": "开源的全球实时情报仪表盘，提供 REST API 与 MCP 服务，覆盖地缘政治、冲突、航运要道、市场与国家风险等信息。",
-          "solves_what": "把分散的全球事件与风险数据集中到一处实时查看，并方便智能体通过标准接口调用这些数据。"
+          "chinese_summary": "开源的实时全球情报仪表盘，提供 REST API 与 MCP 服务，覆盖地缘政治、冲突、航运、市场与国家风险。",
+          "solves_what": "把分散的全球事件与风险数据汇聚到统一界面和接口，便于实时追踪与集成。"
         },
         {
           "rank": 8,
@@ -131,8 +277,8 @@
           "stars_delta": 342,
           "trend_period": "today",
           "description": "The agent that grows with you",
-          "chinese_summary": "NousResearch 推出的 AI 智能体项目，官方描述为「与你一同成长的智能体」。",
-          "solves_what": "定位为可随使用持续成长的智能体框架，具体能力以项目文档为准。"
+          "chinese_summary": "NousResearch 推出的可扩展 AI 智能体项目，支持命令行、桌面、插件、技能与多模型集成。",
+          "solves_what": "为开发者和高级用户提供可在多种环境运行、可持续扩展的个性化智能体框架。"
         },
         {
           "rank": 10,
@@ -144,8 +290,8 @@
           "stars_delta": 1109,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "一个让 AI 编程智能体像团队里最资深也最「懒」的工程师一样思考的项目，主张最好的代码是不用写的代码。",
-          "solves_what": "引导智能体减少不必要的代码产出，优先复用现有实现，降低过度工程带来的维护成本。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         }
       ]
     },
@@ -173,8 +319,8 @@
           "stars_delta": 468,
           "trend_period": "today",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "chinese_summary": "免费的本地插件，把工具输出移出编码智能体的上下文窗口，通过沙箱与 SQLite 全文检索把上下文占用减少约 99%，兼容 Claude Code、Codex、Gemini CLI 等多种智能体且零遥测。",
-          "solves_what": "解决编码智能体在长会话中因大量工具输出挤占上下文窗口、导致模型注意力下降和成本升高的问题，让智能体按需检索而非全量载入工具结果。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 2,
@@ -186,8 +332,8 @@
           "stars_delta": 462,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码智能体技能，用于执行分阶段的安全审计，并产出可独立验证、机器可读的审计结论。",
-          "solves_what": "解决安全审计依赖人工、结论难以复核与自动化处理的问题，让智能体按阶段审计并输出可被程序消费的结构化结果。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -212,8 +358,8 @@
           "stars_delta": 675,
           "trend_period": "today",
           "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-          "chinese_summary": "开源的实时全球情报仪表盘，提供 REST API 与 MCP 服务，聚合地缘政治、冲突、航运要道、市场与国别风险信息。",
-          "solves_what": "解决追踪全球事件需要跨多个信息源、缺乏统一实时视图的问题，为关注国际局势与风险的用户提供集中可视化入口。"
+          "chinese_summary": "开源的实时全球情报仪表盘，提供 REST API 与 MCP 服务，覆盖地缘政治、冲突、航运、市场与国家风险。",
+          "solves_what": "把分散的全球事件与风险数据汇聚到统一界面和接口，便于实时追踪与集成。"
         },
         {
           "rank": 5,
@@ -277,8 +423,8 @@
           "stars_delta": 24,
           "trend_period": "today",
           "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-          "chinese_summary": "开源的 Python 智能体框架，可完全离线运行，面向受严格监管的团队以及希望 AI 留在本地的用户。",
-          "solves_what": "解决受监管行业或隐私敏感用户无法使用云端 AI 智能体的问题，让智能体在本机离线部署以满足合规与数据控制要求。"
+          "chinese_summary": "可完全离线运行的开源 Python 私有 AI 智能体框架，面向高监管行业团队和本地部署用户。",
+          "solves_what": "让对数据敏感的用户无需联网也能搭建和使用 AI 智能体。"
         },
         {
           "rank": 10,
@@ -290,8 +436,8 @@
           "stars_delta": 643,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "一个让编码智能体像团队里\"最懒的资深开发者\"一样思考的技能，主张最好的代码是不用写的代码。",
-          "solves_what": "解决智能体过度写代码、产出冗余实现的问题，引导其优先选择不写代码或减少代码量的方案。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         }
       ]
     },
@@ -384,8 +530,8 @@
           "stars_delta": 114,
           "trend_period": "today",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-          "chinese_summary": "免费本地插件，将工具输出移出编码智能体的上下文窗口，通过沙箱与SQLite全文检索减少约99%的上下文字节占用。",
-          "solves_what": "缓解大量工具输出挤占上下文窗口的问题，支持Claude Code、Codex、Gemini CLI等多个编码智能体，且不上传遥测数据。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 7,
@@ -1354,8 +1500,8 @@
           "stars_delta": 26065,
           "trend_period": "this month",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码智能体技能，用于分阶段开展安全审计，产出经独立验证、机器可读的审计发现。",
-          "solves_what": "解决代码安全审计流程繁琐、结果难以核验的问题，让智能体按阶段审计并给出结构化结论。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -4553,8 +4699,8 @@
           "stars_delta": 2085,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 发布的编码智能体安全审计技能，采用多阶段审查并输出机器可读、可独立核验的发现。",
-          "solves_what": "帮助编码智能体以结构化流程开展安全审计，使发现记录更可追溯，并降低未经验证的结论混入报告的风险。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -5069,8 +5215,8 @@
           "stars_delta": 857,
           "trend_period": "today",
           "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-          "chinese_summary": "开源金融 K 线基础模型，使用 45 个以上全球交易所数据训练，以专用 tokenizer 离散化 OHLCV 序列并用自回归 Transformer 建模。",
-          "solves_what": "针对金融行情高噪声、多变量的时间序列，提供预训练模型以预测 K 线走势并复用于量化分析等任务。"
+          "chinese_summary": "面向金融市场语言的基础模型 Kronos。",
+          "solves_what": "为金融时序数据和市场语言提供专用基础模型，支持行情建模与分析。"
         },
         {
           "rank": 9,
@@ -5150,8 +5296,8 @@
           "stars_delta": 630,
           "trend_period": "today",
           "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-          "chinese_summary": "开源金融 K 线基础模型，使用 45 个以上全球交易所数据训练，以专用 tokenizer 离散化 OHLCV 序列并用自回归 Transformer 建模。",
-          "solves_what": "针对金融行情高噪声、多变量的时间序列，提供预训练模型以预测 K 线走势并复用于量化分析等任务。"
+          "chinese_summary": "面向金融市场语言的基础模型 Kronos。",
+          "solves_what": "为金融时序数据和市场语言提供专用基础模型，支持行情建模与分析。"
         },
         {
           "rank": 4,
@@ -5322,8 +5468,8 @@
           "stars_delta": 10069,
           "trend_period": "this week",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能，通过侦察、覆盖清单、候选验证、结构化输出和独立复核生成机器可读审计结果。",
-          "solves_what": "解决代码审计成本高、覆盖容易遗漏且结论难以复核的问题：让代理按阶段检查仓库，并以覆盖账本和独立验证器保留审计轨迹。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 6,
@@ -5562,8 +5708,8 @@
           "stars_delta": 31731,
           "trend_period": "this month",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能，通过侦察、覆盖清单、候选验证、结构化输出和独立复核生成机器可读审计结果。",
-          "solves_what": "解决代码审计成本高、覆盖容易遗漏且结论难以复核的问题：让代理按阶段检查仓库，并以覆盖账本和独立验证器保留审计轨迹。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 2,
@@ -6409,8 +6555,8 @@
           "stars_delta": 2878,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理走完侦察、按覆盖清单猎查、候选验证、结构化输出、独立复核与中立报告六个阶段，产出经复核的机器可读发现。",
-          "solves_what": "解决人工代码审计成本高、覆盖易漏的问题，让代理对仓库执行可复核、可多次累积的分阶段安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         }
       ]
     },
@@ -6438,8 +6584,8 @@
           "stars_delta": 15072,
           "trend_period": "this week",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理走完侦察、按覆盖清单猎查、候选验证、结构化输出、独立复核与中立报告六个阶段，产出经复核的机器可读发现。",
-          "solves_what": "解决人工代码审计成本高、覆盖易漏的问题，让代理对仓库执行可复核、可多次累积的分阶段安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 2,
@@ -6584,8 +6730,8 @@
           "stars_delta": 2716,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理走完侦察、按覆盖清单猎查、候选验证、结构化输出、独立复核与中立报告六个阶段，产出经复核的机器可读发现。",
-          "solves_what": "解决人工代码审计成本高、覆盖易漏的问题，让代理对仓库执行可复核、可多次累积的分阶段安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 2,
@@ -6730,8 +6876,8 @@
           "stars_delta": 1948,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "面向 AI 编码代理的极简编码技能：让代理像“最懒的资深工程师”一样思考，少写代码、只做必要改动，把“最好的代码就是没写的代码”落进工作流。",
-          "solves_what": "帮助编码代理和开发者避免对简单需求过度设计，减少无谓的代码量、token 消耗与反复返工。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 4,
@@ -6743,8 +6889,8 @@
           "stars_delta": 2979,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理走完侦察、按覆盖清单猎查、候选验证、结构化输出、独立复核与中立报告六个阶段，产出经复核的机器可读发现。",
-          "solves_what": "解决人工代码审计成本高、覆盖易漏的问题，让代理对仓库执行可复核、可多次累积的分阶段安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 5,
@@ -6863,8 +7009,8 @@
           "stars_delta": 1949,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "面向 AI 编码代理的开源极简编码实践，强调少写代码、避免不必要的实现。",
-          "solves_what": "帮助编码代理和开发者避免对简单需求过度设计，优先采用更小、更直接的改动。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 4,
@@ -6876,8 +7022,8 @@
           "stars_delta": 2979,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 发布的编码代理安全审计技能，采用多阶段流程并输出经独立复核的机器可读发现。",
-          "solves_what": "为安全审计提供可复核的分阶段检查和结构化结果，便于团队追踪并验证发现的问题。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 5,
@@ -6983,8 +7129,8 @@
           "stars_delta": 1712,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 发布的编码代理安全审计技能，采用多阶段流程并输出经独立复核的机器可读发现。",
-          "solves_what": "为安全审计提供可复核的分阶段检查和结构化结果，便于团队追踪并验证发现的问题。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -7009,8 +7155,8 @@
           "stars_delta": 1208,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "面向 AI 编码代理的开源极简编码实践，强调少写代码、避免不必要的实现。",
-          "solves_what": "帮助编码代理和开发者避免对简单需求过度设计，优先采用更小、更直接的改动。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 5,
@@ -7314,8 +7460,8 @@
           "stars_delta": 4138,
           "trend_period": "this week",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "通过 MCP 与 hooks 为编码代理压缩上下文的工具，称可将工具输出缩小约 98%，并持久化会话记忆。",
-          "solves_what": "缓解长任务中上下文窗口被工具日志占满的问题，让代理保留更多有效推理空间。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 6,
@@ -7606,8 +7752,8 @@
           "stars_delta": 449,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "面向AI编码代理的上下文优化层，可沙箱化工具输出、持久化会话记忆，并通过MCP与hooks覆盖多个代理平台。",
-          "solves_what": "缓解大量工具输出挤占上下文、重要记忆跨会话丢失以及多平台代理路由分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 6,
@@ -7791,8 +7937,8 @@
           "stars_delta": 904,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "面向多种 AI 编码代理的上下文优化工具，通过 MCP 与 hooks 精简工具输出、保存会话记忆并管理工具路由。",
-          "solves_what": "缓解大量工具输出挤占上下文、会话记忆难以延续及多平台代理路由分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 9,
@@ -7872,8 +8018,8 @@
           "stars_delta": 947,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（最高减少 98% 占用）、持久化会话记忆，并经 MCP + hooks 覆盖 17 个代理平台（Elastic License 2.0，源码可见）。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失、多平台代理路由分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 4,
@@ -8031,8 +8177,8 @@
           "stars_delta": 969,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "面向 AI 编码代理的上下文优化工具：沙箱化工具输出（最高减少 98% 占用）、持久化会话记忆，并经 MCP 与 hooks 覆盖 17 个平台。",
-          "solves_what": "缓解大量工具输出挤占上下文、跨会话信息丢失以及不同代理平台配置分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 5,
@@ -8151,8 +8297,8 @@
           "stars_delta": 246,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（占用降低 98%）、持久化会话记忆，经 MCP + hooks 覆盖 17 个平台。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 4,
@@ -8576,8 +8722,8 @@
           "stars_delta": 178,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（占用降低 98%）、持久化会话记忆，经 MCP + hooks 覆盖 17 个平台。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 6,
@@ -9426,8 +9572,8 @@
           "stars_delta": 1894,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "让 AI 智能体像最简洁务实的资深开发者一样思考，鼓励少写而精准的代码。",
-          "solves_what": "帮助 AI 编码代理避免过度设计和冗余实现，优先选择简单直接的方案。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 5,
@@ -9679,8 +9825,8 @@
           "stars_delta": 1281,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "让 AI 智能体像最简洁务实的资深开发者一样思考，鼓励少写而精准的代码。",
-          "solves_what": "帮助 AI 编码代理避免过度设计和冗余实现，优先选择简单直接的方案。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 2,
@@ -9864,8 +10010,8 @@
           "stars_delta": 1435,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "让 AI 智能体像最简洁务实的资深开发者一样思考，鼓励少写而精准的代码。",
-          "solves_what": "帮助 AI 编码代理避免过度设计和冗余实现，优先选择简单直接的方案。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 5,
@@ -9942,8 +10088,8 @@
           "stars_delta": 282,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文优化层：沙箱化工具输出（最多减少 98% 占用）、持久化会话记忆，并经 MCP 与 hooks 覆盖 17 个平台。",
-          "solves_what": "缓解 Agent 上下文被大量工具输出淹没、跨会话信息丢失及多平台代理路由分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         }
       ]
     },
@@ -9971,8 +10117,8 @@
           "stars_delta": 1194,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "让 AI 智能体像最简洁务实的资深开发者一样思考，鼓励少写而精准的代码。",
-          "solves_what": "帮助 AI 编码代理避免过度设计和冗余实现，优先选择简单直接的方案。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 2,
@@ -10062,8 +10208,8 @@
           "stars_delta": 362,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文优化工具：沙箱化工具输出、持久化会话记忆，并通过 MCP 与 hooks 支持多平台路由。",
-          "solves_what": "缓解工具输出占满上下文、跨会话信息丢失及多平台代理路由分散的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 9,
@@ -10156,8 +10302,8 @@
           "stars_delta": 90,
           "trend_period": "today",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（占用降低 98%）、持久化会话记忆，经 MCP + hooks 覆盖 17 个平台。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 5,
@@ -10169,8 +10315,8 @@
           "stars_delta": 743,
           "trend_period": "today",
           "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-          "chinese_summary": "让 AI 智能体像最懒的资深开发者一样思考的提示词工具，鼓励智能体写出最少的代码。",
-          "solves_what": "解决 AI 生成代码过度设计、冗余复杂的问题，引导智能体优先选择最简单直接的实现。"
+          "chinese_summary": "让 AI 编程智能体像资深工程师中最懒的那位一样思考，主张最好的代码是不用写的代码。",
+          "solves_what": "引导 AI 编程智能体少写冗余代码，优先复用现有实现以降低维护成本。"
         },
         {
           "rank": 6,
@@ -10367,8 +10513,8 @@
           "stars_delta": 4165,
           "trend_period": "this month",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（占用降低 98%）、持久化会话记忆，经 MCP + hooks 覆盖 17 个平台。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 10,
@@ -11165,8 +11311,8 @@
           "stars_delta": 2428,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理完成侦察、覆盖面猎查、候选验证、独立复核与中立报告六个阶段，是其漏洞挖掘 harness 的单仓库起点。",
-          "solves_what": "解决人工代码安全审计成本高、覆盖不全的问题，用 agent 化流程对仓库执行结构化、结果可验证的安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 4,
@@ -11376,8 +11522,8 @@
           "stars_delta": 1242,
           "trend_period": "this week",
           "description": "Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and enforces routing across 17 platforms via MCP + hooks.",
-          "chinese_summary": "AI 编码代理的上下文窗口优化层：沙箱化工具输出（占用降低 98%）、持久化会话记忆，经 MCP + hooks 覆盖 17 个平台。",
-          "solves_what": "解决 Agent 上下文被海量工具输出淹没、关键信息与记忆跨会话丢失的问题。"
+          "chinese_summary": "免费本地插件，把工具输出隔离出编程智能体的上下文窗口，结合沙箱与 SQLite 全文检索，可减少约 99% 的上下文字节。",
+          "solves_what": "缓解长任务中工具输出撑爆上下文窗口的问题，降低 token 消耗并兼容多家编码智能体。"
         },
         {
           "rank": 9,
@@ -11431,8 +11577,8 @@
           "stars_delta": 3155,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理完成侦察、覆盖面猎查、候选验证、独立复核与中立报告六个阶段，是其漏洞挖掘 harness 的单仓库起点。",
-          "solves_what": "解决人工代码安全审计成本高、覆盖不全的问题，用 agent 化流程对仓库执行结构化、结果可验证的安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 2,
@@ -11590,8 +11736,8 @@
           "stars_delta": 3607,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理完成侦察、覆盖面猎查、候选验证、独立复核与中立报告六个阶段，是其漏洞挖掘 harness 的单仓库起点。",
-          "solves_what": "解决人工代码安全审计成本高、覆盖不全的问题，用 agent 化流程对仓库执行结构化、结果可验证的安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -11736,8 +11882,8 @@
           "stars_delta": 927,
           "trend_period": "today",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-          "chinese_summary": "Cloudflare 开源的编码代理安全审计技能：编排隔离代理完成侦察、覆盖面猎查、候选验证、独立复核与中立报告六个阶段，是其漏洞挖掘 harness 的单仓库起点。",
-          "solves_what": "解决人工代码安全审计成本高、覆盖不全的问题，用 agent 化流程对仓库执行结构化、结果可验证的安全审计。"
+          "chinese_summary": "Cloudflare 开源的编程智能体技能，用于分阶段安全审计，输出经独立验证、机器可读的发现。",
+          "solves_what": "让 AI 辅助的安全审计结果可复核、可自动化处理，提高审计可靠性。"
         },
         {
           "rank": 3,
@@ -11988,152 +12134,6 @@
           "description": "Source control for agents. Use multiple coding agents, track their changes and query them in one place",
           "chinese_summary": "面向 AI 编码智能体的版本控制工具（Rust），支持同时使用多个 coding agent、追踪各自改动并统一查询，4.1k 星。",
           "solves_what": "解决多个编码智能体并行改代码时来源混乱、难以归因回滚的问题：把 agent 的工作纳入类似 Git 的变更历史统一管理。"
-        }
-      ]
-    },
-    {
-      "id": "github-daily-2026-09-15",
-      "title": "9月15日 GitHub趋势日榜",
-      "url": "https://github.com/trending?since=daily",
-      "date": "2026-09-15",
-      "published": "2026-09-15T08:01:31.091469+08:00",
-      "summary": "9月15日 GitHub趋势日榜，Top 10 项目涵盖 C、Go、Python 等，今日社区最受关注的开源项目。",
-      "detail": "JustVugg/colibri - Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦\nalibaba/open-code-review - Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.\nmultimodal-art-projection/YuE - YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.\ndebpalash/VoiceStudio - VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.\n666ghj/MiroFish - A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物\nPanniantong/Agent-Reach - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.\nasgeirtj/system_prompts_leaks - Extracted system prompts from Anthropic - Claude Fable 5.1, Opus 5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly.\nrlaope/oh-my-hermes - All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages\nlocalsend/localsend - An open-source cross-platform alternative to AirDrop\ndani-garcia/vaultwarden - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "github",
-      "source": "GitHub Trending",
-      "trend_type": "daily",
-      "repos": [
-        {
-          "rank": 1,
-          "name": "JustVugg/colibri",
-          "url": "https://github.com/JustVugg/colibri",
-          "language": "C",
-          "stars": 32027,
-          "forks": 3385,
-          "stars_delta": 2173,
-          "trend_period": "today",
-          "description": "Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦",
-          "chinese_summary": "纯 C 语言、零依赖的 MoE 大模型推理引擎：通过从磁盘按需流式加载专家权重，让个人硬件也能运行前沿 MoE 模型。",
-          "solves_what": "解决前沿大模型推理依赖高显存服务器、普通设备难以本地运行的问题，以「小而引擎、巨而模型」的方式把 MoE 架构的稀疏性红利释放到消费级硬件。"
-        },
-        {
-          "rank": 2,
-          "name": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "language": "Go",
-          "stars": 25638,
-          "forks": 1860,
-          "stars_delta": 1571,
-          "trend_period": "today",
-          "description": "Fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
-        },
-        {
-          "rank": 3,
-          "name": "multimodal-art-projection/YuE",
-          "url": "https://github.com/multimodal-art-projection/YuE",
-          "language": "Python",
-          "stars": 8312,
-          "forks": 904,
-          "stars_delta": 559,
-          "trend_period": "today",
-          "description": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.",
-          "chinese_summary": "开源音乐生成模型 YuE 2：引入符号化规划实现整曲生成，支持零样本翻唱与代理式音乐编辑。",
-          "solves_what": "解决 AI 音乐生成难以按结构编排与后期修改的痛点：可按歌词生成完整歌曲、对既有歌曲翻唱，并用 agentic 方式对结果逐段编辑，无需专业音乐软件。"
-        },
-        {
-          "rank": 4,
-          "name": "debpalash/VoiceStudio",
-          "url": "https://github.com/debpalash/VoiceStudio",
-          "language": "Python",
-          "stars": 29132,
-          "forks": 3548,
-          "stars_delta": 2776,
-          "trend_period": "today",
-          "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-          "chinese_summary": "完全本地运行的开源 ElevenLabs 替代：声音克隆、音色设计、视频配音、听写、转录与有声书制作，覆盖 646 种语言。",
-          "solves_what": "解决语音合成依赖云端订阅、需上传声音样本带来的隐私与成本问题。"
-        },
-        {
-          "rank": 5,
-          "name": "666ghj/MiroFish",
-          "url": "https://github.com/666ghj/MiroFish",
-          "language": "Python",
-          "stars": 73120,
-          "forks": 11289,
-          "stars_delta": 560,
-          "trend_period": "today",
-          "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
-          "chinese_summary": "盛趣支持的开源多智能体预测引擎：抽取新闻、政策稿或金融信号等种子信息，自动构建含数千个具人格与长期记忆的智能体的平行数字世界，推演社会演化并输出预测报告。",
-          "solves_what": "解决传统预测难以模拟群体行为涌现的问题：决策者可零风险预演政策与公关，普通用户也能用自然语言对「如果…会怎样」做沙盘推演，万物皆可预测。"
-        },
-        {
-          "rank": 6,
-          "name": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "language": "Python",
-          "stars": 81215,
-          "forks": 7073,
-          "stars_delta": 651,
-          "trend_period": "today",
-          "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-          "chinese_summary": "让 AI 代理读取搜索 Twitter、Reddit、YouTube、B 站等全网的 CLI 工具。",
-          "solves_what": "免 API 费用抓取多平台内容，方便做数据采集与舆情分析。"
-        },
-        {
-          "rank": 7,
-          "name": "asgeirtj/system_prompts_leaks",
-          "url": "https://github.com/asgeirtj/system_prompts_leaks",
-          "language": "JavaScript",
-          "stars": 66743,
-          "forks": 10869,
-          "stars_delta": 764,
-          "trend_period": "today",
-          "description": "Extracted system prompts from Anthropic - Claude Fable 5.1, Opus 5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly.",
-          "chinese_summary": "收录多家 AI 产品泄露系统提示词的资料库，持续更新各模型隐藏指令。",
-          "solves_what": "解决研究者难以系统比较不同 AI 助手底层行为规则的问题，便于分析提示词设计、能力边界与安全策略。"
-        },
-        {
-          "rank": 8,
-          "name": "rlaope/oh-my-hermes",
-          "url": "https://github.com/rlaope/oh-my-hermes",
-          "language": "Python",
-          "stars": 2019,
-          "forks": 161,
-          "stars_delta": 77,
-          "trend_period": "today",
-          "description": "All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages",
-          "chinese_summary": "Hermes Agent 的一站式插件层（OMH）：一次安装即获得规划、研究、创作、编码交接、运维与带证据边界的项目记忆能力，强化而非替换原有工作流。",
-          "solves_what": "解决 Hermes Agent 裸用时能力分散、过程记录不透明的痛点：把常用工作流打包成显式能力与诚实的运转记录。"
-        },
-        {
-          "rank": 9,
-          "name": "localsend/localsend",
-          "url": "https://github.com/localsend/localsend",
-          "language": "Dart",
-          "stars": 91297,
-          "forks": 5095,
-          "stars_delta": 251,
-          "trend_period": "today",
-          "description": "An open-source cross-platform alternative to AirDrop",
-          "chinese_summary": "开源跨平台 AirDrop 替代（Flutter/Dart 编写），支持 Android、iOS、Windows、macOS、Linux 与网页端，局域网内点对点直传文件与文字，无需联网与账号。",
-          "solves_what": "解决苹果生态外互传文件难的问题：不依赖云端中转、不压缩画质、无文件大小限制，换设备和跨系统分享即开即用。"
-        },
-        {
-          "rank": 10,
-          "name": "dani-garcia/vaultwarden",
-          "url": "https://github.com/dani-garcia/vaultwarden",
-          "language": "Rust",
-          "stars": 67520,
-          "forks": 3212,
-          "stars_delta": 115,
-          "trend_period": "today",
-          "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
-          "chinese_summary": "用 Rust 编写的非官方 Bitwarden 兼容服务端（原 bitwarden_rs），轻量单二进制即可自托管密码管理后端，兼容官方客户端全平台。",
-          "solves_what": "解决 Bitwarden 官方云服务的订阅与数据主权顾虑：个人和小团队可用极低资源占用自建密码库，数据完全掌控在自己手里。"
         }
       ]
     }
