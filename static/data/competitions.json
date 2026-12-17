@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-17T07:29:34.359358+08:00",
+  "last_updated": "2026-12-18T07:10:23+08:00",
   "source": "CampBrief Auto",
-  "total": 322,
+  "total": 324,
   "tiers": [
     {
       "key": "all",
@@ -1018,13 +1018,21 @@
         "engineering"
       ],
       "status": "pending",
-      "signup": "每年 3–6 月报名",
+      "signup": "2027年3月1日-2027年4月1日（各赛区有差异，以各赛区公布时间为准）",
       "schedule": "初赛 7 月，决赛 8 月",
       "summary": "面向高校学生的智能机器人创意设计赛事，强调家用、服务、教育等场景应用。",
       "search": "智能机器人创意大赛 机器人",
       "official_site": "http://www.robotcontest.cn/",
       "organizer": "中国高等教育学会、教育部高等学校机械类专业教学指导委员会",
-      "prestige": 10
+      "prestige": 10,
+      "official_url": "https://www.52jingsai.com/article-24275-1.html",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2027-03-01",
+        "registration_end": "2027-04-01",
+        "verified_at": "2026-12-18T07:10:00+08:00"
+      }
     },
     {
       "id": "official-051",
@@ -6954,20 +6962,23 @@
       "fields": [
         "language"
       ],
-      "status": "pending",
-      "signup": "",
-      "schedule": "",
-      "summary": "来源：赛氪。",
+      "status": "open",
+      "signup": "2026年12月15日-2027年3月15日",
+      "schedule": "2027年4月18日全国初赛；5月16日全国决赛；8月2日-7日全国总决赛",
+      "summary": "来源：赛氪、我爱竞赛网。2027年全国大学生英语竞赛（NECCS）即第二十九届竞赛，面向全国在校大学生。",
       "search": "",
       "official_url": "https://www.saikr.com/vse/neccs/2027",
       "official_site": "",
-      "organizer": "全国大学生英语竞赛组委会",
+      "organizer": "全国高等师范院校外语教学与研究协作组",
       "prestige": 7,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-16T07:09:47.881512+08:00",
-        "review_after": "2026-12-18T07:09:47.881512+08:00"
+        "registration_start": "2026-12-15",
+        "registration_end": "2027-03-15",
+        "event_start": "2027-04-18",
+        "event_end": "2027-08-07",
+        "verified_at": "2026-12-18T07:10:00+08:00"
       }
     },
     {
@@ -7020,6 +7031,53 @@
       "official_site": "",
       "organizer": "中国国际科技促进会物联网工作委员会、北京图象图形学学会、中国移动云能力中心、亚太地区大学生数学建模竞赛组委会",
       "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-41c8cc45cce1",
+      "name": "“长城诗会”全球诗歌征集",
+      "tier": "hobby",
+      "fields": [
+        "design"
+      ],
+      "status": "open",
+      "signup": "征集截止2027年3月31日",
+      "schedule": "",
+      "summary": "来源：我爱竞赛网。北京市文联、《诗刊》社等主办的全球诗歌征集，面向世界各地诗人与诗歌爱好者。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24273-1.html",
+      "official_site": "",
+      "organizer": "北京市文学艺术界联合会、《诗刊》社、中共北京市延庆区委宣传部",
+      "prestige": 3,
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-03-31",
+        "verified_at": "2026-12-18T07:10:00+08:00"
+      }
+    },
+    {
+      "id": "comp-52jingsai-865cb9fbadc3",
+      "name": "2026“青山杯”工业绿色低碳创新大赛",
+      "tier": "enterprise",
+      "fields": [
+        "innovation",
+        "engineering"
+      ],
+      "status": "open",
+      "signup": "参赛征集：2026年11月-2027年1月（以官方公告为准）",
+      "schedule": "初赛2027年2月；决赛2027年4月",
+      "summary": "来源：我爱竞赛网。中国信息通信研究院主办的绿色低碳创新大赛，面向高校、企业、科研院所、团队和个人。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24270-1.html",
+      "official_site": "",
+      "organizer": "中国信息通信研究院",
+      "prestige": 6,
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-18T07:10:00+08:00",
+        "review_after": "2026-12-21T07:10:00+08:00"
+      }
     }
   ]
 }

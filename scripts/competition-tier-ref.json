@@ -1382,6 +1382,16 @@
       "tier": "hobby",
       "prestige": 3,
       "note": "湖南省机器人科技教育学会主办的省级学会线上程序设计赛事"
+    },
+    "长城诗会": {
+      "tier": "hobby",
+      "prestige": 3,
+      "note": "全球诗歌征集活动，兴趣类文学赛事"
+    },
+    "青山杯": {
+      "tier": "enterprise",
+      "prestige": 6,
+      "note": "中国信通院主办的工业绿色低碳创新大赛"
     }
   },
   "fields_hints": {
