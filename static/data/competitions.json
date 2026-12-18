@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:10:23+08:00",
+  "last_updated": "2026-12-19T07:06:56+08:00",
   "source": "CampBrief Auto",
   "total": 324,
   "tiers": [
@@ -2381,7 +2381,7 @@
         "computer",
         "engineering"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4023,7 +4023,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4470,7 +4470,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
