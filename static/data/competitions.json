@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T07:09:01+08:00",
+  "last_updated": "2026-12-21T07:17:28.884194+08:00",
   "source": "CampBrief Auto",
-  "total": 325,
+  "total": 334,
   "tiers": [
     {
       "key": "all",
@@ -190,8 +190,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1692,8 +1692,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1716,8 +1716,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1777,8 +1777,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1856,8 +1856,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1895,8 +1895,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1918,8 +1918,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -1941,8 +1941,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -2381,7 +2381,7 @@
         "computer",
         "engineering"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -2614,7 +2614,7 @@
     {
       "id": "comp-saikr-c92bb2b34da7",
       "name": "2026年“中西挑战杯”大学生数学能力大赛",
-      "tier": "official",
+      "tier": "hobby",
       "fields": [
         "science"
       ],
@@ -2626,7 +2626,7 @@
       "official_url": "https://www.saikr.com/vse/WCC-MAC",
       "official_site": "",
       "organizer": "大赛组委会",
-      "prestige": 10
+      "prestige": 4
     },
     {
       "id": "comp-saikr-eecd27df77de",
@@ -3859,7 +3859,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4225,7 +4225,7 @@
       "fields": [
         "ai"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5566,7 +5566,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5965,7 +5965,7 @@
         "design",
         "innovation"
       ],
-      "status": "open",
+      "status": "closed",
       "signup": "报名时间：即日起至2026年12月20日（最后一场作品提交）",
       "schedule": "",
       "summary": "大学生新媒体创作大赛，面向高校学生的新媒体内容创作赛事。",
@@ -6000,8 +6000,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -6025,8 +6025,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -6048,8 +6048,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -6087,8 +6087,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6110,8 +6110,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6234,8 +6234,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       }
     },
     {
@@ -6245,7 +6245,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6495,8 +6495,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
       "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
@@ -6541,8 +6541,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "即日起-2026年12月（多场次，任选一场）",
       "schedule": "最近一场考试：2026年12月18日-19日（18日18:00至19日18:00），线上单机位考试",
@@ -6688,8 +6688,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "报名截止时间待后续通知",
       "schedule": "比赛时间：2027年7月（拟），地点：南京理工大学江阴校区",
@@ -6799,7 +6799,7 @@
     },
     {
       "id": "comp-saikr-17371e4a0c2a",
-      "name": "【重磅认定】第五届全国大学生汉语言文字能力大赛",
+      "name": "第五届全国大学生汉语言文字能力大赛",
       "tier": "hobby",
       "fields": [
         "language"
@@ -6830,7 +6830,7 @@
       "fields": [
         "ai"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6993,8 +6993,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-17T07:29:30+08:00",
-        "review_after": "2026-12-20T07:29:30+08:00"
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
       },
       "signup": "自通知发出之日起即可报名，具体截止时间以大赛官网及公众号公布为准",
       "schedule": "大赛启动：2026年12月；各专题赛道初赛、复赛：2026年12月—2027年1月；总决赛及颁奖：2027年4月",
@@ -7101,6 +7101,214 @@
       "official_site": "",
       "organizer": "华数杯组委会",
       "prestige": 8
+    },
+    {
+      "id": "comp-saikr-139a9bc5a9b3",
+      "name": "2026 “AI生成世界”— AI图像图形技术创新大赛【AI生成视频赛道】",
+      "tier": "hobby",
+      "fields": [
+        "ai",
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 1.2万，关注 98",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/AIGC2602",
+      "official_site": "",
+      "organizer": "2025年“AI生成世界”—AI图像图形技术创新大赛组委会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-3b3e0b11650d",
+      "name": "第四届“中促杯”大学生英语词汇大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 9152，关注 297",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/ZCB4th",
+      "official_site": "",
+      "organizer": "中促杯系列大赛",
+      "prestige": 2
+    },
+    {
+      "id": "comp-saikr-3d4c96e61931",
+      "name": "第三届“中西挑战杯”大学生数学建模大赛",
+      "tier": "hobby",
+      "fields": [
+        "science"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 9858，关注 173",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/math3",
+      "official_site": "",
+      "organizer": "大赛组委会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-55feedea1c8d",
+      "name": "第五届“BETT杯”大学生英语阅读大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 2.5万，关注 565",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/bett/read/5",
+      "official_site": "",
+      "organizer": "“BETT杯”大赛组委会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-6ac3f5db2c5e",
+      "name": "【今日开考| 考场48小时开放】2026年“智联杯”大学生健康科学知识大赛",
+      "tier": "hobby",
+      "fields": [
+        "medical"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 1.3万，关注 80",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/JKKX2026",
+      "official_site": "",
+      "organizer": "“智联杯”系列赛大赛组委会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-71e78c548d59",
+      "name": "2026华智·高校大学生数据分析大赛",
+      "tier": "hobby",
+      "fields": [
+        "computer"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 1.1万，关注 275",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/HZSJ",
+      "official_site": "",
+      "organizer": "华智·高校组委会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-8a4f40072283",
+      "name": "【最后一场】第三届“国兴奖”大学生英语词汇大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 8852，关注 183",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/GXJ26WORD",
+      "official_site": "",
+      "organizer": "“国兴奖”竞赛组委会",
+      "prestige": 2
+    },
+    {
+      "id": "comp-saikr-97c11d0e3ffa",
+      "name": "2026年全国大学生人工智能应用实践大赛 -- 阿里千问（Qwen）创作挑战赛",
+      "tier": "hobby",
+      "fields": [
+        "ai"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 1.4万，关注 176",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/AIGC26Q",
+      "official_site": "",
+      "organizer": "人工智能应用实践大赛组委会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-adb29b5084a5",
+      "name": "【年度！二场提交倒计时！】第四届大学生外交英语演讲大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2026-12-21T07:17:25+08:00",
+        "review_after": "2026-12-24T07:17:25+08:00"
+      },
+      "signup": "",
+      "schedule": "",
+      "summary": "来源：赛氪。浏览 1.0万，关注 609",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/DESC/Speech/Fourth",
+      "official_site": "",
+      "organizer": "外交英语系列大赛（Diplomatic English）",
+      "prestige": 4
     }
   ]
 }
