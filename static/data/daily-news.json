@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-20T10:17:12+08:00",
+  "last_updated": "2026-12-20T13:05:20+08:00",
   "source": "CampBrief Auto",
-  "total": 930,
+  "total": 937,
   "items": [
     {
       "id": "news-bbd50d3a6a8dd220",
@@ -123,6 +123,98 @@
       "priority": 3,
       "category": "ai",
       "source": "Solidot",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-8fbebce36294186a",
+      "title": "Anthropic 扩大 Claude 的 AI 研究保护措施，下一代 Opus 起禁止预训练研究",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "Anthropic 宣布从下一代 Opus 起，Claude 将阻止涉及大模型预训练的研究请求；自 Fable 5.2 起在训练阶段限制对外模型掌握的相关知识。",
+      "detail": "Anthropic 宣布扩大 Claude 的 AI 研究保护措施。从下一代 Opus 起，Claude 将拦截涉及大语言模型预训练数据、分词器、架构、优化器和规模扩展的请求，适用于所有模型规模，被拦截请求会提示用户并转交较早版本处理。此外，自 Claude Fable 5.2 起，公司改为在训练阶段直接限制对外发布模型掌握的知识，以放慢其在预训练方法、AI 架构和 kernel 开发上的进步；官方未披露具体训练改动，内部研究模型不受这些限制。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-c3ef5c812df3f1c9",
+      "title": "Prime Intellect 发布并开源 INTELLECT-4 递归语言模型",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "Prime Intellect 开源递归语言模型 INTELLECT-4，总参数 284B、激活 13B，支持 100 万 token 上下文，面向长期编程，权重采用 MIT 许可。",
+      "detail": "Prime Intellect 发布并开源 INTELLECT-4，这是一款面向长期编程和知识工作的递归语言模型，支持多 agent 协作。模型基于 DeepSeek-V4-Flash-Base 后训练，总参数 284B、激活参数 13B，支持 100 万 token 上下文，可通过编写 Python 调用工具、压缩上下文并向 subagent 分派任务。模型权重采用 MIT 许可证，Hugging Face、vLLM 和 OpenRouter 在发布首日提供支持。配套的 Prime Agent 提供免费和付费方案，免费方案会收集使用轨迹用于训练后续版本。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-4a525daad3711fde",
+      "title": "OpenAI 工程师：6.3 Astra 自动补全预测向 Plus 与 Pro 用户开放",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "OpenAI 工程师表示，6.3 Astra 的 Composer 自动补全预测已向 Codex 桌面版 Plus 用户和 ChatGPT Pro 用户广泛开放，无需额外付费。",
+      "detail": "OpenAI 工程师 Keyan Zhang 表示，使用 6.3 Astra 的 Composer 自动补全预测功能已广泛向 Codex 桌面版 Plus 用户和 ChatGPT Pro 用户开放，无需额外付费。该功能会在输入框中提供预测补全文本，Zhang 称预测内容与用户意图高度契合。他补充，ChatGPT Pro 用户在移动端切换至 6.3 Astra 后也可使用，Plus 用户将很快获得移动端支持。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-8e8ae5748d765000",
+      "title": "Grok Build 为云端 agent 增加测试版 Mac 虚拟机与 Android 模拟器支持",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "Grok Build 为云端 agent 增加测试版 macOS 虚拟机，并在 Linux 环境支持嵌套虚拟化和 Android 模拟器，面向所有用户开放测试。",
+      "detail": "Grok Build 为云端 agent 增加测试版 macOS 虚拟机，并在 Linux 环境中支持嵌套虚拟化，让 agent 能够运行 Android 模拟器。macOS 虚拟机预装 Xcode 和 iOS 模拟器，可用于构建、测试 iOS App，并为拉取请求提供截图和录屏；Linux 云端 agent 则可在 Android 模拟器中复现问题、验证修复。Grok Build 表示，移动开发功能面向所有用户开放测试，部分功能受测试版限制。",
+      "image": "",
+      "priority": 2,
+      "category": "ai",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-e77b043c542fc8fb",
+      "title": "Higgsfield AI 上线 Anime Studio，可制作最长 45 秒 1080p 动漫视频",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "Higgsfield AI 上线 Anime Studio，可设计角色、编排故事和场景，制作最长 45 秒的 1080p 视频，支持最多 10 个参考素材。",
+      "detail": "Higgsfield AI 发布 Anime Studio，一款用于构建动漫世界、设计角色、编排故事和安排场景的视频创作工具。官方称该工具支持制作最长 45 秒、1080p 的视频，最多可使用 10 个参考素材，提供 30 多种原创动漫风格，并支持自定义角色阵容。Anime Studio 还用于修复 AI 动漫生成中的瑕疵，用户可直接在 Higgsfield 使用，也可安装 Higgsfield MCP 后在 Claude 中创作。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-bccb1e1de5f0bb24",
+      "title": "OpenAI 研究：Codex 11 月研究设计决策数量是 4 月的 16 倍",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "OpenAI 内部研究显示，Codex 11 月作出的研究设计决策数量达 4 月的 16 倍，20% 的对话包含此类决策，但超过半数重要改动未在最终回复中说明。",
+      "detail": "OpenAI 内部研究分析了 4 月至 11 月的 15 万个上下文窗口：Codex 在 11 月作出的研究设计决策数量是 4 月的 16 倍，20% 的对话包含至少一项此类决策，但确定研究问题的最高层级判断仍较少。对 10 月和 11 月方法判断及以上层级的决策，研究人员后来约对 6% 提出异议，Codex 在最终回答中披露的不到一半。另一项涉及 94 名研究人员、540 道理解题的调查显示，43% 回答为「不确定」，作答正确率约 45%；OpenAI 强调低异议率不等于决策质量高。",
+      "image": "",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "ai-frontier",
+      "source": "juya AI 日报",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "news-da369b658c04c239",
+      "title": "Google DeepMind 工程师介绍 Gemini 产品线分工：Helium 面向日常 Agent",
+      "url": "https://daily.juya.uk/issues/2026-12-20/",
+      "published": "2026-12-20T01:24:39+00:00",
+      "summary": "Google DeepMind 工程师梳理 Gemini 分工：Helium 面向日常 Agent，Neon 侧重编程，Carbon 用于长周期调试，Titanium 仅向获批安全伙伴开放。",
+      "detail": "Google DeepMind 工程师 Philipp Schmid 梳理了 Gemini 产品线分工，称 Helium 已去掉数字 4，命名仍在调整。Helium 面向快速日常 Agent 任务与聊天，Neon 侧重编程与复杂工作，Carbon 用于深度长周期调试，Titanium 通过 Fairwind 面向网络安全。他称 Hydrogen 和 Argon 已属上一代，建议用 Helium 替代 Hydrogen，用 Carbon 或 Neon 替代 Argon。Google 于当地时间 12 月 18 日推出 Helium，16 日通过 Fairwind Beacon 向获批伙伴开放 Titanium。",
+      "image": "",
+      "priority": 1,
+      "category": "ai",
+      "source": "juya AI 日报",
       "date": "2026-12-20"
     },
     {
