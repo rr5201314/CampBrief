@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T11:01:10.190127+08:00",
+  "last_updated": "2026-12-21T11:07:23+08:00",
   "source": "CampBrief",
   "total": 29,
   "categories": [
@@ -268,7 +268,7 @@
       "official_portal": "https://toefl-main.neea.cn/",
       "news_list_url": "https://toefl-main.neea.cn/html1/category/16123/94-1.htm",
       "official_url": "https://toefl.neea.cn/",
-      "last_updated": "2026-12-17T11:05:26+08:00"
+      "last_updated": "2026-12-21T11:07:23+08:00"
     },
     {
       "id": "catti-202606",
@@ -812,7 +812,7 @@
       "official_portal": "https://www.cltt.org/",
       "news_list_url": "https://www.cltt.org/",
       "official_url": "https://stzbm.cltt.org/",
-      "last_updated": "2026-12-17T11:05:26+08:00"
+      "last_updated": "2026-12-21T11:07:23+08:00"
     },
     {
       "id": "guokao-2026",
@@ -894,13 +894,13 @@
       "official_portal": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/index.html",
       "news_list_url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/index.html",
       "official_url": "https://job.mohrss.gov.cn/cjobs/institution/listInstitution",
-      "last_updated": "2026-12-17T11:05:26+08:00"
+      "last_updated": "2026-12-21T11:07:23+08:00"
     },
     {
       "id": "kaoyan-2026",
       "name": "2027年全国硕士研究生招生考试 (考研)",
       "category": "postgrad",
-      "status": "closed",
+      "status": "done",
       "fee": "约200元",
       "schedule": "2026年12月19日-20日（初试）",
       "summary": "选拔本科毕业生进入研究生阶段的全国统一考试，含初试和复试，分学术型和专业型硕士两类。2027年初试时间为2026年12月19日至20日。",
