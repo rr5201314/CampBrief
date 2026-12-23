@@ -1,8 +1,154 @@
 {
-  "last_updated": "2026-12-22T10:16:48.439746+08:00",
+  "last_updated": "2026-12-23T10:15:36.443301+08:00",
   "source": "GitHub Trending",
   "total": 82,
   "items": [
+    {
+      "id": "github-daily-2026-12-23",
+      "title": "12月23日 GitHub趋势日榜",
+      "url": "https://github.com/trending?since=daily",
+      "date": "2026-12-23",
+      "published": "2026-12-23T10:15:36.443301+08:00",
+      "summary": "12月23日 GitHub趋势日榜，Top 10 项目涵盖 Python、C++ 等，今日社区最受关注的开源项目。",
+      "detail": "NVIDIA/NOCA - NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.\ngoogle/GNM - An open ecosystem of parametric human models and perception stacks, starting with GNM Head.\ndeepseek-ai/3FS - A high-performance distributed file system designed to address the challenges of AI training and inference workloads.\nkalil0321/reverse-api-engineer - Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.\ngoogle/skills - Agent Skills for Google products and technologies\nsickn33/agentic-awesome-skills - 3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.\nHKUDS/Vibe-Trading - \"Vibe-Trading: Your Personal Trading Agent\"\nNVIDIA/garak - the LLM vulnerability scanner\ngoogle-research/harness2 - \nalibaba/open-code-review - Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "priority": 2,
+      "category": "tech",
+      "subcategory": "github",
+      "source": "GitHub Trending",
+      "trend_type": "daily",
+      "repos": [
+        {
+          "rank": 1,
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "language": "Python",
+          "stars": 8954,
+          "forks": 788,
+          "stars_delta": 2518,
+          "trend_period": "today",
+          "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+          "chinese_summary": "NVIDIA 实验室开源的实验性计算机操作智能体工具包，可从单个终端在隔离目标机上跨桌面、浏览器与终端运行 AI 智能体。",
+          "solves_what": "解决在隔离环境中研究智能体操作安全的问题，便于配置沙箱策略、凭据隔离与工具审批，并记录动作与结果用于实验评估。"
+        },
+        {
+          "rank": 2,
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "language": "Python",
+          "stars": 8288,
+          "forks": 742,
+          "stars_delta": 2312,
+          "trend_period": "today",
+          "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+          "chinese_summary": "Google 开源的参数化人体模型生态（Generative aNthropometric Model），含高精度 3D 头部与人体统计模型及单目推理套件。",
+          "solves_what": "解决计算机视觉、图形学与生成式 AI 中人体几何与外观建模精度不足的问题，提供可商用的 Apache 2.0 许可模型与感知分析工具。"
+        },
+        {
+          "rank": 3,
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "language": "C++",
+          "stars": 12172,
+          "forks": 1292,
+          "stars_delta": 568,
+          "trend_period": "today",
+          "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+          "chinese_summary": "DeepSeek 开源的 Fire-Flyer File System，基于现代 SSD 与 RDMA 网络的高性能共享分布式文件系统。",
+          "solves_what": "解决 AI 训练与推理工作负载对高吞吐、强一致共享存储的挑战，以解耦架构聚合数千块 SSD 与数百存储节点带宽，简化分布式应用开发。"
+        },
+        {
+          "rank": 4,
+          "name": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "language": "Python",
+          "stars": 7960,
+          "forks": 798,
+          "stars_delta": 324,
+          "trend_period": "today",
+          "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "chinese_summary": "将网站浏览流量自动转为带类型 API 客户端的开源工具，支持 Python、TypeScript、Go 等多种语言。",
+          "solves_what": "解决手动打开 DevTools、复制 cURL 并拼接 API 客户端的繁琐问题，通过捕获 HAR 流量并让模型生成可运行的客户端代码。"
+        },
+        {
+          "rank": 5,
+          "name": "google/skills",
+          "url": "https://github.com/google/skills",
+          "language": "Python",
+          "stars": 26764,
+          "forks": 2232,
+          "stars_delta": 117,
+          "trend_period": "today",
+          "description": "Agent Skills for Google products and technologies",
+          "chinese_summary": "Google 官方维护的 Agent Skills 集合，覆盖 Google Cloud 等 Google 产品与技术，可通过 skills.sh 安装到编程智能体。",
+          "solves_what": "解决智能体缺少面向 Google 产品生态的可复用操作规范的问题，提供可按需安装与更新的技能包及项目或全局配置。"
+        },
+        {
+          "rank": 6,
+          "name": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "language": "Python",
+          "stars": 54237,
+          "forks": 7776,
+          "stars_delta": 828,
+          "trend_period": "today",
+          "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+          "chinese_summary": "收录 3900 多个可安装 AI 编程智能体技能的开源库，并提供 AAS Core 本地目录发现、选择与计划预览能力。",
+          "solves_what": "解决为 Codex、Claude Code、Cursor 等智能体查找、比较和管理可复用技能的问题，支持 CLI、MCP 与插件接入。"
+        },
+        {
+          "rank": 7,
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "language": "Python",
+          "stars": 42479,
+          "forks": 6757,
+          "stars_delta": 838,
+          "trend_period": "today",
+          "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+          "chinese_summary": "面向个人用户的开源 AI 交易智能体，可通过一条命令为智能体赋予回测、模拟交易与策略研究等能力。",
+          "solves_what": "解决手工搭建量化回测、策略对比与交易研究流程繁琐的问题，提供聊天式回测跟踪、Web 界面与 API/MCP 接口。"
+        },
+        {
+          "rank": 8,
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "language": "Python",
+          "stars": 12555,
+          "forks": 1877,
+          "stars_delta": 1025,
+          "trend_period": "today",
+          "description": "the LLM vulnerability scanner",
+          "chinese_summary": "NVIDIA 开源的生成式 AI 红队与漏洞扫描工具，提供 190 多种探针检测大模型应用风险。",
+          "solves_what": "解决 LLM 应用上线前难以系统排查幻觉、数据泄露、提示注入、越狱与有害内容等弱点的问题，可组合静态、动态和自适应探针。"
+        },
+        {
+          "rank": 9,
+          "name": "google-research/harness2",
+          "url": "https://github.com/google-research/harness2",
+          "language": "Python",
+          "stars": 32503,
+          "forks": 3208,
+          "stars_delta": 510,
+          "trend_period": "today",
+          "description": "",
+          "chinese_summary": "Google Research 开源的递归智能体框架（Harness²），在固定模型权重下自动优化提示、工具、记忆与编排等外层系统。",
+          "solves_what": "解决开放世界中智能体框架依赖人工调优、难以迁移到未见任务的问题，通过任务级与框架级双层递归持续改进，并已支持 JobBench、LAB 等基准。"
+        },
+        {
+          "rank": 10,
+          "name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "language": "Go",
+          "stars": 60034,
+          "forks": 4655,
+          "stars_delta": 63,
+          "trend_period": "today",
+          "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
+        }
+      ]
+    },
     {
       "id": "github-daily-2026-12-22",
       "title": "12月22日 GitHub趋势日榜",
@@ -27,8 +173,8 @@
           "stars_delta": 753,
           "trend_period": "today",
           "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "chinese_summary": "收录 3800 多个可复用 AI 智能体技能的资源库，覆盖 Claude Code、Codex、Cursor、Gemini CLI，并提供本地目录发现与计划预览。",
-          "solves_what": "为智能体开发者提供可检索、可直接调用的技能集合与配套 CLI、MCP 工具。"
+          "chinese_summary": "收录 3900 多个可安装 AI 编程智能体技能的开源库，并提供 AAS Core 本地目录发现、选择与计划预览能力。",
+          "solves_what": "解决为 Codex、Claude Code、Cursor 等智能体查找、比较和管理可复用技能的问题，支持 CLI、MCP 与插件接入。"
         },
         {
           "rank": 2,
@@ -53,8 +199,8 @@
           "stars_delta": 1839,
           "trend_period": "today",
           "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-          "chinese_summary": "谷歌开源的参数化人体模型生态，从高保真 3D 头部模型 GNM Head 起步，含全身模型预览与感知栈。",
-          "solves_what": "为计算机视觉、图形学和生成式 AI 提供精确、可复现的 3D 人体几何与外观模型。"
+          "chinese_summary": "Google 开源的参数化人体模型生态（Generative aNthropometric Model），含高精度 3D 头部与人体统计模型及单目推理套件。",
+          "solves_what": "解决计算机视觉、图形学与生成式 AI 中人体几何与外观建模精度不足的问题，提供可商用的 Apache 2.0 许可模型与感知分析工具。"
         },
         {
           "rank": 4,
@@ -105,8 +251,8 @@
           "stars_delta": 311,
           "trend_period": "today",
           "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-          "chinese_summary": "港大团队开源的个人交易智能体项目，通过一条命令为智能体赋予全面的交易能力，并配有技术报告。",
-          "solves_what": "让普通用户也能借助 AI 智能体进行自动化交易，降低量化交易的使用门槛。"
+          "chinese_summary": "面向个人用户的开源 AI 交易智能体，可通过一条命令为智能体赋予回测、模拟交易与策略研究等能力。",
+          "solves_what": "解决手工搭建量化回测、策略对比与交易研究流程繁琐的问题，提供聊天式回测跟踪、Web 界面与 API/MCP 接口。"
         },
         {
           "rank": 8,
@@ -118,8 +264,8 @@
           "stars_delta": 678,
           "trend_period": "today",
           "description": "the LLM vulnerability scanner",
-          "chinese_summary": "英伟达开源的大语言模型漏洞扫描器，提供 190 多种探针检测幻觉、数据泄露、提示注入、越狱等弱点。",
-          "solves_what": "帮助开发者在部署前系统评估 LLM 应用的安全风险，作用类似 nmap 之于网络。"
+          "chinese_summary": "NVIDIA 开源的生成式 AI 红队与漏洞扫描工具，提供 190 多种探针检测大模型应用风险。",
+          "solves_what": "解决 LLM 应用上线前难以系统排查幻觉、数据泄露、提示注入、越狱与有害内容等弱点的问题，可组合静态、动态和自适应探针。"
         },
         {
           "rank": 9,
@@ -173,8 +319,8 @@
           "stars_delta": 1240,
           "trend_period": "today",
           "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-          "chinese_summary": "谷歌开源的参数化人体模型与感知技术生态，从高精度3D头部模型 GNM Head 起步，并配套单目推理拟合套件。",
-          "solves_what": "解决计算机视觉、图形学与生成式AI中缺乏高精度、可精细控制的开源3D人体统计模型的问题。"
+          "chinese_summary": "Google 开源的参数化人体模型生态（Generative aNthropometric Model），含高精度 3D 头部与人体统计模型及单目推理套件。",
+          "solves_what": "解决计算机视觉、图形学与生成式 AI 中人体几何与外观建模精度不足的问题，提供可商用的 Apache 2.0 许可模型与感知分析工具。"
         },
         {
           "rank": 2,
@@ -251,8 +397,8 @@
           "stars_delta": 613,
           "trend_period": "today",
           "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "chinese_summary": "收录数千个可复用 AI 智能体技能的清单，覆盖 Claude Code、Codex、Cursor 与 Gemini CLI，并提供本地目录发现与技能选择。",
-          "solves_what": "解决开发者为不同编码智能体查找、管理与复用技能资源分散、缺乏统一索引的问题。"
+          "chinese_summary": "收录 3900 多个可安装 AI 编程智能体技能的开源库，并提供 AAS Core 本地目录发现、选择与计划预览能力。",
+          "solves_what": "解决为 Codex、Claude Code、Cursor 等智能体查找、比较和管理可复用技能的问题，支持 CLI、MCP 与插件接入。"
         },
         {
           "rank": 8,
@@ -264,8 +410,8 @@
           "stars_delta": 352,
           "trend_period": "today",
           "description": "",
-          "chinese_summary": "谷歌研究院发布的递归式智能体框架优化框架，在模型权重不变的前提下自动改进提示词、工具、记忆、技能等外部组件。",
-          "solves_what": "解决开放世界中智能体遇到训练时未见任务时，人工设计框架难以覆盖、缺乏标准答案反馈且经验难以跨任务复用的问题。"
+          "chinese_summary": "Google Research 开源的递归智能体框架（Harness²），在固定模型权重下自动优化提示、工具、记忆与编排等外层系统。",
+          "solves_what": "解决开放世界中智能体框架依赖人工调优、难以迁移到未见任务的问题，通过任务级与框架级双层递归持续改进，并已支持 JobBench、LAB 等基准。"
         },
         {
           "rank": 9,
@@ -319,8 +465,8 @@
           "stars_delta": 351,
           "trend_period": "today",
           "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-          "chinese_summary": "谷歌开源的参数化人体模型与感知技术生态，从 GNM Head 头部模型起步。",
-          "solves_what": "提供可参数化控制的人体数字模型与配套感知工具，供研究者在图形学、虚拟人和人机交互等场景中使用。"
+          "chinese_summary": "Google 开源的参数化人体模型生态（Generative aNthropometric Model），含高精度 3D 头部与人体统计模型及单目推理套件。",
+          "solves_what": "解决计算机视觉、图形学与生成式 AI 中人体几何与外观建模精度不足的问题，提供可商用的 Apache 2.0 许可模型与感知分析工具。"
         },
         {
           "rank": 2,
@@ -345,8 +491,8 @@
           "stars_delta": 91,
           "trend_period": "today",
           "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-          "chinese_summary": "一个收录 3800 多个可复用 AI 智能体技能的汇总项目，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI，并提供本地目录发现、智能体自主选择和计划预览。",
-          "solves_what": "为使用不同编码智能体的开发者提供统一的技能检索与复用入口，支持 CLI、MCP 和插件多种接入方式。"
+          "chinese_summary": "收录 3900 多个可安装 AI 编程智能体技能的开源库，并提供 AAS Core 本地目录发现、选择与计划预览能力。",
+          "solves_what": "解决为 Codex、Claude Code、Cursor 等智能体查找、比较和管理可复用技能的问题，支持 CLI、MCP 与插件接入。"
         },
         {
           "rank": 4,
@@ -2561,8 +2707,8 @@
           "stars_delta": 1958,
           "trend_period": "this week",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里巴巴开源的代码审查工具，结合确定性流水线与大语言模型智能体，提供精确的行级评论，内置空指针、线程安全、XSS、SQL 注入等多语言规则集。",
-          "solves_what": "解决大规模代码审查人力不足与人工疏漏问题，兼顾审查准确性与效率，并兼容 OpenAI 与 Anthropic 模型接口。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 6,
@@ -3424,8 +3570,8 @@
           "stars_delta": 3700,
           "trend_period": "this week",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里巴巴开源的高效代码评审工具，结合确定性流水线与 LLM 智能体，支持精确到行的评论和内置多语言规则集。",
-          "solves_what": "解决传统代码评审效率低、规则覆盖不全的问题，提供经阿里规模验证的安全快速自动化评审。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 5,
@@ -3995,8 +4141,8 @@
           "stars_delta": 763,
           "trend_period": "today",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里巴巴开源的混合架构代码审查工具，结合确定性流水线与 LLM Agent，提供精准的行级评论。",
-          "solves_what": "解决大团队代码审查效率与质量难题，内置多语言规则集（NPE、线程安全、XSS、SQL注入等），兼容 OpenAI 与 Anthropic 接口。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 4,
@@ -4232,8 +4378,8 @@
           "stars_delta": 951,
           "trend_period": "today",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         }
       ]
     },
@@ -4326,8 +4472,8 @@
           "stars_delta": 691,
           "trend_period": "today",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 7,
@@ -4553,8 +4699,8 @@
           "stars_delta": 215,
           "trend_period": "today",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 2,
@@ -5442,8 +5588,8 @@
           "stars_delta": 443,
           "trend_period": "today",
           "description": "Agent Skills for Google products and technologies",
-          "chinese_summary": "Google 面向其产品与技术发布的 Agent Skills 集合，为智能体提供相关任务的可复用指令。",
-          "solves_what": "帮助 AI 智能体按 Google 产品与技术的任务场景调用对应说明，减少流程知识分散造成的遗漏。"
+          "chinese_summary": "Google 官方维护的 Agent Skills 集合，覆盖 Google Cloud 等 Google 产品与技术，可通过 skills.sh 安装到编程智能体。",
+          "solves_what": "解决智能体缺少面向 Google 产品生态的可复用操作规范的问题，提供可按需安装与更新的技能包及项目或全局配置。"
         },
         {
           "rank": 4,
@@ -9598,8 +9744,8 @@
           "stars_delta": 326,
           "trend_period": "today",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 6,
@@ -11152,8 +11298,8 @@
           "stars_delta": 21460,
           "trend_period": "this month",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-          "chinese_summary": "阿里开源的代码审查工具，采用确定性流水线与 LLM 智能体混合架构，提供精确到行的评论与多语言内置规则集，已在阿里规模上经受考验。",
-          "solves_what": "解决大规模代码审查效率与准确率不足的问题，结合规则引擎与 LLM 智能体自动发现 NPE、线程安全、XSS、SQL 注入等缺陷。"
+          "chinese_summary": "阿里巴巴开源并内部大规模验证的 AI 代码审查 CLI，读取 Git diff 并生成精确到行的结构化评审意见。",
+          "solves_what": "解决人工代码审查耗时与表面 diff 反馈不够深入的问题，结合确定性流水线与 LLM 智能体，读取完整文件与上下文，内置多语言规则检测空指针、线程安全、XSS 与 SQL 注入等缺陷。"
         },
         {
           "rank": 3,
@@ -11696,152 +11842,6 @@
           "description": "Bootstrap Kubernetes the hard way. No scripts.",
           "chinese_summary": "经典实战教程：不用任何脚本，手把手从零引导部署 Kubernetes 集群。",
           "solves_what": "解决一键安装工具让学习者「会用但不懂原理」的问题，帮助深入理解 K8s 各组件的引导与互联。"
-        }
-      ]
-    },
-    {
-      "id": "github-daily-2026-09-24",
-      "title": "9月24日 GitHub趋势日榜",
-      "url": "https://github.com/trending?since=daily",
-      "date": "2026-09-24",
-      "published": "2026-09-24T08:02:04.041300+08:00",
-      "summary": "9月24日 GitHub趋势日榜，Top 10 项目涵盖 Python、Go、TypeScript 等，今日社区最受关注的开源项目。",
-      "detail": "anthropics/financial-services - \ngoogle/ax - Google's open agentic orchestration runtime\ndavila7/claude-code-templates - CLI tool for configuring and monitoring Claude Code\nBuilderIO/agent-native - A framework for building agentic apps\nobra/superpowers - An agentic skills framework & software development methodology that works.\ndream-num/univer - The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.\nOpen-Dev-Society/OpenStock - OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.\nagent-substrate/substrate - Agent Substrate: the core system\nstrands-agents/harness-sdk - Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.\nHKUDS/CLI-Anything - \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "priority": 2,
-      "category": "tech",
-      "subcategory": "github",
-      "source": "GitHub Trending",
-      "trend_type": "daily",
-      "repos": [
-        {
-          "rank": 1,
-          "name": "anthropics/financial-services",
-          "url": "https://github.com/anthropics/financial-services",
-          "language": "Python",
-          "stars": 36926,
-          "forks": 5375,
-          "stars_delta": 664,
-          "trend_period": "today",
-          "description": "",
-          "chinese_summary": "Anthropic 官方发布的金融服务参考库：投行、股票研究、私募与财富管理场景的命名 Agent、垂直插件、技能与数据连接器，同一内容可作 Claude Cowork 插件或经 Managed Agents API 部署。",
-          "solves_what": "解决金融分析工作流（模型、备忘录、研究笔记、对账）AI 化落地缺少可复用 Agent 与合规数据接入的问题，同时保留人工审核环节，不做投资建议与交易执行。"
-        },
-        {
-          "rank": 2,
-          "name": "google/ax",
-          "url": "https://github.com/google/ax",
-          "language": "Go",
-          "stars": 9021,
-          "forks": 432,
-          "stars_delta": 1543,
-          "trend_period": "today",
-          "description": "Google's open agentic orchestration runtime",
-          "chinese_summary": "谷歌开源的智能体编排运行时（Agentic eXecutor），Go 语言实现，当日涨星超 1500，登上趋势日榜第二。",
-          "solves_what": "解决大规模 AI 智能体工作流在生产环境中的编排、调度与状态管理缺少开放运行时可选的问题。"
-        },
-        {
-          "rank": 3,
-          "name": "davila7/claude-code-templates",
-          "url": "https://github.com/davila7/claude-code-templates",
-          "language": "Python",
-          "stars": 31486,
-          "forks": 3578,
-          "stars_delta": 389,
-          "trend_period": "today",
-          "description": "CLI tool for configuring and monitoring Claude Code",
-          "chinese_summary": "面向 Claude Code 的配置与监控 CLI 工具，收录可复用的代理、命令、钩子等模板，帮助用户快速搭建 Claude Code 工作环境。",
-          "solves_what": "解决 Claude Code 配置分散、从零搭建耗时的问题，让常用配置以模板形式一键复用，并对使用情况进行监控。"
-        },
-        {
-          "rank": 4,
-          "name": "BuilderIO/agent-native",
-          "url": "https://github.com/BuilderIO/agent-native",
-          "language": "TypeScript",
-          "stars": 6526,
-          "forks": 585,
-          "stars_delta": 87,
-          "trend_period": "today",
-          "description": "A framework for building agentic apps",
-          "chinese_summary": "BuilderIO 开源的 TypeScript Agent 应用框架：把每个能力定义一次为 action，Agent 当工具调用、前端 UI 直接使用，让智能体与专属界面协同。",
-          "solves_what": "解决 Agent 应用只能靠纯文本交互、用户难以查看/编辑/批准其产出的问题，让知识型 Agent 拥有和编程 Agent 一样可视化的工作环境。"
-        },
-        {
-          "rank": 5,
-          "name": "obra/superpowers",
-          "url": "https://github.com/obra/superpowers",
-          "language": "Shell",
-          "stars": 290675,
-          "forks": 26010,
-          "stars_delta": 474,
-          "trend_period": "today",
-          "description": "An agentic skills framework & software development methodology that works.",
-          "chinese_summary": "一套面向 AI 代理的软件开发方法论与技能框架，帮助工程团队组织可复用的工作流。",
-          "solves_what": "解决代理式开发中流程混乱、经验难沉淀、任务质量不稳定的问题。"
-        },
-        {
-          "rank": 6,
-          "name": "dream-num/univer",
-          "url": "https://github.com/dream-num/univer",
-          "language": "TypeScript",
-          "stars": 16314,
-          "forks": 1433,
-          "stars_delta": 1142,
-          "trend_period": "today",
-          "description": "The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime.",
-          "chinese_summary": "Univer 是一套可扩展的开源 Office SDK，提供表格编辑、计算、协作与文件处理能力，可集成到自有产品中构建 AI 办公套件。",
-          "solves_what": "解决开发者需要在产品内嵌电子表格、文档等办公能力却缺乏可定制开源方案的问题，同时为人和 AI 智能体提供统一的编辑与协作接口。"
-        },
-        {
-          "rank": 7,
-          "name": "Open-Dev-Society/OpenStock",
-          "url": "https://github.com/Open-Dev-Society/OpenStock",
-          "language": "TypeScript",
-          "stars": 18806,
-          "forks": 2284,
-          "stars_delta": 344,
-          "trend_period": "today",
-          "description": "OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.",
-          "chinese_summary": "开源股票行情与自选追踪平台，基于 Next.js 构建，免费提供实时报价、个性化提醒和公司深度信息。",
-          "solves_what": "替代收费高昂的行情终端，让学生和散户零成本获得实时股价、提醒与基本面数据。"
-        },
-        {
-          "rank": 8,
-          "name": "agent-substrate/substrate",
-          "url": "https://github.com/agent-substrate/substrate",
-          "language": "Go",
-          "stars": 3483,
-          "forks": 411,
-          "stars_delta": 558,
-          "trend_period": "today",
-          "description": "Agent Substrate: the core system",
-          "chinese_summary": "Google 推出的高性能 Agent 运行时环境，为大规模智能体部署提供沙箱生命周期管理，支持微虚拟机与 gVisor，秒级挂起与恢复。",
-          "solves_what": "解决大规模 AI 智能体部署中沙箱资源利用率低、生命周期管理繁琐的问题，通过高密度多路复用降低基础设施成本。"
-        },
-        {
-          "rank": 9,
-          "name": "strands-agents/harness-sdk",
-          "url": "https://github.com/strands-agents/harness-sdk",
-          "language": "Python",
-          "stars": 7831,
-          "forks": 1200,
-          "stars_delta": 115,
-          "trend_period": "today",
-          "description": "Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python & TypeScript - any model, any cloud.",
-          "chinese_summary": "Strands Agents 团队的开源 SDK，用 Python 与 TypeScript 端到端构建并控制智能体 harness，不绑定模型与云厂商，面向生产级 AI 智能体。",
-          "solves_what": "解决生产 AI 智能体从原型到部署过程中 harness 难以搭建、运行过程缺乏端到端控制与观测的问题。"
-        },
-        {
-          "rank": 10,
-          "name": "HKUDS/CLI-Anything",
-          "url": "https://github.com/HKUDS/CLI-Anything",
-          "language": "Python",
-          "stars": 49914,
-          "forks": 4600,
-          "stars_delta": 57,
-          "trend_period": "today",
-          "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-          "chinese_summary": "港大数据智能研究院（HKUDS）出品的项目，目标是通过 CLI 化让所有软件都变成智能体原生（Agent-Native），并配有 CLI-Hub 分发站。",
-          "solves_what": "解决 AI 智能体难以直接操作现有非网页软件的问题，把智能体的可操作面扩展到整个桌面与命令行工具生态。"
         }
       ]
     }
