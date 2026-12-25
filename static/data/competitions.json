@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-22T07:08:39+08:00",
+  "last_updated": "2026-12-26T07:10:58+08:00",
   "source": "CampBrief Auto",
-  "total": 335,
+  "total": 337,
   "tiers": [
     {
       "key": "all",
@@ -108,7 +108,7 @@
       "fields": [
         "computer"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -213,8 +213,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1715,8 +1715,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1739,8 +1739,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1800,8 +1800,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1879,8 +1879,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1918,8 +1918,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1941,8 +1941,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -1964,8 +1964,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -3834,7 +3834,7 @@
       "fields": [
         "language"
       ],
-      "status": "ongoing",
+      "status": "done",
       "signup": "即日起至2026年12月19日（四场考试可任选一场）",
       "schedule": "四场考试：2026年9月12日、10月17日、11月14日、12月19日；每场考试结束后5个工作日内公布获奖名单。",
       "summary": "赛事详情请访问信息来源页面",
@@ -4516,7 +4516,7 @@
       "fields": [
         "culture"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4900,7 +4900,7 @@
         "innovation",
         "business"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5048,7 +5048,7 @@
       "fields": [
         "computer"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6021,10 +6021,13 @@
       "organizer": "艺术类竞赛组委会",
       "prestige": 3,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-10-19T00:00:00+08:00",
+        "registration_end": "2027-02-25T23:00:00+08:00",
+        "event_start": "2026-10-19T00:00:00+08:00",
+        "event_end": "2027-02-25T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       }
     },
     {
@@ -6046,10 +6049,13 @@
       "organizer": "“工创杯”系列大赛组委会",
       "prestige": 3,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-09-14T00:00:00+08:00",
+        "registration_end": "2026-12-26T22:00:00+08:00",
+        "event_start": "2026-12-26T09:00:00+08:00",
+        "event_end": "2026-12-26T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       }
     },
     {
@@ -6069,10 +6075,13 @@
       "organizer": "外文局亚太传播中心英语大赛组委会",
       "prestige": 7,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-08-19T09:00:00+08:00",
+        "registration_end": "2026-12-27T23:00:00+08:00",
+        "event_start": "2026-12-27T09:00:00+08:00",
+        "event_end": "2026-12-27T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       }
     },
     {
@@ -6108,10 +6117,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-08-31T00:00:00+08:00",
+        "registration_end": "2026-12-31T23:59:59+08:00",
+        "event_start": "2026-11-04T00:00:00+08:00",
+        "event_end": "2027-01-04T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6131,10 +6143,11 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-12-25T00:00:00+08:00",
+        "registration_end": "2027-01-29T00:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -6255,10 +6268,13 @@
       "organizer": "“生态先锋，绿色挑战”大学生环保知识大赛",
       "prestige": 3,
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-08-13T09:00:00+08:00",
+        "registration_end": "2026-12-26T22:00:00+08:00",
+        "event_start": "2026-12-26T09:00:00+08:00",
+        "event_end": "2026-12-26T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       }
     },
     {
@@ -6518,8 +6534,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       },
       "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
       "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
@@ -6562,10 +6578,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-07-13T00:00:00+08:00",
+        "registration_end": "2026-12-30T18:00:00+08:00",
+        "event_start": "2026-07-13T00:00:00+08:00",
+        "event_end": "2026-12-30T18:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "即日起-2026年12月（多场次，任选一场）",
       "schedule": "最近一场考试：2026年12月18日-19日（18日18:00至19日18:00），线上单机位考试",
@@ -6659,7 +6678,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6711,8 +6730,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       },
       "signup": "报名截止时间待后续通知",
       "schedule": "比赛时间：2027年7月（拟），地点：南京理工大学江阴校区",
@@ -7016,8 +7035,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       },
       "signup": "自通知发出之日起即可报名，具体截止时间以大赛官网及公众号公布为准",
       "schedule": "大赛启动：2026年12月；各专题赛道初赛、复赛：2026年12月—2027年1月；总决赛及颁奖：2027年4月",
@@ -7036,7 +7055,7 @@
         "science",
         "ai"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7098,8 +7117,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-22T07:08:39+08:00",
-        "review_after": "2026-12-25T07:08:39+08:00"
+        "verified_at": "2026-12-26T07:10:45+08:00",
+        "review_after": "2026-12-28T07:10:45+08:00"
       }
     },
     {
@@ -7109,12 +7128,15 @@
       "fields": [
         "science"
       ],
-      "status": "pending",
+      "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-20T07:09:01+08:00",
-        "review_after": "2026-12-23T06:09:01+08:00"
+        "registration_start": "2026-11-13T00:00:00+08:00",
+        "registration_end": "2027-01-16T23:59:59+08:00",
+        "event_start": "2027-01-17T18:00:00+08:00",
+        "event_end": "2027-01-21T09:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7135,10 +7157,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-08-31T00:00:00+08:00",
+        "registration_end": "2026-12-31T23:59:59+08:00",
+        "event_start": "2026-11-04T00:00:00+08:00",
+        "event_end": "2027-01-04T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7158,10 +7183,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-10-13T12:00:00+08:00",
+        "registration_end": "2026-12-26T22:00:00+08:00",
+        "event_start": "2026-12-26T09:00:00+08:00",
+        "event_end": "2026-12-26T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7181,10 +7209,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-10-15T17:00:00+08:00",
+        "registration_end": "2027-01-16T22:00:00+08:00",
+        "event_start": "2027-01-16T09:00:00+08:00",
+        "event_end": "2027-01-16T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7204,10 +7235,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-11-02T00:00:00+08:00",
+        "registration_end": "2026-12-26T22:30:00+08:00",
+        "event_start": "2026-12-26T09:00:00+08:00",
+        "event_end": "2026-12-26T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7227,10 +7261,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-08-06T00:00:00+08:00",
+        "registration_end": "2027-01-24T18:00:00+08:00",
+        "event_start": "2026-08-06T00:00:00+08:00",
+        "event_end": "2027-01-24T18:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7250,10 +7287,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-09-16T09:00:00+08:00",
+        "registration_end": "2027-01-16T22:00:00+08:00",
+        "event_start": "2027-01-16T09:00:00+08:00",
+        "event_end": "2027-01-16T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7273,10 +7313,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-09-16T09:00:00+08:00",
+        "registration_end": "2026-12-27T23:30:00+08:00",
+        "event_start": "2026-11-29T09:00:00+08:00",
+        "event_end": "2026-12-27T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7296,10 +7339,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-11-21T00:00:00+08:00",
+        "registration_end": "2026-12-27T23:59:59+08:00",
+        "event_start": "2026-11-21T00:00:00+08:00",
+        "event_end": "2026-12-27T23:59:59+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7319,10 +7365,13 @@
       ],
       "status": "open",
       "lifecycle": {
-        "mode": "manual",
+        "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-21T07:17:25+08:00",
-        "review_after": "2026-12-24T07:17:25+08:00"
+        "registration_start": "2026-10-27T09:30:00+08:00",
+        "registration_end": "2027-01-20T11:30:00+08:00",
+        "event_start": "2026-12-23T14:30:00+08:00",
+        "event_end": "2027-01-20T12:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
       },
       "signup": "",
       "schedule": "",
@@ -7332,6 +7381,54 @@
       "official_site": "",
       "organizer": "外交英语系列大赛（Diplomatic English）",
       "prestige": 4
+    },
+    {
+      "id": "comp-52jingsai-4ad13646df11",
+      "name": "关于举办第19届全国大学生广告艺术大赛的通知",
+      "tier": "official",
+      "fields": [
+        "design"
+      ],
+      "status": "pending",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2027-01-01",
+        "registration_end": "2027-06-30",
+        "verified_at": "2026-12-26T07:10:45+08:00"
+      },
+      "signup": "作品提交：2027年1月—6月；第19届已于2026年11月21日启动",
+      "schedule": "",
+      "summary": "来源：我爱竞赛网。2027年第19届（大广赛）全国大学生广告艺术大赛，作品提交2027年1—6月，以大赛官网通知为准。",
+      "search": "大广赛 第19届 广告艺术 创意",
+      "official_url": "https://www.52jingsai.com/article-24286-1.html",
+      "official_site": "https://www.sun-ada.net/",
+      "organizer": "中国高等教育学会广告教育专业委员会、中国传媒大学",
+      "prestige": 7
+    },
+    {
+      "id": "comp-saikr-e70287edafb4",
+      "name": "2026“循环经济·智汇人才”循环经济知识大赛",
+      "tier": "hobby",
+      "fields": [],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-08-20T11:00:00+08:00",
+        "registration_end": "2027-01-23T22:00:00+08:00",
+        "event_start": "2027-01-23T09:00:00+08:00",
+        "event_end": "2027-01-23T23:00:00+08:00",
+        "verified_at": "2026-12-26T07:10:45+08:00"
+      },
+      "signup": "2026年8月20日11:00—2027年1月23日22:00",
+      "schedule": "2027年1月23日09:00—23:00",
+      "summary": "来源：赛氪。循环经济主题知识大赛，面向大学生征集参赛。",
+      "search": "循环经济 知识大赛",
+      "official_url": "https://www.saikr.com/vse/XHJJ26",
+      "official_site": "",
+      "organizer": "循环经济大赛组委会",
+      "prestige": 3
     }
   ]
 }
