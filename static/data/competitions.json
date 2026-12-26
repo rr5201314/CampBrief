@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-26T07:10:58+08:00",
+  "last_updated": "2026-12-27T07:11:30.564656+08:00",
   "source": "CampBrief Auto",
-  "total": 337,
+  "total": 342,
   "tiers": [
     {
       "key": "all",
@@ -3693,7 +3693,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -3808,7 +3808,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4301,7 +4301,7 @@
         "language",
         "business"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4950,7 +4950,7 @@
         "innovation",
         "business"
       ],
-      "status": "closed",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4976,7 +4976,7 @@
         "vocational",
         "business"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6039,7 +6039,7 @@
         "business",
         "science"
       ],
-      "status": "open",
+      "status": "done",
       "signup": "",
       "schedule": "",
       "summary": "高校大学生数据分析大赛，工创杯系列赛事之一。",
@@ -6258,7 +6258,7 @@
       "fields": [
         "science"
       ],
-      "status": "open",
+      "status": "done",
       "signup": "",
       "schedule": "",
       "summary": "来源：赛氪。大学生环保知识大赛秋季赛。",
@@ -6952,7 +6952,7 @@
       "fields": [
         "business"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7181,7 +7181,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7233,7 +7233,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7429,6 +7429,135 @@
       "official_site": "",
       "organizer": "循环经济大赛组委会",
       "prestige": 3
+    },
+    {
+      "id": "comp-saikr-80472e183ff2",
+      "name": "【即将截止】高校大学生智能创新与计算机技能应用挑战赛——新媒体技能赛道",
+      "tier": "hobby",
+      "fields": [
+        "computer",
+        "design",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-09-09T00:00:00+08:00",
+        "registration_end": "2027-01-10T23:59:59+08:00",
+        "event_start": "2026-12-29T00:00:00+08:00",
+        "event_end": "2027-01-10T23:59:59+08:00",
+        "verified_at": "2026-12-27T07:11:30+08:00"
+      },
+      "signup": "2026年9月9日00:00—2027年1月10日23:59",
+      "schedule": "2026年12月29日00:00—2027年1月10日23:59",
+      "summary": "来源：赛氪。浏览 9110，关注 110",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/NOM2026ZNCX",
+      "official_site": "",
+      "organizer": "中国电子企业协会标准与技术成果转化工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-9d2f83f0fe29",
+      "name": "【报名即可开考】2026年第三届大学生高新技术竞赛——无人机应用能力大赛",
+      "tier": "hobby",
+      "fields": [
+        "engineering",
+        "vocational"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-10T00:00:00+08:00",
+        "registration_end": "2026-12-27T21:00:00+08:00",
+        "event_start": "2026-12-26T10:00:00+08:00",
+        "event_end": "2026-12-27T18:00:00+08:00",
+        "verified_at": "2026-12-27T07:11:30+08:00"
+      },
+      "signup": "2026年10月10日00:00—12月27日21:00",
+      "schedule": "2026年12月26日10:00—12月27日18:00",
+      "summary": "来源：赛氪。浏览 8636，关注 85",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026UAV",
+      "official_site": "",
+      "organizer": "全国大学生高新技术竞赛组织委员会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-abab465546a6",
+      "name": "“薪传华夏·文武青春”全国大学生体育文化知识竞赛",
+      "tier": "hobby",
+      "fields": [],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-09-20T00:00:00+08:00",
+        "registration_end": "2027-01-09T18:00:00+08:00",
+        "event_start": "2026-09-20T00:00:00+08:00",
+        "event_end": "2027-01-09T18:00:00+08:00",
+        "verified_at": "2026-12-27T07:11:30+08:00"
+      },
+      "signup": "2026年9月20日00:00—2027年1月9日18:00",
+      "schedule": "2026年9月20日—2027年1月9日（最后一场：2027年1月8日18:00—9日18:00）",
+      "summary": "来源：赛氪。浏览 9597，关注 89",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/WWQC26",
+      "official_site": "",
+      "organizer": "华夏文化促进会体育与健康工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-bdd6810b6c06",
+      "name": "第二届“国研中西杯”大学生宪法知识大赛",
+      "tier": "hobby",
+      "fields": [],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-14T11:00:00+08:00",
+        "registration_end": "2027-01-23T22:00:00+08:00",
+        "event_start": "2026-10-24T09:00:00+08:00",
+        "event_end": "2027-01-23T23:00:00+08:00",
+        "verified_at": "2026-12-27T07:11:30+08:00"
+      },
+      "signup": "2026年10月14日11:00—2027年1月23日22:00",
+      "schedule": "共四场：2026年10月24日、11月28日、12月26日、2027年1月23日（任选一场）",
+      "summary": "来源：赛氪。浏览 8134，关注 183",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/XFDS2nd",
+      "official_site": "",
+      "organizer": "中国西部研究与发展促进会教育工作委员会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-d313bac5b79c",
+      "name": "第三届“国兴奖”大学生英语阅读大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-16T00:00:00+08:00",
+        "registration_end": "2027-01-24T22:00:00+08:00",
+        "event_start": "2027-01-24T09:00:00+08:00",
+        "event_end": "2027-01-24T23:00:00+08:00",
+        "verified_at": "2026-12-27T07:11:30+08:00"
+      },
+      "signup": "2026年10月16日00:00—2027年1月24日22:00",
+      "schedule": "第三场：2027年1月24日09:00—23:00",
+      "summary": "来源：赛氪。浏览 7839，关注 271",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/GXJ26READ",
+      "official_site": "",
+      "organizer": "中华文化促进会文旅创新工作委员会、北京儒学文化促进会经典诵读专业委员会",
+      "prestige": 2
     }
   ]
 }
