@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-27T07:11:30.564656+08:00",
+  "last_updated": "2027-01-02T07:19:16.641295+08:00",
   "source": "CampBrief Auto",
-  "total": 342,
+  "total": 358,
   "tiers": [
     {
       "key": "all",
@@ -202,7 +202,7 @@
       "fields": [
         "computer"
       ],
-      "status": "open",
+      "status": "pending",
       "signup": "各校选拔赛通常在 9–10 月，区域赛 10–11 月",
       "schedule": "区域赛秋季，亚洲区决赛及世界总决赛次年",
       "summary": "计算机领域最具国际影响力的大学生程序设计竞赛，三人组队、现场编程解题。",
@@ -213,8 +213,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1033,7 +1033,7 @@
     },
     {
       "id": "official-050",
-      "name": "中国高校智能机器人创意大赛",
+      "name": "第十届中国高校智能机器人创意大赛",
       "tier": "official",
       "fields": [
         "robot",
@@ -1715,8 +1715,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1739,8 +1739,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1800,8 +1800,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1868,7 +1868,7 @@
         "computer",
         "innovation"
       ],
-      "status": "ongoing",
+      "status": "done",
       "signup": "企业/高校申请举办独立赛：2026年第一季度；企业/高校独立赛阶段：2026年第二至第三季度。",
       "schedule": "2026年第三至第四季度举行全国总决赛与颁奖。",
       "summary": "火山引擎面向企业开发者与高校师生的 AI Agent 创新赛事；作品可基于 HiAgent、扣子、TRAE、AgentKit 等官方工具构建，并需提供可演示方案。",
@@ -1879,8 +1879,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1918,8 +1918,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1941,8 +1941,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -1964,8 +1964,8 @@
       "lifecycle": {
         "mode": "rolling",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -3106,7 +3106,7 @@
       "fields": [
         "language"
       ],
-      "status": "done",
+      "status": "open",
       "signup": "即日起至2026年12月13日",
       "schedule": "初赛两场次、决赛两场次；本届比赛时间 2026年12月12日至13日（详见赛氪页面）",
       "summary": "赛事详情请访问信息来源页面",
@@ -3118,11 +3118,11 @@
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "registration_start": "2026-07-14",
-        "registration_end": "2026-12-13",
-        "verified_at": "2026-07-29T21:36:38+08:00",
-        "event_start": "2026-12-12",
-        "event_end": "2026-12-13"
+        "registration_start": "2026-07-14T00:00:00+08:00",
+        "registration_end": "2027-01-17T23:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-16T09:00:00+08:00",
+        "event_end": "2027-01-17T23:59:00+08:00"
       }
     },
     {
@@ -3742,7 +3742,7 @@
       "fields": [
         "other"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -3808,7 +3808,7 @@
       "fields": [
         "language"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4046,7 +4046,7 @@
       "fields": [
         "language"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4470,7 +4470,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4873,7 +4873,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -4926,7 +4926,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5025,7 +5025,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5048,7 +5048,7 @@
       "fields": [
         "computer"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5175,7 +5175,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5412,7 +5412,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5615,7 +5615,7 @@
       "fields": [
         "ai"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -5696,8 +5696,11 @@
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "registration_end": "2027-01-09",
-        "verified_at": "2026-10-29T21:40:17+08:00"
+        "registration_start": "2026-10-10T00:00:00+08:00",
+        "registration_end": "2027-01-09T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-09T10:00:00+08:00",
+        "event_end": "2027-01-09T22:00:00+08:00"
       },
       "signup": "即日起至2027年1月9日；三场考试可任选一场。",
       "schedule": "页面列明当期考试窗口为2026年11月7日9:00—22:00；其余场次以赛事详情页为准。",
@@ -5790,15 +5793,15 @@
       "fields": [
         "language"
       ],
-      "status": "ongoing",
+      "status": "open",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "registration_start": "2026-10-12",
-        "registration_end": "2026-12-05",
-        "event_start": "2026-11-07",
-        "event_end": "2027-01-10",
-        "verified_at": "2026-11-09T21:38:16+08:00"
+        "registration_start": "2026-10-12T00:00:00+08:00",
+        "registration_end": "2027-01-10T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-10T08:00:00+08:00",
+        "event_end": "2027-01-10T22:00:00+08:00"
       },
       "signup": "2026年10月12日至12月5日；设三场考试任选一场参加。",
       "schedule": "考试场次：2026年11月7日、12月5日、2027年1月10日，任选一场参加。",
@@ -6032,14 +6035,14 @@
     },
     {
       "id": "comp-saikr-c441ad0b8fe2",
-      "name": "2026年高校大学生“工创杯”数据分析大赛",
+      "name": "2026-2027年高校大学生“工创杯”数据分析大赛",
       "tier": "hobby",
       "fields": [
         "computer",
         "business",
         "science"
       ],
-      "status": "done",
+      "status": "open",
       "signup": "",
       "schedule": "",
       "summary": "高校大学生数据分析大赛，工创杯系列赛事之一。",
@@ -6052,10 +6055,10 @@
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
         "registration_start": "2026-09-14T00:00:00+08:00",
-        "registration_end": "2026-12-26T22:00:00+08:00",
-        "event_start": "2026-12-26T09:00:00+08:00",
-        "event_end": "2026-12-26T23:00:00+08:00",
-        "verified_at": "2026-12-26T07:10:45+08:00"
+        "registration_end": "2027-01-30T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-30T09:00:00+08:00",
+        "event_end": "2027-01-30T23:00:00+08:00"
       }
     },
     {
@@ -6065,7 +6068,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "signup": "",
       "schedule": "",
       "summary": "中外传播杯大学生英语阅读大赛，面向高校学生的英语阅读赛事。",
@@ -6091,7 +6094,7 @@
       "fields": [
         "design"
       ],
-      "status": "open",
+      "status": "closed",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6115,7 +6118,7 @@
         "ai",
         "design"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6534,8 +6537,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       },
       "signup": "作品创作提交阶段：2026年12月—2027年1月上旬",
       "schedule": "线上答题：2026年12月—2027年1月上旬；初赛：2026年12月（分赛道，详见官方专题）",
@@ -6576,7 +6579,7 @@
       "fields": [
         "vocational"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6730,8 +6733,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       },
       "signup": "报名截止时间待后续通知",
       "schedule": "比赛时间：2027年7月（拟），地点：南京理工大学江阴校区",
@@ -6846,7 +6849,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6926,7 +6929,7 @@
         "ai",
         "innovation"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -6979,14 +6982,15 @@
         "medical",
         "science"
       ],
-      "status": "done",
+      "status": "open",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
-        "registration_end": "2026-12-19",
-        "event_start": "2026-12-18",
-        "event_end": "2026-12-19",
-        "verified_at": "2026-12-14T07:14:53+08:00"
+        "registration_start": "2026-08-07T00:00:00+08:00",
+        "registration_end": "2027-01-24T18:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2026-08-07T00:00:00+08:00",
+        "event_end": "2027-01-24T18:00:00+08:00"
       },
       "signup": "即日起至2026年12月19日（以官方公告为准）",
       "schedule": "多场线上考试，最后一场：2026年12月18日18:00—19日18:00",
@@ -7035,8 +7039,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       },
       "signup": "自通知发出之日起即可报名，具体截止时间以大赛官网及公众号公布为准",
       "schedule": "大赛启动：2026年12月；各专题赛道初赛、复赛：2026年12月—2027年1月；总决赛及颁奖：2027年4月",
@@ -7055,7 +7059,7 @@
         "science",
         "ai"
       ],
-      "status": "ongoing",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7117,8 +7121,8 @@
       "lifecycle": {
         "mode": "manual",
         "time_zone": "Asia/Shanghai",
-        "verified_at": "2026-12-26T07:10:45+08:00",
-        "review_after": "2026-12-28T07:10:45+08:00"
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
       }
     },
     {
@@ -7155,7 +7159,7 @@
         "ai",
         "design"
       ],
-      "status": "open",
+      "status": "ongoing",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7311,7 +7315,7 @@
       "fields": [
         "language"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7337,7 +7341,7 @@
       "fields": [
         "ai"
       ],
-      "status": "open",
+      "status": "done",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7358,7 +7362,7 @@
     },
     {
       "id": "comp-saikr-adb29b5084a5",
-      "name": "【年度！二场提交倒计时！】第四届大学生外交英语演讲大赛",
+      "name": "第四届大学生外交英语演讲大赛",
       "tier": "hobby",
       "fields": [
         "language"
@@ -7389,7 +7393,7 @@
       "fields": [
         "design"
       ],
-      "status": "pending",
+      "status": "open",
       "lifecycle": {
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
@@ -7460,7 +7464,7 @@
     },
     {
       "id": "comp-saikr-9d2f83f0fe29",
-      "name": "【报名即可开考】2026年第三届大学生高新技术竞赛——无人机应用能力大赛",
+      "name": "2026年第三届大学生高新技术竞赛——无人机应用能力大赛",
       "tier": "hobby",
       "fields": [
         "engineering",
@@ -7471,10 +7475,10 @@
         "mode": "scheduled",
         "time_zone": "Asia/Shanghai",
         "registration_start": "2026-10-10T00:00:00+08:00",
-        "registration_end": "2026-12-27T21:00:00+08:00",
-        "event_start": "2026-12-26T10:00:00+08:00",
-        "event_end": "2026-12-27T18:00:00+08:00",
-        "verified_at": "2026-12-27T07:11:30+08:00"
+        "registration_end": "2027-02-26T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-02-27T10:00:00+08:00",
+        "event_end": "2027-02-28T23:00:00+08:00"
       },
       "signup": "2026年10月10日00:00—12月27日21:00",
       "schedule": "2026年12月26日10:00—12月27日18:00",
@@ -7496,9 +7500,9 @@
         "time_zone": "Asia/Shanghai",
         "registration_start": "2026-09-20T00:00:00+08:00",
         "registration_end": "2027-01-09T18:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
         "event_start": "2026-09-20T00:00:00+08:00",
-        "event_end": "2027-01-09T18:00:00+08:00",
-        "verified_at": "2026-12-27T07:11:30+08:00"
+        "event_end": "2027-01-09T18:00:00+08:00"
       },
       "signup": "2026年9月20日00:00—2027年1月9日18:00",
       "schedule": "2026年9月20日—2027年1月9日（最后一场：2027年1月8日18:00—9日18:00）",
@@ -7558,6 +7562,429 @@
       "official_site": "",
       "organizer": "中华文化促进会文旅创新工作委员会、北京儒学文化促进会经典诵读专业委员会",
       "prestige": 2
+    },
+    {
+      "id": "comp-52jingsai-134267e63d3a",
+      "name": "2027年中国大学生机械工程创新创意大赛",
+      "tier": "official",
+      "fields": [
+        "engineering",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
+      },
+      "signup": "大赛各赛项报名已陆续开始，参赛选手可通过中国机械工程学会官网报名，具体截止时间以各赛项通知为准",
+      "schedule": "竞赛时间：2026年12月至2027年11月",
+      "summary": "来源：我爱竞赛网。中国机械工程学会主办的2027年中国大学生机械工程创新创意大赛，采用“赛道—赛项”模式，设创意、创新、毕业设计3个赛道共19个赛项。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24293-1.html",
+      "official_site": "https://www.cmes.org",
+      "organizer": "中国机械工程学会",
+      "prestige": 7
+    },
+    {
+      "id": "comp-52jingsai-1a30ca12700d",
+      "name": "2027年第十三届“东方设计奖·全国高校创新设计大赛”",
+      "tier": "enterprise",
+      "fields": [
+        "design",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-05-10",
+        "event_start": "2027-05-15",
+        "event_end": "2027-07-31",
+        "verified_at": "2027-01-02T07:19:03+08:00"
+      },
+      "signup": "线上报名及提交作品：2026年11月—2027年5月10日",
+      "schedule": "校赛评审2027年5月15日；省赛评审5月30日；国赛评审6月15日；获奖发布2027年7月；论坛巡讲巡展2027年8月—10月",
+      "summary": "来源：我爱竞赛网。入选中国高等教育学会《全国普通高校大学生竞赛分析报告》观察目录的“设计+”多学科交叉创新设计赛事，面向高校师生。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24292-1.html",
+      "official_site": "https://www.oda.org.cn/",
+      "organizer": "东方设计奖·全国高校创新设计大赛组委会",
+      "prestige": 5
+    },
+    {
+      "id": "comp-52jingsai-c42ddeb64311",
+      "name": "2027年第十四届“学创杯”全国大学生创业综合模拟演训活动",
+      "tier": "official",
+      "fields": [
+        "business",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "manual",
+        "time_zone": "Asia/Shanghai",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "review_after": "2027-01-05T06:19:03+08:00"
+      },
+      "signup": "活动报名：即日起—2027年5月（各省级选拔活动时间以当地通知为准）",
+      "schedule": "活动分为校级演训、省级演训、全国演训三个阶段",
+      "summary": "来源：我爱竞赛网。高等学校国家级实验教学示范中心联席会经济与管理学科组主办的全国大学生创业综合模拟演训活动，采用《创业之星》等模拟平台。",
+      "search": "",
+      "official_url": "https://www.52jingsai.com/article-24294-1.html",
+      "official_site": "http://www.xcbds.com",
+      "organizer": "高等学校国家级实验教学示范中心联席会经济与管理学科组",
+      "prestige": 9
+    },
+    {
+      "id": "comp-saikr-048ec9e35b56",
+      "name": "第二届“国研中西杯”大学生语文能力大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-12T00:00:00+08:00",
+        "registration_end": "2027-01-16T23:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-16T09:00:00+08:00",
+        "event_end": "2027-01-16T23:59:59+08:00"
+      },
+      "signup": "2026年10月12日—2027年1月16日23:00报名",
+      "schedule": "最后一场考试：2027年1月16日09:00—23:59",
+      "summary": "来源：赛氪。第二届“国研中西杯”大学生语文能力大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026/GYYW",
+      "official_site": "",
+      "organizer": "中国西部研究与发展促进会教育工作委员会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-06959b7d86f1",
+      "name": "2026年第五届高校营销策划创意挑战赛——营销素养赛道",
+      "tier": "hobby",
+      "fields": [
+        "business",
+        "innovation",
+        "design"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-08-06T00:00:00+08:00",
+        "registration_end": "2027-01-22T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-23T10:00:00+08:00",
+        "event_end": "2027-01-24T18:00:00+08:00"
+      },
+      "signup": "2026年8月—2027年1月22日报名",
+      "schedule": "第三场考试：2027年1月23日10:00—1月24日18:00",
+      "summary": "来源：赛氪。2026年第五届高校营销策划创意挑战赛——营销素养赛道，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026yxchsy",
+      "official_site": "",
+      "organizer": "大国英才（北京）职业技能鉴定中心",
+      "prestige": 2
+    },
+    {
+      "id": "comp-saikr-184193e18aa6",
+      "name": "第三届“创新实践杯”大学生英语口语大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-07-01T00:00:00+08:00",
+        "registration_end": "2027-02-22T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2026-12-22T00:00:00+08:00",
+        "event_end": "2027-02-22T23:59:59+08:00"
+      },
+      "signup": "即日起—2027年2月22日23:59报名",
+      "schedule": "第四阶段初赛：2026年12月22日—2027年2月22日；决赛提交时间另行通知",
+      "summary": "来源：赛氪。第三届“创新实践杯”大学生英语口语大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/IPCESC/2026",
+      "official_site": "",
+      "organizer": "中国城商联外研分会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-4f546484da1a",
+      "name": "GLOBAL ECHO AI大学生国际传播英语能力大赛",
+      "tier": "hobby",
+      "fields": [
+        "language",
+        "ai"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-15T00:00:00+08:00",
+        "registration_end": "2027-01-10T21:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-10T09:00:00+08:00",
+        "event_end": "2027-01-10T21:00:00+08:00"
+      },
+      "signup": "2026年10月15日—2027年1月10日21:00报名",
+      "schedule": "收官场：2027年1月10日09:00—21:00",
+      "summary": "来源：赛氪。GLOBAL ECHO AI大学生国际传播英语能力大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/GLOBAL2026",
+      "official_site": "",
+      "organizer": "中国广告协会国际传播工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-723f408271ca",
+      "name": "第四届“中促杯”大学生数据分析大赛",
+      "tier": "hobby",
+      "fields": [
+        "computer",
+        "business",
+        "science"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-15T16:00:00+08:00",
+        "registration_end": "2027-01-09T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-09T09:00:00+08:00",
+        "event_end": "2027-01-09T23:00:00+08:00"
+      },
+      "signup": "2026年10月15日—2027年1月9日22:00报名",
+      "schedule": "第二场正式考场：2027年1月9日09:00—23:00",
+      "summary": "来源：赛氪。第四届“中促杯”大学生数据分析大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/ZCBSJFX",
+      "official_site": "",
+      "organizer": "华夏文化促进会文化产业工作委员会",
+      "prestige": 4
+    },
+    {
+      "id": "comp-saikr-7f2123da151e",
+      "name": "2026年第二届大学生心理应急知识竞赛·国赛",
+      "tier": "hobby",
+      "fields": [
+        "medical",
+        "science"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-11-05T12:00:00+08:00",
+        "registration_end": "2027-03-25T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2026-11-05T12:00:00+08:00",
+        "event_end": "2027-03-25T23:59:59+08:00"
+      },
+      "signup": "2026年11月5日12:00—2027年3月25日23:59报名",
+      "schedule": "活动期：2026年11月5日—2027年3月25日",
+      "summary": "来源：赛氪。2026年第二届大学生心理应急知识竞赛·国赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/xlyj2026",
+      "official_site": "",
+      "organizer": "中国科协心理应急志愿服务总队赛氪心理应急工作站",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-911d05e98fb5",
+      "name": "第三届“东方创新杯”大学生华夏文化知识大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-11-17T00:00:00+08:00",
+        "registration_end": "2027-01-17T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-17T09:00:00+08:00",
+        "event_end": "2027-01-17T23:00:00+08:00"
+      },
+      "signup": "2026年11月17日—2027年1月17日22:00报名",
+      "schedule": "下场比赛：2027年1月17日09:00—23:00",
+      "summary": "来源：赛氪。第三届“东方创新杯”大学生华夏文化知识大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026/hxzs",
+      "official_site": "",
+      "organizer": "华夏文化促进会文化和科技融合工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-b035f2f6eaeb",
+      "name": "2026年“GLOBAL ECHO”大学生法律知识大赛",
+      "tier": "hobby",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-13T10:00:00+08:00",
+        "registration_end": "2027-01-24T22:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-24T09:00:00+08:00",
+        "event_end": "2027-01-24T23:00:00+08:00"
+      },
+      "signup": "2026年10月13日10:00—2027年1月24日22:00报名",
+      "schedule": "末场比赛：2027年1月24日09:00—23:00",
+      "summary": "来源：赛氪。2026年“GLOBAL ECHO”大学生法律知识大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/FLZS26",
+      "official_site": "",
+      "organizer": "中国广告协会国际传播工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-bcc62ece4b19",
+      "name": "第五届“中外传播杯”大学生英语写作大赛",
+      "tier": "official",
+      "fields": [
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-11-20T17:00:00+08:00",
+        "registration_end": "2027-01-26T17:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2026-12-25T09:00:00+08:00",
+        "event_end": "2027-01-26T18:00:00+08:00"
+      },
+      "signup": "2026年11月20日17:00—2027年1月26日17:00报名",
+      "schedule": "第二场作品提交：2026年12月25日09:00—2027年1月26日18:00",
+      "summary": "来源：赛氪。第五届“中外传播杯”大学生英语写作大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2027zwcbbxz",
+      "official_site": "",
+      "organizer": "中国外文局亚太传播中心（人民中国杂志社、中国报道杂志社）",
+      "prestige": 7
+    },
+    {
+      "id": "comp-saikr-df000b2aa433",
+      "name": "高校大学生智能创新与计算机技能应用挑战赛——AI芯智能赛道",
+      "tier": "hobby",
+      "fields": [
+        "ai",
+        "computer"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-09-09T00:00:00+08:00",
+        "registration_end": "2027-02-19T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-02-20T10:00:00+08:00",
+        "event_end": "2027-02-21T23:00:00+08:00"
+      },
+      "signup": "2026年9月9日—2027年2月19日23:59报名",
+      "schedule": "第二场考试：2027年2月20日10:00—2月21日23:00",
+      "summary": "来源：赛氪。高校大学生智能创新与计算机技能应用挑战赛——AI芯智能赛道，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/AI2026ZNCX",
+      "official_site": "",
+      "organizer": "中国电子企业协会标准与技术成果转化工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-e44383448518",
+      "name": "全国大学生诗词朗诵大赛",
+      "tier": "hobby",
+      "fields": [
+        "design",
+        "language"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2027-01-01T00:00:00+08:00",
+        "registration_end": "2027-01-20T00:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-01T00:00:00+08:00",
+        "event_end": "2027-01-20T00:00:00+08:00"
+      },
+      "signup": "2027年1月1日—1月20日报名",
+      "schedule": "朗诵作品上传：2027年1月21日—1月25日；评审及公布成绩：1月26日—1月31日",
+      "summary": "来源：赛氪。全国大学生诗词朗诵大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/Sun505Moon",
+      "official_site": "",
+      "organizer": "中国诗书画研究会陕西分会",
+      "prestige": 2
+    },
+    {
+      "id": "comp-saikr-e468d63779e7",
+      "name": "EDA设计与开发竞答大赛",
+      "tier": "hobby",
+      "fields": [
+        "engineering",
+        "computer"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-08-17T00:00:00+08:00",
+        "registration_end": "2027-01-24T21:00:00+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-01-23T10:00:00+08:00",
+        "event_end": "2027-01-24T23:00:00+08:00"
+      },
+      "signup": "2026年11月2日—2027年1月24日21:00报名",
+      "schedule": "新年场考试：2027年1月23日10:00—1月24日23:00",
+      "summary": "来源：赛氪。EDA设计与开发竞答大赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/EDA2026",
+      "official_site": "",
+      "organizer": "中国国际科技促进会物联网工作委员会",
+      "prestige": 3
+    },
+    {
+      "id": "comp-saikr-ef05e4e8e36c",
+      "name": "2026年第三届大学生高新技术竞赛——无人车域控挑战赛",
+      "tier": "hobby",
+      "fields": [
+        "engineering",
+        "robot",
+        "ai"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_start": "2026-10-10T00:00:00+08:00",
+        "registration_end": "2027-02-19T23:59:59+08:00",
+        "verified_at": "2027-01-02T07:19:03+08:00",
+        "event_start": "2027-02-20T10:00:00+08:00",
+        "event_end": "2027-02-21T23:00:00+08:00"
+      },
+      "signup": "2026年10月10日—2027年2月19日23:59报名",
+      "schedule": "第二场考试：2027年2月20日10:00—2月21日23:00",
+      "summary": "来源：赛氪。2026年第三届大学生高新技术竞赛——无人车域控挑战赛，面向在校大学生的公开赛事。",
+      "search": "",
+      "official_url": "https://www.saikr.com/vse/2026DCU",
+      "official_site": "",
+      "organizer": "中国国际科技促进会物联网工作委员会",
+      "prestige": 3
     }
   ]
 }
