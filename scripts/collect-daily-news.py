@@ -93,19 +93,6 @@ SOURCES = [
         "split_required": True,
         "split_hint": "该源每篇文章是一份 AI 日报，包含多条独立资讯。Agent 需解析正文，按资讯条目拆分为多个候选，每条独立收录。",
     },
-    # --- 体育（重大赛事） ---
-    {
-        "name": "BBC Sport",
-        "url": "http://feeds.bbci.co.uk/sport/rss.xml?edition=int",
-        "category_hint": "sports",
-        "lang": "en",
-    },
-    {
-        "name": "The Guardian Sport",
-        "url": "https://www.theguardian.com/sport/rss",
-        "category_hint": "sports",
-        "lang": "en",
-    },
     # --- 每日速览（轻量综合资讯、有知识增量；不含八卦黑料） ---
     {
         "name": "Atlas Obscura",
