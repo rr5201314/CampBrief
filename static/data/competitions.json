@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-02T07:19:16.641295+08:00",
+  "last_updated": "2027-01-02T21:38:36+08:00",
   "source": "CampBrief Auto",
-  "total": 358,
+  "total": 359,
   "tiers": [
     {
       "key": "all",
@@ -7985,6 +7985,30 @@
       "official_site": "",
       "organizer": "中国国际科技促进会物联网工作委员会",
       "prestige": 3
+    },
+    {
+      "id": "comp-52jingsai-4623a8e4a044",
+      "name": "2027东方创意之星教师教学创新大赛",
+      "tier": "enterprise",
+      "fields": [
+        "design",
+        "innovation"
+      ],
+      "status": "open",
+      "lifecycle": {
+        "mode": "scheduled",
+        "time_zone": "Asia/Shanghai",
+        "registration_end": "2027-08-25",
+        "verified_at": "2027-01-02T21:38:36+08:00"
+      },
+      "signup": "2026年12月5日已启动，截稿日期：2027年8月25日",
+      "schedule": "大赛评审：2027年9月至10月；颁奖典礼：2027年10月",
+      "summary": "来源：我爱竞赛网。东方创意之星设计大赛组委会主办的教师教学创新竞赛，入选《普通高校教师教学发展指数》竞赛指数榜单，面向高校教师、企业导师与博士/博士后，设课程与教学、论文与著作、项目与课题、艺术与设计作品、教学成果奖五大赛道。",
+      "search": "东方创意之星 教师教学创新 东创教师赛",
+      "official_url": "https://www.52jingsai.com/article-24276-1.html",
+      "official_site": "https://www.ogdcn.com/",
+      "organizer": "东方创意之星设计大赛组委会",
+      "prestige": 5
     }
   ]
 }
