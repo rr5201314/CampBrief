@@ -153,6 +153,7 @@
 
 ## RSS 订阅源
 - 采集脚本：`scripts/collect-daily-news.py`，配置在 `SOURCES` 数组中
+- 黑鸦Heya（B站，juya 矩阵号，UID 3706929260006322）：经 RSSHub 镜像 rsshub.ktachibana.party 采集（rsshub.app 被 Cloudflare 挑战、B站 API 限流、rssforever 镜像本机超时作备用），每天约 09:xx/18:xx 发 AI 早晚报；只有标题无正文且标题党，只作选题线索，核实原文后才收录、链接用原文（规则见 campbrief-daily-news SKILL.md）
 - juya AI 日报：`https://daily.juya.uk/rss.xml`，特点是一篇日报包含多条 AI 资讯
   - agent 需要从单篇日报中拆分出独立条目，各自有独立的 title/summary/detail
   - 拆分后多条共享同一 URL，去重时按 title 去重（非 URL 去重）

@@ -93,6 +93,19 @@ SOURCES = [
         "split_required": True,
         "split_hint": "该源每篇文章是一份 AI 日报，包含多条独立资讯。Agent 需解析正文，按资讯条目拆分为多个候选，每条独立收录。",
     },
+    # --- AI 资讯（黑鸦Heya B站，juya 矩阵号，每天约 09:xx 早报 / 18:xx 晚报）---
+    # 条目只有标题+视频链接+封面、无正文，标题常含多个事件（以！分隔）且标题党，
+    # 只作选题线索，编辑规则见 campbrief-daily-news SKILL.md。
+    # RSSHub 公共实例 rsshub.app 被 Cloudflare 挑战挡住、B站官方 API 对本机 IP 限流（-799），
+    # 故用镜像 ktachibana（2027-01-02 本机实测可用；rssforever 镜像本机连接超时，
+    # 备用 https://rsshub.rssforever.com/bilibili/user/video/3706929260006322）。
+    # 公共实例不可用时本源采集失败会被记录并自动跳过，不影响其他源。
+    {
+        "name": "黑鸦Heya（B站）",
+        "url": "https://rsshub.ktachibana.party/bilibili/user/video/3706929260006322",
+        "category_hint": "ai",
+        "lang": "zh",
+    },
     # --- 每日速览（轻量综合资讯、有知识增量；不含八卦黑料） ---
     {
         "name": "Atlas Obscura",
